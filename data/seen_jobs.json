@@ -9890,6 +9890,186 @@
    "location": "Hong Kong",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4469634310": {
+   "first_seen": "2026-11-28T22:47:30+00:00",
+   "title": "Vice President, Data Engineering",
+   "company": "OCBC",
+   "url": "https://www.linkedin.com/jobs/view/4469634310",
+   "source": "linkedin",
+   "xkey": "ocbc|vice president data engineering",
+   "last_seen": "2026-11-28T22:47:30+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4415651950": {
+   "first_seen": "2026-11-28T22:47:30+00:00",
+   "title": "Manager, People Data & Analytics, North Asia and SEAA",
+   "company": "CHANEL",
+   "url": "https://www.linkedin.com/jobs/view/4415651950",
+   "source": "linkedin",
+   "xkey": "chanel|manager people data analytics north asia and seaa",
+   "last_seen": "2026-11-28T22:47:30+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4451916709": {
+   "first_seen": "2026-11-28T22:47:30+00:00",
+   "title": "Senior Data Scientist",
+   "company": "Intact",
+   "url": "https://www.linkedin.com/jobs/view/4451916709",
+   "source": "linkedin",
+   "xkey": "intact|senior data scientist",
+   "last_seen": "2026-11-28T22:47:30+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4452667900": {
+   "first_seen": "2026-11-28T22:47:30+00:00",
+   "title": "KDB Lead Software Engineer - Equities Prime Securities Lending Technology",
+   "company": "JPMorganChase",
+   "url": "https://www.linkedin.com/jobs/view/4452667900",
+   "source": "linkedin",
+   "xkey": "jpmorganchase|kdb lead software engineer equities prime securities lending technology",
+   "last_seen": "2026-11-28T22:47:30+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4496029904": {
+   "first_seen": "2026-11-28T22:47:30+00:00",
+   "title": "Cloud & Platform Senior Lead",
+   "company": "Cathay Pacific",
+   "url": "https://www.linkedin.com/jobs/view/4496029904",
+   "source": "linkedin",
+   "xkey": "cathay pacific|cloud platform senior lead",
+   "last_seen": "2026-11-28T22:47:30+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "efinancialcareers:5d3qHYXxVkkRGkAw": {
+   "first_seen": "2026-11-28T22:47:30+00:00",
+   "title": "Manager / Associate Director, Data Governance, Privacy and Protection, Technology Consulting",
+   "company": "KPMG",
+   "url": "https://www.efinancialcareers.hk/jobs-Hong_Kong-Hong_Kong-Manager__Associate_Director_Data_Governance_Privacy_and_Protection_Technology_Consulting.id25041432",
+   "source": "efinancialcareers",
+   "xkey": "kpmg|manager associate director data governance privacy and protection technology consulting",
+   "last_seen": "2026-11-28T22:47:30+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "efinancialcareers:JukMLKrRwvUuwGWk": {
+   "first_seen": "2026-11-28T22:47:30+00:00",
+   "title": "Vice President - IT Service Operation Management Lead - Technology Service Management",
+   "company": "Hong Kong Exchanges and Clearing Limited",
+   "url": "https://www.efinancialcareers.hk/jobs-Hong_Kong-Hong_Kong-Vice_President_-_IT_Service_Operation_Management_Lead_-_Technology_Service_Management.id24970059",
+   "source": "efinancialcareers",
+   "xkey": "hong kong exchanges and clearing limited|vice president it service operation management lead technology service management",
+   "last_seen": "2026-11-28T22:47:30+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "efinancialcareers:riCj6sTSYaSr2XXJ": {
+   "first_seen": "2026-11-28T22:47:30+00:00",
+   "title": "Consultant / Senior Consultant, Technology Risk, Technology Consulting (MJ005231)",
+   "company": "KPMG",
+   "url": "https://www.efinancialcareers.hk/jobs-Hong_Kong-Hong_Kong-Consultant__Senior_Consultant_Technology_Risk_Technology_Consulting_MJ005231.id25041431",
+   "source": "efinancialcareers",
+   "xkey": "kpmg|consultant senior consultant technology risk technology consulting mj005231",
+   "last_seen": "2026-11-28T22:47:30+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "efinancialcareers:klBoLCMXDZu9mM2b": {
+   "first_seen": "2026-11-28T22:47:30+00:00",
+   "title": "Assistant Vice President - Risk Systems Assurance, Operations Risk Platform & Analytics, Operations",
+   "company": "Hong Kong Exchanges and Clearing Limited",
+   "url": "https://www.efinancialcareers.hk/jobs-Hong_Kong-Hong_Kong-Assistant_Vice_President_-_Risk_Systems_Assurance_Operations_Risk_Platform__Analytics_Operations.id24951737",
+   "source": "efinancialcareers",
+   "xkey": "hong kong exchanges and clearing limited|assistant vice president risk systems assurance operations risk platform analytics operations",
+   "last_seen": "2026-11-28T22:47:30+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4452938220": {
+   "first_seen": "2026-11-28T22:47:40+00:00",
+   "title": "AI Data Scientist",
+   "company": "Millennium",
+   "url": "https://www.linkedin.com/jobs/view/4452938220",
+   "source": "linkedin",
+   "xkey": "millennium|ai data scientist",
+   "last_seen": "2026-11-28T22:47:40+00:00",
+   "status": "low_score",
+   "score": 24,
+   "role_family": "Data Science",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4470314035": {
+   "first_seen": "2026-11-28T22:47:40+00:00",
+   "title": "Financial Enterprise Data Scientist",
+   "company": "LSEG",
+   "url": "https://www.linkedin.com/jobs/view/4470314035",
+   "source": "linkedin",
+   "xkey": "lseg|financial enterprise data scientist",
+   "last_seen": "2026-11-28T22:47:40+00:00",
+   "status": "low_score",
+   "score": 14,
+   "role_family": "Data Science",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4495387036": {
+   "first_seen": "2026-11-28T22:47:40+00:00",
+   "title": "Python Quantitative Developers | Leading Global Hedge Funds & Proprietary Trading Firms | Hong Kong & Singapore",
+   "company": "BAH Partners",
+   "url": "https://www.linkedin.com/jobs/view/4495387036",
+   "source": "linkedin",
+   "xkey": "bah partners|python quantitative developers leading global hedge funds proprietary trading firms hong kong singapore",
+   "last_seen": "2026-11-28T22:47:40+00:00",
+   "status": "low_score",
+   "score": 27,
+   "role_family": "Other",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
@@ -10326,6 +10506,42 @@
     "efinancialcareers": {
      "ok": true,
      "count": 167
+    },
+    "workable": {
+     "ok": true,
+     "count": 78
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 58
+    }
+   }
+  },
+  {
+   "at": "2026-11-28T22:47:40+00:00",
+   "scanned": 972,
+   "new": 588,
+   "candidates": 3,
+   "evaluated": 3,
+   "matched": 0,
+   "emailed": 0,
+   "elapsed": 222,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 331
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 310
+    },
+    "oracle": {
+     "ok": true,
+     "count": 63
+    },
+    "efinancialcareers": {
+     "ok": true,
+     "count": 165
     },
     "workable": {
      "ok": true,
