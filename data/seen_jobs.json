@@ -10070,6 +10070,111 @@
    "location": "Hong Kong, Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4432735547": {
+   "first_seen": "2026-11-29T03:44:15+00:00",
+   "title": "Senior Platform Security Engineer – Cybersecurity",
+   "company": "Mox Bank",
+   "url": "https://www.linkedin.com/jobs/view/4432735547",
+   "source": "linkedin",
+   "xkey": "mox bank|senior platform security engineer cybersecurity",
+   "last_seen": "2026-11-29T03:44:15+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "efinancialcareers:5RgkXWqO431tYd4w": {
+   "first_seen": "2026-11-29T03:44:15+00:00",
+   "title": "Senior Manager/ Manager, Technology Risk",
+   "company": "Dah Sing Financial Group",
+   "url": "https://www.efinancialcareers.hk/jobs-Hong_Kong-Hong_Kong-Senior_Manager_Manager_Technology_Risk.id24880589",
+   "source": "efinancialcareers",
+   "xkey": "dah sing financial group|senior manager manager technology risk",
+   "last_seen": "2026-11-29T03:44:15+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "efinancialcareers:f4wroJsz0gtj2Gsu": {
+   "first_seen": "2026-11-29T03:44:15+00:00",
+   "title": "Enterprise AI Deployment Expert",
+   "company": "Unicorn Advisor (HK) Limited",
+   "url": "https://www.efinancialcareers.hk/jobs-Hong_Kong-Hong_Kong-Enterprise_AI_Deployment_Expert.id25025827",
+   "source": "efinancialcareers",
+   "xkey": "unicorn advisor hk limited|enterprise ai deployment expert",
+   "last_seen": "2026-11-29T03:44:15+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "efinancialcareers:x1QF2B454C2R6EIS": {
+   "first_seen": "2026-11-29T03:44:15+00:00",
+   "title": "Head of Digital & Innovation",
+   "company": "Pure Hong Kong",
+   "url": "https://www.efinancialcareers.hk/jobs-Hong_Kong-Hong_Kong-Head_of_Digital__Innovation.id24856561",
+   "source": "efinancialcareers",
+   "xkey": "pure hong kong|head of digital innovation",
+   "last_seen": "2026-11-29T03:44:15+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong",
+   "salary": "NA",
+   "employment_type": "Full-time"
+  },
+  "efinancialcareers:giBBMkppAuvM3q0P": {
+   "first_seen": "2026-11-29T03:44:25+00:00",
+   "title": "Associate, Investment Solutions, Asset Management",
+   "company": "CITIC Securities International Company Limited",
+   "url": "https://www.efinancialcareers.hk/jobs-Hong_Kong-Hong_Kong-Associate_Investment_Solutions_Asset_Management.id24706937",
+   "source": "efinancialcareers",
+   "xkey": "citic securities international company limited|associate investment solutions asset management",
+   "last_seen": "2026-11-29T03:44:25+00:00",
+   "status": "low_score",
+   "score": 12,
+   "role_family": "Other",
+   "location": "Hong Kong",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4495386854": {
+   "first_seen": "2026-11-29T03:44:25+00:00",
+   "title": "Portfolio Analytics Specialist",
+   "company": "Arcana",
+   "url": "https://www.linkedin.com/jobs/view/4495386854",
+   "source": "linkedin",
+   "xkey": "arcana|portfolio analytics specialist",
+   "last_seen": "2026-11-29T03:44:25+00:00",
+   "status": "low_score",
+   "score": 30,
+   "role_family": "Other",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4487740934": {
+   "first_seen": "2026-11-29T03:44:25+00:00",
+   "title": "Web Software Developer(Contactor)",
+   "company": "Societe Generale",
+   "url": "https://www.linkedin.com/jobs/view/4487740934",
+   "source": "linkedin",
+   "xkey": "societe generale|web software developer contactor",
+   "last_seen": "2026-11-29T03:44:25+00:00",
+   "status": "low_score",
+   "score": 24,
+   "role_family": "Other",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
@@ -10542,6 +10647,42 @@
     "efinancialcareers": {
      "ok": true,
      "count": 165
+    },
+    "workable": {
+     "ok": true,
+     "count": 78
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 58
+    }
+   }
+  },
+  {
+   "at": "2026-11-29T03:44:25+00:00",
+   "scanned": 964,
+   "new": 578,
+   "candidates": 3,
+   "evaluated": 3,
+   "matched": 0,
+   "emailed": 0,
+   "elapsed": 290,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 331
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 301
+    },
+    "oracle": {
+     "ok": true,
+     "count": 63
+    },
+    "efinancialcareers": {
+     "ok": true,
+     "count": 168
     },
     "workable": {
      "ok": true,
