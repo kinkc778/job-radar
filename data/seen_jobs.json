@@ -3794,12 +3794,13 @@
    "source": "ctgoodjobs",
    "xkey": "cl technical services limited|ai engineer system analyst multiple vacancies 30 60k",
    "last_seen": "2026-11-26T15:59:30+00:00",
-   "status": "queued",
+   "status": "emailed",
    "score": 66,
    "role_family": "AI / ML Engineering",
    "location": "Wong Tai Sin District, Hong Kong",
    "salary": "",
-   "employment_type": "Full-time"
+   "employment_type": "Full-time",
+   "emailed_at": "2026-11-29T23:09:34+00:00"
   },
   "ctgoodjobs:10320313": {
    "first_seen": "2026-11-26T15:59:30+00:00",
@@ -3977,12 +3978,13 @@
    "source": "ctgoodjobs",
    "xkey": "futu holdings limited|2027 fresh grad hire data scientist",
    "last_seen": "2026-11-26T15:59:30+00:00",
-   "status": "queued",
+   "status": "emailed",
    "score": 66,
    "role_family": "Data Science",
    "location": "Hong Kong, Hong Kong",
    "salary": "",
-   "employment_type": "Full-time"
+   "employment_type": "Full-time",
+   "emailed_at": "2026-11-29T23:09:34+00:00"
   },
   "ctgoodjobs:10335607": {
    "first_seen": "2026-11-26T15:59:30+00:00",
@@ -5514,12 +5516,13 @@
    "source": "linkedin",
    "xkey": "tectura|ai data technical consultant",
    "last_seen": "2026-11-26T17:27:10+00:00",
-   "status": "queued",
+   "status": "emailed",
    "score": 67,
    "role_family": "Solution Engineering",
    "location": "Hong Kong, Hong Kong SAR",
    "salary": "",
-   "employment_type": "Full-time"
+   "employment_type": "Full-time",
+   "emailed_at": "2026-11-29T23:09:34+00:00"
   },
   "linkedin:4491560224": {
    "first_seen": "2026-11-26T17:27:10+00:00",
@@ -5529,12 +5532,13 @@
    "source": "linkedin",
    "xkey": "allianz global investors|risk analytics data analyst f m d",
    "last_seen": "2026-11-26T17:27:10+00:00",
-   "status": "queued",
+   "status": "emailed",
    "score": 67,
    "role_family": "Data Analytics / BI",
    "location": "Hong Kong, Hong Kong SAR",
    "salary": "",
-   "employment_type": "Full-time"
+   "employment_type": "Full-time",
+   "emailed_at": "2026-11-29T23:09:34+00:00"
   },
   "linkedin:4484352419": {
    "first_seen": "2026-11-26T17:27:10+00:00",
@@ -6311,12 +6315,13 @@
    "source": "efinancialcareers",
    "xkey": "sia|consultant analytics engineer",
    "last_seen": "2026-11-26T17:31:56+00:00",
-   "status": "queued",
+   "status": "emailed",
    "score": 65,
    "role_family": "Data Engineering",
    "location": "Hong Kong",
    "salary": "",
-   "employment_type": "Full-time"
+   "employment_type": "Full-time",
+   "emailed_at": "2026-11-29T23:09:34+00:00"
   },
   "efinancialcareers:Gq2HYkjgIGm3C6PN": {
    "first_seen": "2026-11-26T17:31:56+00:00",
@@ -10210,6 +10215,36 @@
    "location": "Hong Kong, Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4494296349": {
+   "first_seen": "2026-11-29T23:09:34+00:00",
+   "title": "Software Engineer (Python/React) - Up to $1.6m HKD + Bonus",
+   "company": "Hunter Bond",
+   "url": "https://www.linkedin.com/jobs/view/4494296349",
+   "source": "linkedin",
+   "xkey": "hunter bond|software engineer python react up to 1 6m hkd bonus",
+   "last_seen": "2026-11-29T23:09:34+00:00",
+   "status": "low_score",
+   "score": 38,
+   "role_family": "Other",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4496079947": {
+   "first_seen": "2026-11-29T23:09:34+00:00",
+   "title": "Software Engineer",
+   "company": "talisman",
+   "url": "https://www.linkedin.com/jobs/view/4496079947",
+   "source": "linkedin",
+   "xkey": "talisman|software engineer",
+   "last_seen": "2026-11-29T23:09:34+00:00",
+   "status": "low_score",
+   "score": 12,
+   "role_family": "Other",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
@@ -10754,6 +10789,42 @@
     "efinancialcareers": {
      "ok": true,
      "count": 172
+    },
+    "workable": {
+     "ok": true,
+     "count": 78
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 58
+    }
+   }
+  },
+  {
+   "at": "2026-11-29T23:09:34+00:00",
+   "scanned": 979,
+   "new": 588,
+   "candidates": 2,
+   "evaluated": 2,
+   "matched": 0,
+   "emailed": 0,
+   "elapsed": 304,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 331
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 313
+    },
+    "oracle": {
+     "ok": true,
+     "count": 61
+    },
+    "efinancialcareers": {
+     "ok": true,
+     "count": 173
     },
     "workable": {
      "ok": true,
