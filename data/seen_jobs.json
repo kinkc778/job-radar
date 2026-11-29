@@ -3519,12 +3519,13 @@
    "source": "ctgoodjobs",
    "xkey": "ssp asia pacific|data engineer azure databricks 1 year contract",
    "last_seen": "2026-11-26T15:57:53+00:00",
-   "status": "queued",
+   "status": "emailed",
    "score": 71,
    "role_family": "Data Engineering",
    "location": "Hong Kong, Hong Kong",
    "salary": "",
-   "employment_type": "Contract"
+   "employment_type": "Contract",
+   "emailed_at": "2026-11-29T14:10:00+00:00"
   },
   "ctgoodjobs:10336170": {
    "first_seen": "2026-11-26T15:57:53+00:00",
@@ -3655,12 +3656,13 @@
    "source": "ctgoodjobs",
    "xkey": "io tech solutions limited|ai software engineers hong kong",
    "last_seen": "2026-11-26T15:57:53+00:00",
-   "status": "queued",
+   "status": "emailed",
    "score": 68,
    "role_family": "AI / ML Engineering",
    "location": "Hong Kong, Hong Kong",
    "salary": "",
-   "employment_type": "Full-time"
+   "employment_type": "Full-time",
+   "emailed_at": "2026-11-29T14:10:00+00:00"
   },
   "ctgoodjobs:10333237": {
    "first_seen": "2026-11-26T15:59:30+00:00",
@@ -3730,12 +3732,13 @@
    "source": "ctgoodjobs",
    "xkey": "a2b2 ai|wealth ai engineer",
    "last_seen": "2026-11-26T15:59:30+00:00",
-   "status": "queued",
+   "status": "emailed",
    "score": 70,
    "role_family": "AI / ML Engineering",
    "location": "Hong Kong, Hong Kong; Hong Kong, Hong Kong",
    "salary": "",
-   "employment_type": "Full-time"
+   "employment_type": "Full-time",
+   "emailed_at": "2026-11-29T14:10:00+00:00"
   },
   "ctgoodjobs:10335690": {
    "first_seen": "2026-11-26T15:59:30+00:00",
@@ -4079,12 +4082,13 @@
    "source": "jobsdb",
    "xkey": "luk fook holdings company limited|business intelligence specialist",
    "last_seen": "2026-11-26T16:02:49+00:00",
-   "status": "queued",
+   "status": "emailed",
    "score": 70,
    "role_family": "Data Analytics / BI",
    "location": "Sha Tin District",
    "salary": "",
-   "employment_type": "Full-time"
+   "employment_type": "Full-time",
+   "emailed_at": "2026-11-29T14:10:00+00:00"
   },
   "jobsdb:96149464": {
    "first_seen": "2026-11-26T16:02:49+00:00",
@@ -4246,12 +4250,13 @@
    "source": "jobsdb",
    "xkey": "hk research institute of textiles apparel ltd|researcher artificial intelligence emerging technologies",
    "last_seen": "2026-11-26T16:02:49+00:00",
-   "status": "queued",
+   "status": "emailed",
    "score": 70,
    "role_family": "AI / ML Engineering",
    "location": "Sha Tin District",
    "salary": "",
-   "employment_type": "Full-time"
+   "employment_type": "Full-time",
+   "emailed_at": "2026-11-29T14:10:00+00:00"
   },
   "jobsdb:95884199": {
    "first_seen": "2026-11-26T16:02:49+00:00",
@@ -10175,6 +10180,36 @@
    "location": "Hong Kong, Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4436734211": {
+   "first_seen": "2026-11-29T14:10:00+00:00",
+   "title": "Forward Deployed Engineer - Digital - Hong Kong",
+   "company": "Deloitte",
+   "url": "https://www.linkedin.com/jobs/view/4436734211",
+   "source": "linkedin",
+   "xkey": "deloitte|forward deployed engineer digital hong kong",
+   "last_seen": "2026-11-29T14:10:00+00:00",
+   "status": "emailed",
+   "score": 66,
+   "role_family": "Solution Engineering",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4454382140": {
+   "first_seen": "2026-11-29T14:10:00+00:00",
+   "title": "Digital IC Verification Engineer (New Grad)",
+   "company": "Monolithic Power Systems",
+   "url": "https://www.linkedin.com/jobs/view/4454382140",
+   "source": "linkedin",
+   "xkey": "monolithic power systems|digital ic verification engineer new grad",
+   "last_seen": "2026-11-29T14:10:00+00:00",
+   "status": "low_score",
+   "score": 15,
+   "role_family": "Other",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
@@ -10683,6 +10718,42 @@
     "efinancialcareers": {
      "ok": true,
      "count": 168
+    },
+    "workable": {
+     "ok": true,
+     "count": 78
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 58
+    }
+   }
+  },
+  {
+   "at": "2026-11-29T14:10:00+00:00",
+   "scanned": 976,
+   "new": 582,
+   "candidates": 2,
+   "evaluated": 2,
+   "matched": 1,
+   "emailed": 1,
+   "elapsed": 274,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 331
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 310
+    },
+    "oracle": {
+     "ok": true,
+     "count": 63
+    },
+    "efinancialcareers": {
+     "ok": true,
+     "count": 172
     },
     "workable": {
      "ok": true,
