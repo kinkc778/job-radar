@@ -10245,6 +10245,186 @@
    "location": "Hong Kong, Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "greenhouse:okx:7774178003": {
+   "first_seen": "2026-11-30T04:12:31+00:00",
+   "title": "Senior/Staff Software Engineer, Liquidity Platform",
+   "company": "OKX",
+   "url": "https://job-boards.greenhouse.io/okx/jobs/7774178003",
+   "source": "greenhouse",
+   "xkey": "okx|senior staff software engineer liquidity platform",
+   "last_seen": "2026-11-30T04:12:31+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR; Singapore, Singapore",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4494291892": {
+   "first_seen": "2026-11-30T04:12:31+00:00",
+   "title": "Regional Data Engineer/ Architect",
+   "company": "Robert Walters",
+   "url": "https://www.linkedin.com/jobs/view/4494291892",
+   "source": "linkedin",
+   "xkey": "robert walters|regional data engineer architect",
+   "last_seen": "2026-11-30T04:12:31+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Central & Western District, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4496095886": {
+   "first_seen": "2026-11-30T04:12:31+00:00",
+   "title": "Senior Business Intelligence Lead (Power BI)",
+   "company": "Ambition",
+   "url": "https://www.linkedin.com/jobs/view/4496095886",
+   "source": "linkedin",
+   "xkey": "ambition|senior business intelligence lead power bi",
+   "last_seen": "2026-11-30T04:12:31+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4495674047": {
+   "first_seen": "2026-11-30T04:12:31+00:00",
+   "title": "Associate Director, Data Analytics and AI",
+   "company": "AIA",
+   "url": "https://www.linkedin.com/jobs/view/4495674047",
+   "source": "linkedin",
+   "xkey": "aia|associate director data analytics and ai",
+   "last_seen": "2026-11-30T04:12:31+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4496305420": {
+   "first_seen": "2026-11-30T04:12:31+00:00",
+   "title": "Head of Platform Engineering",
+   "company": "First Circle",
+   "url": "https://www.linkedin.com/jobs/view/4496305420",
+   "source": "linkedin",
+   "xkey": "first circle|head of platform engineering",
+   "last_seen": "2026-11-30T04:12:31+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "efinancialcareers:vWJGsLythCU5t5At": {
+   "first_seen": "2026-11-30T04:12:31+00:00",
+   "title": "Data Systems Team Lead",
+   "company": "Eclipse Trading",
+   "url": "https://www.efinancialcareers.hk/jobs-Hong_Kong-Hong_Kong-Data_Systems_Team_Lead.id24343238",
+   "source": "efinancialcareers",
+   "xkey": "eclipse trading|data systems team lead",
+   "last_seen": "2026-11-30T04:12:31+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "efinancialcareers:sytgY7bZgE029dlC": {
+   "first_seen": "2026-11-30T04:12:31+00:00",
+   "title": "Head of Project Implementation",
+   "company": "Pure Hong Kong",
+   "url": "https://www.efinancialcareers.hk/jobs-Hong_Kong-Hong_Kong-Head_of_Project_Implementation.id25042737",
+   "source": "efinancialcareers",
+   "xkey": "pure hong kong|head of project implementation",
+   "last_seen": "2026-11-30T04:12:31+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong",
+   "salary": "$110-130k/month",
+   "employment_type": "Full-time"
+  },
+  "efinancialcareers:YefY8bS8nrQ9SNBT": {
+   "first_seen": "2026-11-30T04:12:31+00:00",
+   "title": "VP, VC & Early Growth Investments (China AI Focus - USD Fund)",
+   "company": "Recruitment Intelligence Consultants Limited",
+   "url": "https://www.efinancialcareers.hk/jobs-Hong_Kong-Hong_Kong-VP_VC__Early_Growth_Investments_China_AI_Focus_-_USD_Fund.id25007875",
+   "source": "efinancialcareers",
+   "xkey": "recruitment intelligence consultants limited|vp vc early growth investments china ai focus usd fund",
+   "last_seen": "2026-11-30T04:12:31+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong",
+   "salary": "Competitive package",
+   "employment_type": "Full-time"
+  },
+  "standardchartered:1373028857": {
+   "first_seen": "2026-11-30T04:12:31+00:00",
+   "title": "Executive Director, Head of Financing Solutions and Portfolio Management, GCNA, SME Banking (Kowloon City, HK)",
+   "company": "Standard Chartered",
+   "url": "https://jobs.standardchartered.com/job/Kowloon-City-Executive-Director%2C-Head-of-Financing-Solutions-and-Portfolio-Management%2C-GCNA%2C-SME-Banking/1373028857/",
+   "source": "standardchartered",
+   "xkey": "standard chartered|executive director head of financing solutions and portfolio management gcna sme banking kowloon city hk",
+   "last_seen": "2026-11-30T04:12:31+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4495666808": {
+   "first_seen": "2026-11-30T04:12:42+00:00",
+   "title": "IT - Data Scientist (ML, Gen AI, Insurance)",
+   "company": "FortisHill Consulting",
+   "url": "https://www.linkedin.com/jobs/view/4495666808",
+   "source": "linkedin",
+   "xkey": "fortishill consulting|it data scientist ml gen ai insurance",
+   "last_seen": "2026-11-30T04:12:42+00:00",
+   "status": "low_score",
+   "score": 42,
+   "role_family": "Data Science",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4495669106": {
+   "first_seen": "2026-11-30T04:12:42+00:00",
+   "title": "Software Engineer (Golang/Python @ HK)",
+   "company": "BAH Partners",
+   "url": "https://www.linkedin.com/jobs/view/4495669106",
+   "source": "linkedin",
+   "xkey": "bah partners|software engineer golang python hk",
+   "last_seen": "2026-11-30T04:12:42+00:00",
+   "status": "low_score",
+   "score": 22,
+   "role_family": "Other",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4472516464": {
+   "first_seen": "2026-11-30T04:12:42+00:00",
+   "title": "Full-stack Software Engineer, Asia Pacific & Middle East",
+   "company": "OnTheList",
+   "url": "https://www.linkedin.com/jobs/view/4472516464",
+   "source": "linkedin",
+   "xkey": "onthelist|full stack software engineer asia pacific middle east",
+   "last_seen": "2026-11-30T04:12:42+00:00",
+   "status": "low_score",
+   "score": 22,
+   "role_family": "Other",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
@@ -10833,6 +11013,42 @@
     "standardchartered": {
      "ok": true,
      "count": 58
+    }
+   }
+  },
+  {
+   "at": "2026-11-30T04:12:42+00:00",
+   "scanned": 831,
+   "new": 550,
+   "candidates": 3,
+   "evaluated": 3,
+   "matched": 0,
+   "emailed": 0,
+   "elapsed": 253,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 332
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 303
+    },
+    "oracle": {
+     "ok": true,
+     "count": 61
+    },
+    "efinancialcareers": {
+     "ok": true,
+     "count": 30
+    },
+    "workable": {
+     "ok": true,
+     "count": 79
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 56
     }
    }
   }
