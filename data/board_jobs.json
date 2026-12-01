@@ -2646,6 +2646,27 @@
    "jd": "Introduction A career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM technology, and Red Hat, you'll have the tools to drive meaningful change and accelerate client impact. At IBM Consulting, curiosity fuels success. You'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. Our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences. Your Role And Responsibilities As part of the next generation of Business & Technology Consultants, you will work with our clients to solve specific business and technical problems. With excellent people skills, you will bridge the gap between users and technology. This will involve working through all or any part of the project lifecycle; understanding the client’s requirements and analysing their business and industry; advising them on best practice or recommended strategy; or designing and delivering solutions. Also, you will help design, develop, and integrate solutions using best practice technologies, tools, techniques, and products our clients demand today. With your strong technical capabilities, you will help to reinvent the digital world of the future; designing and building creative customer ...",
    "first_seen": "2026-11-30T16:52:07+00:00",
    "last_seen": "2026-11-30T16:52:07+00:00"
+  },
+  "linkedin:4496258197": {
+   "source": "linkedin",
+   "external_id": "4496258197",
+   "title": "AI Engineer | Front-Office Trading Team | Hong Kong",
+   "company": "BAH Partners",
+   "url": "https://www.linkedin.com/jobs/view/4496258197",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01",
+   "employment_type": "Full-time",
+   "score": 64,
+   "verdict": "Plausible stretch",
+   "role_family": "AI / ML Engineering",
+   "summary": "An applied AI engineering role on a trading firm's front-office team, building LLM-powered agents that automate trader workflows, integrating models into internal applications, and rapidly prototyping with new agentic frameworks. It is explicitly not research or model training, and financial-services background is not required — but the ad frames it as an experienced hire where agentic AI is already a major part of your current job.",
+   "priority": "medium",
+   "key": "linkedin:4496258197",
+   "jd": "AI Engineer | Front-Office Trading Team | Hong Kong I’m partnering with a leading technology-driven trading firm to hire an AI Engineer for its expanding front-office team in Hong Kong. You’ll build practical AI agents that automate real business workflows and improve how traders operate. This is an applied engineering role - not an ML research or model-training position. What We’re Looking For Strong hands-on experience building and deploying AI agents Agentic AI must represent a significant part of your current role Experience applying LLMs to real business workflows Familiarity with Claude, GPT or similar models Python preferred, although other programming languages are welcome Strong communication and problem-solving skills The Opportunity Build AI agents and automation used by front-office traders Integrate LLMs into internal applications and workflows Automate repetitive operational and trading processes Experiment with new agentic frameworks, models and development tools Work directly with users to identify problems and rapidly deliver solutions Help shape the firm’s broader adoption of applied AI Candidates from AI startups, B2B technology firms, consultancies and other industries are welcome. Financial-services experience is not required. Location: Hong Kong If you have built AI agents for real-world workflows and want to apply that experience within a front-office trading environment, please contact me at james.lin@bahpartners.com or apply directly through this ...",
+   "first_seen": "2026-12-01T07:44:09+00:00",
+   "last_seen": "2026-12-01T07:44:09+00:00"
   }
  }
 }
