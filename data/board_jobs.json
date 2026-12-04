@@ -3003,6 +3003,27 @@
    "jd": "Key Responsibilities: Assist in designing, developing, and implementing BI reports, dashboards, and data models tailored to client needs. Work closely with clients to gather requirements, understand business objectives, and conduct detailed data analysis to generate valuable insights. Develop clear and engaging visualizations in Power BI or Tableau that effectively communicate findings and support data-driven decision-making. Organize and structure data from various sources into scalable and efficient data models to underpin analysis and reporting. Perform data preparation, cleansing, reconciliation and integration using SQL and tools such as Alteryx, Python, Databricks or equivalent ETL platforms. Implement and configure end-to-end data platform infrastructure (on-premise or cloud-based) to support enterprise data ingestion, storage, and processing. Acquire knowledge of client industries, offer training, and support the adoption of BI tools and solutions. Keep up-to-date with the latest developments in BI, data analytics, and data engineering to continuously improve services and incorporate new tools as needed. Requirements Bachelor’s degree in Computer Science, Statistics, Data Analytics, Information Systems, or a related field. Minimum 2–4 years of hands-on experience in a data-focused role such as a Data Analyst, BI Analyst, BI Developer, BI Consultant or Data Engineer. Demonstrated expertise in turning business requirements into analytical reports and dashboards using ...",
    "first_seen": "2026-12-03T13:22:41+00:00",
    "last_seen": "2026-12-03T13:22:41+00:00"
+  },
+  "linkedin:4495468886": {
+   "source": "linkedin",
+   "external_id": "4495468886",
+   "title": "Python Data Engineer - Hong Kong - Up to $1.5Million HKD + Bonuses + Benefits",
+   "company": "Hunter Bond",
+   "url": "https://www.linkedin.com/jobs/view/4495468886",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "posted": "2026-12-03",
+   "posted_at": "2026-12-03",
+   "employment_type": "Full-time",
+   "score": 67,
+   "verdict": "Good stretch",
+   "role_family": "Data Engineering",
+   "summary": "Day to day you would build high-performance Python data pipelines and distributed services for a fintech trading platform — ingesting, orchestrating and distributing large volumes of market, trade and reference data — and work directly with quants, traders and analytics teams on reliability, throughput and data quality. It is a hands-on platform-engineering role in a small elite team, not a BI or reporting position.",
+   "priority": "medium",
+   "key": "linkedin:4495468886",
+   "jd": "⭐The Role: Python Data Engineer ❕The Client: Elite Scaling FinTech Start-Up 💵 Compensation: Up to $1,500,000 HKD + Bonuses + Benefits 📍Location: Hong Kong (Hybrid) We're looking for a Python Data Engineer to help engineer a next-gen, distributed data platform operating at the heart of a sophisticated fintech environment. This isn't your typical data engineering role. You'll be building the infrastructure responsible for ingesting, processing and distributing vast volumes of complex financial data, developing high-performance pipelines and scalable distributed services that power critical business functions. Working alongside the highest tier of engineers, quants and trading teams, you'll have genuine ownership over core platform architecture, with the opportunity to solve challenging engineering problems at scale. What You'll Be Working On: Engineering high-performance, scalable data pipelines and distributed services using Python Designing and building the core architecture of a centralised data platform Processing and orchestrating large-scale market, trade and reference data Tackling complex challenges around performance, reliability, throughput and data quality Working directly with trading, quantitative research and analytics teams to deliver mission-critical data solutions Who You Are: 2+ years experience in software engineering or data engineering A strong background in Python development , ideally within data-heavy or infrastructure-focused environments Experience ...",
+   "first_seen": "2026-12-04T09:13:48+00:00",
+   "last_seen": "2026-12-04T09:13:48+00:00"
   }
  }
 }
