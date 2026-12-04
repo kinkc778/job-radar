@@ -12720,6 +12720,51 @@
    "location": "Hong Kong, Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "lever:lalamove:2cc7379d-f364-47bc-9941-0550887c02e6": {
+   "first_seen": "2026-12-04T19:44:08+00:00",
+   "title": "Senior Data Product Manager",
+   "company": "Lalamove",
+   "url": "https://jobs.lever.co/lalamove/2cc7379d-f364-47bc-9941-0550887c02e6",
+   "source": "lever",
+   "xkey": "lalamove|senior data product manager",
+   "last_seen": "2026-12-04T19:44:08+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "efinancialcareers:dObCw8f78enqzKWF": {
+   "first_seen": "2026-12-04T19:44:08+00:00",
+   "title": "Senior Manager/Associate Director, Data & Insight",
+   "company": "Sun Life Financial, Inc.",
+   "url": "https://www.efinancialcareers.hk/jobs-Hong_Kong-Hong_Kong-Senior_ManagerAssociate_Director_Data__Insight.id25056631",
+   "source": "efinancialcareers",
+   "xkey": "sun life financial inc|senior manager associate director data insight",
+   "last_seen": "2026-12-04T19:44:08+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "efinancialcareers:Opc9u02OmvZ0I9xA": {
+   "first_seen": "2026-12-04T19:44:15+00:00",
+   "title": "Associate - Platforms & Analytics, Trading Development, Operations (12 months Contract)",
+   "company": "Hong Kong Exchanges and Clearing Limited",
+   "url": "https://www.efinancialcareers.hk/jobs-Hong_Kong-Hong_Kong-Associate_-_Platforms__Analytics_Trading_Development_Operations_12_months_Contract.id25056928",
+   "source": "efinancialcareers",
+   "xkey": "hong kong exchanges and clearing limited|associate platforms analytics trading development operations 12 months contract",
+   "last_seen": "2026-12-04T19:44:15+00:00",
+   "status": "emailed",
+   "score": 57,
+   "role_family": "Data Analytics / BI",
+   "location": "Hong Kong",
+   "salary": "",
+   "employment_type": "Contract"
   }
  },
  "runs": [
@@ -13524,6 +13569,42 @@
     "standardchartered": {
      "ok": true,
      "count": 50
+    }
+   }
+  },
+  {
+   "at": "2026-12-04T19:44:15+00:00",
+   "scanned": 678,
+   "new": 427,
+   "candidates": 1,
+   "evaluated": 1,
+   "matched": 1,
+   "emailed": 1,
+   "elapsed": 191,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 322
+    },
+    "linkedin": {
+     "ok": false,
+     "count": 0
+    },
+    "oracle": {
+     "ok": true,
+     "count": 61
+    },
+    "efinancialcareers": {
+     "ok": true,
+     "count": 170
+    },
+    "workable": {
+     "ok": true,
+     "count": 84
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 49
     }
    }
   }

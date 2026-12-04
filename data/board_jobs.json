@@ -3024,6 +3024,27 @@
    "jd": "⭐The Role: Python Data Engineer ❕The Client: Elite Scaling FinTech Start-Up 💵 Compensation: Up to $1,500,000 HKD + Bonuses + Benefits 📍Location: Hong Kong (Hybrid) We're looking for a Python Data Engineer to help engineer a next-gen, distributed data platform operating at the heart of a sophisticated fintech environment. This isn't your typical data engineering role. You'll be building the infrastructure responsible for ingesting, processing and distributing vast volumes of complex financial data, developing high-performance pipelines and scalable distributed services that power critical business functions. Working alongside the highest tier of engineers, quants and trading teams, you'll have genuine ownership over core platform architecture, with the opportunity to solve challenging engineering problems at scale. What You'll Be Working On: Engineering high-performance, scalable data pipelines and distributed services using Python Designing and building the core architecture of a centralised data platform Processing and orchestrating large-scale market, trade and reference data Tackling complex challenges around performance, reliability, throughput and data quality Working directly with trading, quantitative research and analytics teams to deliver mission-critical data solutions Who You Are: 2+ years experience in software engineering or data engineering A strong background in Python development , ideally within data-heavy or infrastructure-focused environments Experience ...",
    "first_seen": "2026-12-04T09:13:48+00:00",
    "last_seen": "2026-12-04T09:13:48+00:00"
+  },
+  "efinancialcareers:Opc9u02OmvZ0I9xA": {
+   "source": "efinancialcareers",
+   "external_id": "Opc9u02OmvZ0I9xA",
+   "title": "Associate - Platforms & Analytics, Trading Development, Operations (12 months Contract)",
+   "company": "Hong Kong Exchanges and Clearing Limited",
+   "url": "https://www.efinancialcareers.hk/jobs-Hong_Kong-Hong_Kong-Associate_-_Platforms__Analytics_Trading_Development_Operations_12_months_Contract.id25056928",
+   "location": "Hong Kong",
+   "salary": "",
+   "posted": "2026-12-04",
+   "posted_at": "2026-12-04",
+   "employment_type": "Contract",
+   "score": 57,
+   "verdict": "Adjacent stretch",
+   "role_family": "Data Analytics / BI",
+   "summary": "The posting is very thin — only a company blurb is provided — so this is judged mainly from the title. An 'Associate' in Platforms & Analytics within Trading Development & Operations at HKEX typically means supporting exchange trading platforms: gathering requirements, running data analysis and reporting, UAT and BAU operational support for market-facing systems. It is a 12-month contract rather than a structured graduate programme, and day-to-day work leans toward business/operations analysis in a capital-markets context rather than building data pipelines.",
+   "priority": "medium",
+   "key": "efinancialcareers:Opc9u02OmvZ0I9xA",
+   "jd": "Company Introduction: We're home to Asia's most dynamic and vibrant capital markets. Connecting capital, ideas, inspiration and innovation for deeper, more diverse and liquid global capital markets; providing greater choice and opportunity for our customers, each and every day. HKEX is a purpose-driven company. Our commitment to the long-term development of our business and our markets is articulated in our purpose: \"To Connect, Promote and Progress our Markets and the Communities they support f",
+   "first_seen": "2026-12-04T19:44:14+00:00",
+   "last_seen": "2026-12-04T19:44:14+00:00"
   }
  }
 }
