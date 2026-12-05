@@ -13215,6 +13215,126 @@
    "location": "Hong Kong, Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4489566493": {
+   "first_seen": "2026-12-05T14:16:01+00:00",
+   "title": "Lead Data Engineer – Data Products, GWAM Asia",
+   "company": "Manulife",
+   "url": "https://www.linkedin.com/jobs/view/4489566493",
+   "source": "linkedin",
+   "xkey": "manulife|lead data engineer data products gwam asia",
+   "last_seen": "2026-12-05T14:16:01+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4385281027": {
+   "first_seen": "2026-12-05T14:16:01+00:00",
+   "title": "Lead Data Scientist – Underwriting AI",
+   "company": "Manulife",
+   "url": "https://www.linkedin.com/jobs/view/4385281027",
+   "source": "linkedin",
+   "xkey": "manulife|lead data scientist underwriting ai",
+   "last_seen": "2026-12-05T14:16:01+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4351889958": {
+   "first_seen": "2026-12-05T14:16:01+00:00",
+   "title": "Senior Data Analyst",
+   "company": "Climind",
+   "url": "https://www.linkedin.com/jobs/view/4351889958",
+   "source": "linkedin",
+   "xkey": "climind|senior data analyst",
+   "last_seen": "2026-12-05T14:16:01+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4461857921": {
+   "first_seen": "2026-12-05T14:16:01+00:00",
+   "title": "Machine Learning Research Internship - PhD: 2027",
+   "company": "Susquehanna International Group",
+   "url": "https://www.linkedin.com/jobs/view/4461857921",
+   "source": "linkedin",
+   "xkey": "susquehanna international group|machine learning research internship phd 2027",
+   "last_seen": "2026-12-05T14:16:01+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Internship"
+  },
+  "linkedin:4497372810": {
+   "first_seen": "2026-12-05T14:16:01+00:00",
+   "title": "Principal Software Engineer",
+   "company": "Ambition",
+   "url": "https://www.linkedin.com/jobs/view/4497372810",
+   "source": "linkedin",
+   "xkey": "ambition|principal software engineer",
+   "last_seen": "2026-12-05T14:16:01+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4481197285": {
+   "first_seen": "2026-12-05T14:16:01+00:00",
+   "title": "Director, AI Platform & Governance",
+   "company": "Manulife",
+   "url": "https://www.linkedin.com/jobs/view/4481197285",
+   "source": "linkedin",
+   "xkey": "manulife|director ai platform governance",
+   "last_seen": "2026-12-05T14:16:01+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4490701655": {
+   "first_seen": "2026-12-05T14:16:12+00:00",
+   "title": "TRAINEE: Operational Resilience & Digital Transformation",
+   "company": "Societe Generale",
+   "url": "https://www.linkedin.com/jobs/view/4490701655",
+   "source": "linkedin",
+   "xkey": "societe generale|trainee operational resilience digital transformation",
+   "last_seen": "2026-12-05T14:16:12+00:00",
+   "status": "emailed",
+   "score": 60,
+   "role_family": "Other",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Graduate programme"
+  },
+  "linkedin:4405004430": {
+   "first_seen": "2026-12-05T14:16:12+00:00",
+   "title": "Electronic Engineer (Digital ASIC, Digital IC and FPGA)",
+   "company": "Advanced Semiconductor Integrations Limited",
+   "url": "https://www.linkedin.com/jobs/view/4405004430",
+   "source": "linkedin",
+   "xkey": "advanced semiconductor integrations limited|electronic engineer digital asic digital ic and fpga",
+   "last_seen": "2026-12-05T14:16:12+00:00",
+   "status": "low_score",
+   "score": 12,
+   "role_family": "Other",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
@@ -14083,6 +14203,42 @@
     "efinancialcareers": {
      "ok": true,
      "count": 174
+    },
+    "workable": {
+     "ok": true,
+     "count": 84
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 51
+    }
+   }
+  },
+  {
+   "at": "2026-12-05T14:16:12+00:00",
+   "scanned": 973,
+   "new": 590,
+   "candidates": 2,
+   "evaluated": 2,
+   "matched": 1,
+   "emailed": 1,
+   "elapsed": 277,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 322
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 311
+    },
+    "oracle": {
+     "ok": true,
+     "count": 61
+    },
+    "efinancialcareers": {
+     "ok": true,
+     "count": 176
     },
     "workable": {
      "ok": true,

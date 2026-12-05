@@ -3108,6 +3108,27 @@
    "jd": "Company Introduction Polymer Capital Management is a market-neutral, multi-manager investment platform based in and focused on Asia. Polymer combines established institutional support and deep knowledge of local financial markets with a dedication to discovering and developing the region's best investment talent. Polymer was established in conjunction with PAG, one of the world's largest Asia-focused alternative asset managers, in 2019. Job Responsibilities / Job Brief Data Analysis & Modeling: Collect, clean, and analyze vast datasets, including market data, PM position data, social media sentiment, alternative big data, and economic indicators, to uncover trading patterns, behavior patterns, and correlations Predictive Modeling: Develop and deploy machine learning, artificial intelligence, and statistical models to forecast market, industry sector, alpha, and security movements/rankings Testing & Evaluation: Rigorously hypothesis testing, evaluation, and refining models to ensure robustness of decision making Data Management: Handle the complex process of data preparation and management for model building and analysis Requirements Deep understanding of statistical & probability analysis and quantitative methods. Hands-on experience with state-of-the-art AI techniques (e.g. model training/fine-tuning, agent workflow development), with demonstrated project delivery. Proficiency in Python, with strong problem-solving abilities Experience with data manipulation and machine ...",
    "first_seen": "2026-12-05T04:18:27+00:00",
    "last_seen": "2026-12-05T04:18:27+00:00"
+  },
+  "linkedin:4490701655": {
+   "source": "linkedin",
+   "external_id": "4490701655",
+   "title": "TRAINEE: Operational Resilience & Digital Transformation",
+   "company": "Societe Generale",
+   "url": "https://www.linkedin.com/jobs/view/4490701655",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "posted": "2026-12-05",
+   "posted_at": "2026-12-05",
+   "employment_type": "Graduate programme",
+   "score": 60,
+   "verdict": "Plausible stretch",
+   "role_family": "Other",
+   "summary": "A graduate trainee seat in Societe Generale's Asia Operational Resilience & Business Continuity team, where the day-to-day is running resilience exercises, risk assessments, action tracking and management reporting for the region. The 'digital transformation' half of the role means building Power BI dashboards, exploring GenAI/Microsoft Copilot use cases, and automating manual reporting with Power Query and M365 tools. It is a risk/BCM role with a data-and-AI flavour rather than a data engineering or AI engineering job.",
+   "priority": "low",
+   "key": "linkedin:4490701655",
+   "jd": "Responsibilities We are looking for a curious, digitally savvy and innovative trainee to join our Asia Operational Resilience & Business Continuity team. This role is ideal for someone who enjoys thinking outside the box, challenging traditional ways of working, and using AI, data analytics and automation to develop smarter and more efficient solutions. Key Responsibilities Support regional Operational Resilience and Business Continuity initiatives and annual campaign, including exercises, testing, risk assessments, action tracking and management reporting. Support Operational Resilience Program Managers in the coordination and delivery of resilience activities. Develop and maintain Power BI dashboards to transform operational data into meaningful insights, trends and management information. Explore practical applications of Generative AI and Microsoft Copilot, including effective prompt design, information analysis, summarization and content generation. Identify opportunities to simplify, automate and digitalize existing processes and reporting. Support automation initiatives using tools such as Power Query and Microsoft 365. Analyze resilience exercises, testing results and operational data to identify trends, gaps and improvement opportunities. Prepare clear, concise and visually effective management presentations, dashboards and reports. Bring fresh ideas and actively challenge existing processes by asking: “Is there a smarter way to do this? Essential Profile required ...",
+   "first_seen": "2026-12-05T14:16:11+00:00",
+   "last_seen": "2026-12-05T14:16:11+00:00"
   }
  }
 }
