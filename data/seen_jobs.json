@@ -13335,6 +13335,96 @@
    "location": "Hong Kong, Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4465672259": {
+   "first_seen": "2026-12-05T23:06:55+00:00",
+   "title": "Lead Quantitative Scientist (Wagering)",
+   "company": "The Hong Kong Jockey Club",
+   "url": "https://www.linkedin.com/jobs/view/4465672259",
+   "source": "linkedin",
+   "xkey": "the hong kong jockey club|lead quantitative scientist wagering",
+   "last_seen": "2026-12-05T23:06:55+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Happy Valley, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4456212689": {
+   "first_seen": "2026-12-05T23:06:55+00:00",
+   "title": "(Senior) Customer Analytics & Data Science Manager (AI & Modeling)",
+   "company": "Bank of China (Hong Kong)",
+   "url": "https://www.linkedin.com/jobs/view/4456212689",
+   "source": "linkedin",
+   "xkey": "bank of china hong kong|senior customer analytics data science manager ai modeling",
+   "last_seen": "2026-12-05T23:06:55+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4498930418": {
+   "first_seen": "2026-12-05T23:07:17+00:00",
+   "title": "AI Search Engineer",
+   "company": "SearchApi",
+   "url": "https://www.linkedin.com/jobs/view/4498930418",
+   "source": "linkedin",
+   "xkey": "searchapi|ai search engineer",
+   "last_seen": "2026-12-05T23:07:17+00:00",
+   "status": "low_score",
+   "score": 25,
+   "role_family": "AI / ML Engineering",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4498923580": {
+   "first_seen": "2026-12-05T23:07:17+00:00",
+   "title": "AI Loop Engineer",
+   "company": "SearchApi",
+   "url": "https://www.linkedin.com/jobs/view/4498923580",
+   "source": "linkedin",
+   "xkey": "searchapi|ai loop engineer",
+   "last_seen": "2026-12-05T23:07:17+00:00",
+   "status": "emailed",
+   "score": 64,
+   "role_family": "AI / ML Engineering",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4455650115": {
+   "first_seen": "2026-12-05T23:07:17+00:00",
+   "title": "Data Analyst",
+   "company": "Millennium",
+   "url": "https://www.linkedin.com/jobs/view/4455650115",
+   "source": "linkedin",
+   "xkey": "millennium|data analyst",
+   "last_seen": "2026-12-05T23:07:17+00:00",
+   "status": "low_score",
+   "score": 53,
+   "role_family": "Data Analytics / BI",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4479335409": {
+   "first_seen": "2026-12-05T23:07:17+00:00",
+   "title": "Software Engineer - Elite Quant Trading Firm - Hong Kong",
+   "company": "BAH Partners",
+   "url": "https://www.linkedin.com/jobs/view/4479335409",
+   "source": "linkedin",
+   "xkey": "bah partners|software engineer elite quant trading firm hong kong",
+   "last_seen": "2026-12-05T23:07:17+00:00",
+   "status": "low_score",
+   "score": 45,
+   "role_family": "Other",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
@@ -14239,6 +14329,42 @@
     "efinancialcareers": {
      "ok": true,
      "count": 176
+    },
+    "workable": {
+     "ok": true,
+     "count": 84
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 51
+    }
+   }
+  },
+  {
+   "at": "2026-12-05T23:07:17+00:00",
+   "scanned": 992,
+   "new": 602,
+   "candidates": 4,
+   "evaluated": 4,
+   "matched": 1,
+   "emailed": 1,
+   "elapsed": 254,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 322
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 331
+    },
+    "oracle": {
+     "ok": true,
+     "count": 61
+    },
+    "efinancialcareers": {
+     "ok": true,
+     "count": 178
     },
     "workable": {
      "ok": true,

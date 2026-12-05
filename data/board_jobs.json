@@ -3129,6 +3129,48 @@
    "jd": "Responsibilities We are looking for a curious, digitally savvy and innovative trainee to join our Asia Operational Resilience & Business Continuity team. This role is ideal for someone who enjoys thinking outside the box, challenging traditional ways of working, and using AI, data analytics and automation to develop smarter and more efficient solutions. Key Responsibilities Support regional Operational Resilience and Business Continuity initiatives and annual campaign, including exercises, testing, risk assessments, action tracking and management reporting. Support Operational Resilience Program Managers in the coordination and delivery of resilience activities. Develop and maintain Power BI dashboards to transform operational data into meaningful insights, trends and management information. Explore practical applications of Generative AI and Microsoft Copilot, including effective prompt design, information analysis, summarization and content generation. Identify opportunities to simplify, automate and digitalize existing processes and reporting. Support automation initiatives using tools such as Power Query and Microsoft 365. Analyze resilience exercises, testing results and operational data to identify trends, gaps and improvement opportunities. Prepare clear, concise and visually effective management presentations, dashboards and reports. Bring fresh ideas and actively challenge existing processes by asking: “Is there a smarter way to do this? Essential Profile required ...",
    "first_seen": "2026-12-05T14:16:11+00:00",
    "last_seen": "2026-12-05T14:16:11+00:00"
+  },
+  "linkedin:4498923580": {
+   "source": "linkedin",
+   "external_id": "4498923580",
+   "title": "AI Loop Engineer",
+   "company": "SearchApi",
+   "url": "https://www.linkedin.com/jobs/view/4498923580",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "posted": "2026-12-05",
+   "posted_at": "2026-12-05",
+   "employment_type": "Full-time",
+   "score": 64,
+   "verdict": "Plausible stretch",
+   "role_family": "AI / ML Engineering",
+   "summary": "At SearchApi you would design and operate autonomous LLM 'loops' across the company: agents that detect a broken SERP parser, reproduce it, write a fix and open a PR; triage Intercom support tickets against the live API; post monitoring diagnoses in Slack; and keep docs in sync. Around that you build shared plumbing (MCP servers, scoped permissions, audit logs, kill switches), run evals for every loop, and manage model/harness routing and token spend. Stack is Ruby on Rails/PostgreSQL plus Python or TypeScript for agent tooling, with Claude Code, Codex and the OpenAI/Anthropic SDKs.",
+   "priority": "medium",
+   "key": "linkedin:4498923580",
+   "jd": "We are looking for an engineer who builds the AI loops that run SearchApi. A parser breaks at 3am, and by breakfast a fix PR with a passing test is waiting for review. A customer writes in, and an answer is already drafted and checked against the live API. You'll build loops like these across engineering, support, and the rest of the company, and make sure they're right. About SearchApi SearchApi is a real-time SERP API delivering structured data from 100+ search engines and sources, including Google Search, Google Shopping, Google Jobs, Bing, Baidu, YouTube, Amazon, and many more. We power production workloads for Fortune 500 companies, AI startups, and developers who need reliable search data at scale. We're a lean, profitable, bootstrapped team. No VC pressure, no bloat. Just people shipping real products to real customers. 🔁 What We Mean By a Loop A loop notices something (a failed check, a new ticket, a metric dipping), gathers context, does the work, checks its own result, and hands off to a human for anything irreversible. Every human correction becomes a new eval case. If it can't check its own work, it's not a loop yet. It's a chatbot with ambitions. 🎯 Why Join Us? The whole company is your playground. Engineering, support, docs, ops. If it's repetitive, it's in scope. Your users are your teammates. You'll know within a week whether something helps. Real stakes. Your loops touch production code and real customers. An AI-native team. Everyone already uses AI daily ...",
+   "first_seen": "2026-12-05T23:07:14+00:00",
+   "last_seen": "2026-12-05T23:07:14+00:00"
+  },
+  "linkedin:4455650115": {
+   "source": "linkedin",
+   "external_id": "4455650115",
+   "title": "Data Analyst",
+   "company": "Millennium",
+   "url": "https://www.linkedin.com/jobs/view/4455650115",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "posted": "2026-12-05",
+   "posted_at": "2026-12-05",
+   "employment_type": "Full-time",
+   "score": 53,
+   "verdict": "Weak fit — finance domain gap",
+   "role_family": "Data Analytics / BI",
+   "summary": "This is a buy-side data analyst seat embedded in a public equities investment team running a quantamental strategy. Day to day you would source and vet alternative datasets, build ingestion/cleaning/mapping workflows, backtest whether a signal actually predicts revenue or KPI inflections, and translate findings into investment views for portfolio managers, including light 3-statement modelling support. It is as much an investment-research role as a data role.",
+   "priority": "low",
+   "key": "linkedin:4455650115",
+   "jd": "We are looking for a Data Analyst to join a public equities investment team pursuing a quantamental strategy across alternative data and fundamental research. The role is centered on sourcing, validating, and scaling differentiated datasets that can improve security selection and deepen our understanding of company-specific and industry-level inflections. You should be equally comfortable working with messy data, testing hypotheses rigorously, and framing outputs in an investment context. Responsibilities Build and maintain workflows to ingest, clean, map, and analyze large-scale structured and unstructured datasets Evaluate alternative data for relevance, integrity, coverage, timeliness, and predictive power Conduct signal testing and backtesting to determine whether a dataset adds value to the investment process Work closely with the investment team to turn raw data into actionable views on revenue trends, KPIs, competitive dynamics, and inflection points Use AI agents and automation to accelerate research, tool-building, and internal processes Support basic 3-statement modeling and connect data findings to fundamental underwriting Requirements 1–3 years of experience, ideally at an alternative data vendor in research, product, or analytics Strong Python and SQL skills Demonstrated interest in public markets investing and differentiated research Ability to distinguish signal from noise and apply judgment, not just run analysis High ownership, speed, and intellectual ...",
+   "first_seen": "2026-12-05T23:07:14+00:00",
+   "last_seen": "2026-12-05T23:07:14+00:00"
   }
  }
 }
