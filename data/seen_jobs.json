@@ -13515,6 +13515,51 @@
    "location": "Central, Hong Kong Island, Hong Kong",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4489382650": {
+   "first_seen": "2026-12-06T23:18:26+00:00",
+   "title": "Solution Advisor Expert (AI Expertise)",
+   "company": "SAP",
+   "url": "https://www.linkedin.com/jobs/view/4489382650",
+   "source": "linkedin",
+   "xkey": "sap|solution advisor expert ai expertise",
+   "last_seen": "2026-12-06T23:18:26+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "efinancialcareers:Lk9h9PvgME6HarTo": {
+   "first_seen": "2026-12-06T23:18:26+00:00",
+   "title": "Cybersecurity Transformation Lead - Technology Consulting",
+   "company": "KPMG",
+   "url": "https://www.efinancialcareers.hk/jobs-Hong_Kong-Hong_Kong-Cybersecurity_Transformation_Lead_-_Technology_Consulting.id25044293",
+   "source": "efinancialcareers",
+   "xkey": "kpmg|cybersecurity transformation lead technology consulting",
+   "last_seen": "2026-12-06T23:18:26+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4466028314": {
+   "first_seen": "2026-12-06T23:18:40+00:00",
+   "title": "Data Engineer",
+   "company": "Tower Research Capital",
+   "url": "https://www.linkedin.com/jobs/view/4466028314",
+   "source": "linkedin",
+   "xkey": "tower research capital|data engineer",
+   "last_seen": "2026-12-06T23:18:40+00:00",
+   "status": "low_score",
+   "score": 45,
+   "role_family": "Data Engineering",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
@@ -14527,6 +14572,42 @@
     "efinancialcareers": {
      "ok": true,
      "count": 176
+    },
+    "workable": {
+     "ok": true,
+     "count": 85
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 51
+    }
+   }
+  },
+  {
+   "at": "2026-12-06T23:18:40+00:00",
+   "scanned": 971,
+   "new": 582,
+   "candidates": 1,
+   "evaluated": 1,
+   "matched": 0,
+   "emailed": 0,
+   "elapsed": 314,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 321
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 314
+    },
+    "oracle": {
+     "ok": true,
+     "count": 61
+    },
+    "efinancialcareers": {
+     "ok": true,
+     "count": 172
     },
     "workable": {
      "ok": true,
