@@ -13425,6 +13425,36 @@
    "location": "Hong Kong, Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4498927688": {
+   "first_seen": "2026-12-06T03:55:44+00:00",
+   "title": "Data Analyst, Service Operations - Hong Kong",
+   "company": "Tesla",
+   "url": "https://www.linkedin.com/jobs/view/4498927688",
+   "source": "linkedin",
+   "xkey": "tesla|data analyst service operations hong kong",
+   "last_seen": "2026-12-06T03:55:44+00:00",
+   "status": "emailed",
+   "score": 74,
+   "role_family": "Data Analytics / BI",
+   "location": "Sha Tin District, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "efinancialcareers:zOOq1037rTpvieRx": {
+   "first_seen": "2026-12-06T03:55:44+00:00",
+   "title": "Python Quantitative Developer",
+   "company": "Tribus",
+   "url": "https://www.efinancialcareers.hk/jobs-Hong_Kong-Hong_Kong-Python_Quantitative_Developer.id25044108",
+   "source": "efinancialcareers",
+   "xkey": "tribus|python quantitative developer",
+   "last_seen": "2026-12-06T03:55:44+00:00",
+   "status": "low_score",
+   "score": 42,
+   "role_family": "Data Engineering",
+   "location": "Hong Kong",
+   "salary": "HK$1m - HK$4m",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
@@ -14365,6 +14395,42 @@
     "efinancialcareers": {
      "ok": true,
      "count": 178
+    },
+    "workable": {
+     "ok": true,
+     "count": 84
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 51
+    }
+   }
+  },
+  {
+   "at": "2026-12-06T03:55:44+00:00",
+   "scanned": 960,
+   "new": 574,
+   "candidates": 2,
+   "evaluated": 2,
+   "matched": 1,
+   "emailed": 1,
+   "elapsed": 294,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 322
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 295
+    },
+    "oracle": {
+     "ok": true,
+     "count": 61
+    },
+    "efinancialcareers": {
+     "ok": true,
+     "count": 177
     },
     "workable": {
      "ok": true,
