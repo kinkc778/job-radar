@@ -13455,6 +13455,66 @@
    "location": "Hong Kong",
    "salary": "HK$1m - HK$4m",
    "employment_type": "Full-time"
+  },
+  "linkedin:4465077519": {
+   "first_seen": "2026-12-06T14:22:57+00:00",
+   "title": "Quantitative Trading & Research - AI Scientist, Quantitative Research - Associate/ Vice President",
+   "company": "JPMorganChase",
+   "url": "https://www.linkedin.com/jobs/view/4465077519",
+   "source": "linkedin",
+   "xkey": "jpmorganchase|quantitative trading research ai scientist quantitative research associate vice president",
+   "last_seen": "2026-12-06T14:22:57+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4447137155": {
+   "first_seen": "2026-12-06T14:22:57+00:00",
+   "title": "Manager, AI Engineer",
+   "company": "Sunlife",
+   "url": "https://www.linkedin.com/jobs/view/4447137155",
+   "source": "linkedin",
+   "xkey": "sunlife|manager ai engineer",
+   "last_seen": "2026-12-06T14:22:57+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Kowloon, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "efinancialcareers:BuKKP8O6cV8l3XSU": {
+   "first_seen": "2026-12-06T14:23:03+00:00",
+   "title": "AI Product Owner | Top-Tier US Private Bank",
+   "company": "Hays",
+   "url": "https://www.efinancialcareers.hk/jobs-Hong_Kong-Hong_Kong-AI_Product_Owner__Top-Tier_US_Private_Bank.id25044091",
+   "source": "efinancialcareers",
+   "xkey": "hays|ai product owner top tier us private bank",
+   "last_seen": "2026-12-06T14:23:03+00:00",
+   "status": "low_score",
+   "score": 34,
+   "role_family": "Other",
+   "location": "Hong Kong",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "workable:410868d3-d509-4a3b-9f22-42b01cd6bec2": {
+   "first_seen": "2026-12-06T14:23:03+00:00",
+   "title": "Multimedia Designer (Content Creation | AI Applications)",
+   "company": "Konew FinTech Corporation Limited",
+   "url": "https://jobs.workable.com/view/92LHsmGeiHSbMjpJEBmRYw/multimedia-designer-(content-creation-%7C-ai-applications)-in-central-at-konew-fintech-corporation-limited",
+   "source": "workable",
+   "xkey": "konew fintech corporation limited|multimedia designer content creation ai applications",
+   "last_seen": "2026-12-06T14:23:03+00:00",
+   "status": "low_score",
+   "score": 8,
+   "role_family": "Other",
+   "location": "Central, Hong Kong Island, Hong Kong",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
@@ -14435,6 +14495,42 @@
     "workable": {
      "ok": true,
      "count": 84
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 51
+    }
+   }
+  },
+  {
+   "at": "2026-12-06T14:23:03+00:00",
+   "scanned": 971,
+   "new": 583,
+   "candidates": 2,
+   "evaluated": 2,
+   "matched": 0,
+   "emailed": 0,
+   "elapsed": 289,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 321
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 309
+    },
+    "oracle": {
+     "ok": true,
+     "count": 61
+    },
+    "efinancialcareers": {
+     "ok": true,
+     "count": 176
+    },
+    "workable": {
+     "ok": true,
+     "count": 85
     },
     "standardchartered": {
      "ok": true,
