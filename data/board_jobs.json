@@ -3192,6 +3192,27 @@
    "jd": "What to Expect: Tesla is looking for an enthusiastic and experienced Data Analyst to support our Service Operations business across regions in APAC. You will turn data into clear, strategic actions that improve profitability and service value, and you will go beyond spreadsheets and reporting. You will have the opportunity to shape and continuously improve how we make decisions with data. What You'll Do Build and maintain tools, dashboards, and platforms that give end-to-end visibility into service operations across multiple regions. Run deep-dive analyses of service operation costs across APAC markets. Identify inefficiencies and opportunities for optimization. Automate daily operational workflows to eliminate manual processes and drive operational excellence. Coverage includes, but is not limited to, workshop, front of house, tooling, parts, and financial reporting. Query and analyze large-scale datasets with SQL to uncover market trends, exceptions, and actionable insights. Develop Python-based automation scripts (with SI tooling) and data pipelines for data extraction, transformation, reporting, and simulation modeling. Provide proactive analyses that drive business programs and informed decisions. Support leadership with dashboards, ad-hoc analyses, risk assessments, and quarterly operational summaries. Drive continuous improvement through data-driven storytelling and cross-cultural collaboration. Independently manage multiple analytical projects, platform builds, and ...",
    "first_seen": "2026-12-06T03:55:42+00:00",
    "last_seen": "2026-12-06T03:55:42+00:00"
+  },
+  "linkedin:4498084487": {
+   "source": "linkedin",
+   "external_id": "4498084487",
+   "title": "AI Application Engineer",
+   "company": "Chow Tai Fook Jewellery Group",
+   "url": "https://www.linkedin.com/jobs/view/4498084487",
+   "location": "Kwai Tsing District, Hong Kong SAR",
+   "salary": "",
+   "posted": "2026-12-07",
+   "posted_at": "2026-12-07",
+   "employment_type": "Full-time",
+   "score": 73,
+   "verdict": "Good stretch",
+   "role_family": "AI / ML Engineering",
+   "summary": "The role builds and maintains enterprise AI assistants and RAG modules for a Hong Kong-based group IT team: document ingestion (OCR, cleansing, chunking), hybrid search and re-ranking across Traditional Chinese, Simplified Chinese and English, prompt/citation/permission handling, plus evaluation cases, regression tests, deployment support and user training. It is a hands-on application-engineering job integrating knowledge services via APIs and MCP rather than a research or modelling role.",
+   "priority": "high",
+   "key": "linkedin:4498084487",
+   "jd": "About the Job As AI Application Engineer, you will develop enterprise AI applications, AI assistants, workflow automations and related modules, including knowledge-enabled and RAG features. You will deliver defined application modules, backend services and integrations using existing components, and support testing, deployment and ongoing improvement. You will join a Hong Kong-based team that supports the Group’s international development, working with colleagues across Mainland China, Hong Kong, Macau and overseas. Key Responsibilities: Develop application modules, backend services, APIs and tool-calling integrations using existing components, with input validation, error handling and permission checks. Build document ingestion and processing pipelines, including OCR, cleansing and chunking; maintain reliable index updates and failure recovery. Improve retrieval across Traditional Chinese, Simplified Chinese and English using hybrid search and re-ranking; maintain prompts, citations and permission filtering. Integrate knowledge services through APIs and MCP, and work with knowledge owners to review and remove outdated content. Create evaluation cases and regression tests for answer quality, citations, conflicting or outdated content and access boundaries; troubleshoot integration and production issues with technical colleagues. Clarify requirements and acceptance criteria with users, support deployment, and maintain technical and operating documentation. Support MVPs or ...",
+   "first_seen": "2026-12-07T16:55:57+00:00",
+   "last_seen": "2026-12-07T16:55:57+00:00"
   }
  }
 }
