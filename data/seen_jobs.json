@@ -13905,6 +13905,51 @@
    "location": "Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "efinancialcareers:5utR2P3X6LPj2CEn": {
+   "first_seen": "2026-12-08T05:43:00+00:00",
+   "title": "Business Analytics Manager",
+   "company": "Morgan McKinley",
+   "url": "https://www.efinancialcareers.hk/jobs-Hong_Kong-Hong_Kong-Business_Analytics_Manager.id25063104",
+   "source": "efinancialcareers",
+   "xkey": "morgan mckinley|business analytics manager",
+   "last_seen": "2026-12-08T05:43:00+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "efinancialcareers:lL4La1Rxw4I76jbk": {
+   "first_seen": "2026-12-08T05:43:00+00:00",
+   "title": "Senior Manager, Data Integration & Innovation -DMD",
+   "company": "Industrial and Commercial Bank of China (Asia) Limited",
+   "url": "https://www.efinancialcareers.hk/jobs-Hong_Kong-Hong_Kong-Senior_Manager_Data_Integration__Innovation_-DMD.id25047067",
+   "source": "efinancialcareers",
+   "xkey": "industrial and commercial bank of china asia limited|senior manager data integration innovation dmd",
+   "last_seen": "2026-12-08T05:43:00+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "greenhouse:bybit:5039767101": {
+   "first_seen": "2026-12-08T05:43:12+00:00",
+   "title": "Data Warehouse Engineer",
+   "company": "Bybit",
+   "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5039767101",
+   "source": "greenhouse",
+   "xkey": "bybit|data warehouse engineer",
+   "last_seen": "2026-12-08T05:43:12+00:00",
+   "status": "emailed",
+   "score": 65,
+   "role_family": "Data Engineering",
+   "location": "Abu Dhabi, UAE; Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
@@ -14997,6 +15042,42 @@
     "standardchartered": {
      "ok": true,
      "count": 51
+    }
+   }
+  },
+  {
+   "at": "2026-12-08T05:43:12+00:00",
+   "scanned": 697,
+   "new": 441,
+   "candidates": 1,
+   "evaluated": 1,
+   "matched": 1,
+   "emailed": 1,
+   "elapsed": 316,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 330
+    },
+    "linkedin": {
+     "ok": false,
+     "count": 0
+    },
+    "oracle": {
+     "ok": true,
+     "count": 62
+    },
+    "efinancialcareers": {
+     "ok": true,
+     "count": 177
+    },
+    "workable": {
+     "ok": true,
+     "count": 85
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 49
     }
    }
   }

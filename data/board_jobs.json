@@ -3213,6 +3213,27 @@
    "jd": "About the Job As AI Application Engineer, you will develop enterprise AI applications, AI assistants, workflow automations and related modules, including knowledge-enabled and RAG features. You will deliver defined application modules, backend services and integrations using existing components, and support testing, deployment and ongoing improvement. You will join a Hong Kong-based team that supports the Group’s international development, working with colleagues across Mainland China, Hong Kong, Macau and overseas. Key Responsibilities: Develop application modules, backend services, APIs and tool-calling integrations using existing components, with input validation, error handling and permission checks. Build document ingestion and processing pipelines, including OCR, cleansing and chunking; maintain reliable index updates and failure recovery. Improve retrieval across Traditional Chinese, Simplified Chinese and English using hybrid search and re-ranking; maintain prompts, citations and permission filtering. Integrate knowledge services through APIs and MCP, and work with knowledge owners to review and remove outdated content. Create evaluation cases and regression tests for answer quality, citations, conflicting or outdated content and access boundaries; troubleshoot integration and production issues with technical colleagues. Clarify requirements and acceptance criteria with users, support deployment, and maintain technical and operating documentation. Support MVPs or ...",
    "first_seen": "2026-12-07T16:55:57+00:00",
    "last_seen": "2026-12-07T16:55:57+00:00"
+  },
+  "greenhouse:bybit:5039767101": {
+   "source": "greenhouse",
+   "external_id": "bybit:5039767101",
+   "title": "Data Warehouse Engineer",
+   "company": "Bybit",
+   "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5039767101",
+   "location": "Abu Dhabi, UAE; Hong Kong SAR",
+   "salary": "",
+   "posted": "2026-12-07",
+   "posted_at": "2026-12-07",
+   "employment_type": "Full-time",
+   "score": 65,
+   "verdict": "Good stretch",
+   "role_family": "Data Engineering",
+   "summary": "The role builds and optimises Bybit's shared data warehouse across batch and real-time workloads — consolidating pipelines into reusable datasets, building user tagging/segmentation tables for campaign operations, and producing user/product feature libraries for recommendation algorithms. It also covers warehouse modelling from business requirements plus data quality checks, monitoring and alerting. It is a hands-on DW/BI engineering position inside a fast-moving crypto exchange.",
+   "priority": "medium",
+   "key": "greenhouse:bybit:5039767101",
+   "jd": "<div class=\"content-intro\"><p><strong>About Us</strong></p> <div data-page-id=\"HladdPLXIoNz4nxkqkCuk4rAs8v\" data-lark-html-role=\"root\" data-docx-has-block-data=\"false\"> <div class=\"ace-line ace-line old-record-id-XCikdRR2xoZIjdxtCKcuOflrs8d\">Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance.</div> <div class=\"ace-line ace-line old-record-id-IF06dI0MPoBwYfxbZ4zui13HsoC\">&nbsp;</div> <div class=\"ace-line ace-line old-record-id-X5EbdOwvMoYuOmxQBbuueUEDsDd\">Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where talent is empowered to drive real impact at the global scale. Supported by 24/7 multilingual customer service and a strong commitment to innovation, we are shaping the future of finance through technology, collaboration, and bold execution.</div> <div class=\"ace-line ace-line old-record-id-LtVud2dO7oglqJxxZoOucqjJsPc\">&nbsp;</div> <div class=\"ace-line ace-line ...",
+   "first_seen": "2026-12-08T05:43:11+00:00",
+   "last_seen": "2026-12-08T05:43:11+00:00"
   }
  }
 }
