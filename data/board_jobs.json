@@ -3234,6 +3234,48 @@
    "jd": "<div class=\"content-intro\"><p><strong>About Us</strong></p> <div data-page-id=\"HladdPLXIoNz4nxkqkCuk4rAs8v\" data-lark-html-role=\"root\" data-docx-has-block-data=\"false\"> <div class=\"ace-line ace-line old-record-id-XCikdRR2xoZIjdxtCKcuOflrs8d\">Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by world-class technology and a user-first mindset, Bybit delivers a seamless ecosystem across trading, payments, wealth management, custody, institutional services, and Web3 — connecting users to the future of digital finance.</div> <div class=\"ace-line ace-line old-record-id-IF06dI0MPoBwYfxbZ4zui13HsoC\">&nbsp;</div> <div class=\"ace-line ace-line old-record-id-X5EbdOwvMoYuOmxQBbuueUEDsDd\">Our core values define how we build. We listen, care and improve to create products and experiences that put users first. Backed by a global team of ambitious builders, problem-solvers, and innovators, we foster a high-performance and fast-moving environment where talent is empowered to drive real impact at the global scale. Supported by 24/7 multilingual customer service and a strong commitment to innovation, we are shaping the future of finance through technology, collaboration, and bold execution.</div> <div class=\"ace-line ace-line old-record-id-LtVud2dO7oglqJxxZoOucqjJsPc\">&nbsp;</div> <div class=\"ace-line ace-line ...",
    "first_seen": "2026-12-08T05:43:11+00:00",
    "last_seen": "2026-12-08T05:43:11+00:00"
+  },
+  "linkedin:4498679321": {
+   "source": "linkedin",
+   "external_id": "4498679321",
+   "title": "Data Engineering Graduate Programme (Apr 2027 start date)",
+   "company": "FDM Group",
+   "url": "https://www.linkedin.com/jobs/view/4498679321",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "posted": "2026-12-08",
+   "posted_at": "2026-12-08",
+   "employment_type": "Graduate programme",
+   "score": 88,
+   "verdict": "Strong fit",
+   "role_family": "Data Engineering",
+   "summary": "FDM's Data Engineering Graduate Programme puts you through up to 12 weeks of paid Skills Lab training (ETL, PySpark, Hadoop, Databricks, AI/ML) before deploying you as a consultant on client data projects. Day to day you would build and optimise ETL pipelines, migrate on-prem data to cloud warehouses, write SQL, support data lake and governance work, and build CI/CD for data infrastructure as code. It is a consultancy model, so the exact client and stack vary by assignment.",
+   "priority": "high",
+   "key": "linkedin:4498679321",
+   "jd": "Shape the Future of Data and AI with Us! The age of data-driven transformation and AI-powered solutions is here, and we are at the forefront of this revolution. At FDM, we collaborate with forward-thinking clients on cutting-edge projects that harness the potential of data and artificial intelligence to redefine industries. From designing intelligent systems to building scalable data architectures, our work fuels innovation at every level. About the Role Develop and optimize ETL pipelines Execute data migration from on-prem systems to cloud data warehouses Support the implementation and maintenance of data lake architecture Write and optimize SQL queries for data processing and manipulation Independently extract and prepare data from various source systems Develop CI/CD pipelines for data infrastructure as code deployment Support data governance initiatives and metadata management Technical requirements Bachelor's degree in Computer Science, Information System, or Engineering is preferred. Data related degrees are also welcome Demonstrable proficiency in Python programming and ETL Strong understanding of SQL and relational database concepts Solid understanding of data structures, algorithms, and computational complexity Working knowledge of cloud platforms and version control is a plus What We’re Looking For Technical Skills : Showcase it to us through your work or passion projects. Problem Solvers : Ability to approach challenges creatively and analytically. Collaborators ...",
+   "first_seen": "2026-12-08T22:24:15+00:00",
+   "last_seen": "2026-12-08T22:24:15+00:00"
+  },
+  "linkedin:4489759067": {
+   "source": "linkedin",
+   "external_id": "4489759067",
+   "title": "Graduate AI Consultant (2027 Intake)",
+   "company": "Arup",
+   "url": "https://www.linkedin.com/jobs/view/4489759067",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "posted": "2026-12-08",
+   "posted_at": "2026-12-08",
+   "employment_type": "Graduate programme",
+   "score": 84,
+   "verdict": "Strong fit",
+   "role_family": "AI / ML Engineering",
+   "summary": "Arup's Advanced Digital Engineering team is hiring a Graduate AI Consultant in Hong Kong to build and ship digital/AI solutions for engineering and design clients — hands-on coding, data processing, and requirements gathering with multidisciplinary teams. It is a structured graduate programme with mentoring and client-facing delivery rather than a pure research or data-platform role. The ad is moderately detailed but light on the specific AI stack, so fit is judged largely from the title and listed criteria.",
+   "priority": "high",
+   "key": "linkedin:4489759067",
+   "jd": "See it differently You see the world through a unique lens and that’s exactly what we need. We embrace how you see things differently – it’s essential for creating a sustainable future. Arup is a global consultancy with advisory and technical expertise across more than 150 disciplines. We guide, plan and design the future of the built environment. Globally, each year we recruit hundreds of graduates and students who help us see things differently and solve the most complex challenges facing our clients, climate and communities. The Opportunity Our Advanced Digital Engineering team is looking for a Graduate AI Consultant to join us in Hong Kong. What You Will Do Collaborate with multidisciplinary engineering, design and digital teams to deliver digital projects from concept through to implementation. Develop, test and maintain high-quality code, taking a hands-on role in programming, data processing and solution development.. Engage with clients and internal stakeholders to gather requirements, communicate technical concepts clearly and keep delivery aligned with business needs. Our Graduate Experience Offers You Purpose-driven work: Join an employee-owned team tackling climate, biodiversity, and social challenges, aligned with the UN’s Sustainable Development Goals. Create remarkable outcomes: We trust you to explore challenges, drive change, and create lasting outcomes for our clients, climate and communities. Inclusive culture: Your unique perspective matters. We celebrate ...",
+   "first_seen": "2026-12-08T22:24:15+00:00",
+   "last_seen": "2026-12-08T22:24:15+00:00"
   }
  }
 }
