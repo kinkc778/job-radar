@@ -14475,6 +14475,201 @@
    "location": "Hong Kong, Hong Kong SAR",
    "salary": "",
    "employment_type": "Contract"
+  },
+  "linkedin:4479340276": {
+   "first_seen": "2026-12-09T07:42:01+00:00",
+   "title": "Assistant Manager - Data Analytics & Engineering",
+   "company": "Sun Hung Kai Properties Limited",
+   "url": "https://www.linkedin.com/jobs/view/4479340276",
+   "source": "linkedin",
+   "xkey": "sun hung kai properties limited|assistant manager data analytics engineering",
+   "last_seen": "2026-12-09T07:42:01+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "efinancialcareers:WsIBHL1CC12BpqqG": {
+   "first_seen": "2026-12-09T07:42:01+00:00",
+   "title": "Sr. Project Manager Market Data, IT",
+   "company": "CITIC Securities International Company Limited",
+   "url": "https://www.efinancialcareers.hk/jobs-Hong_Kong-Hong_Kong-Sr_Project_Manager_Market_Data_IT.id24794308",
+   "source": "efinancialcareers",
+   "xkey": "citic securities international company limited|sr project manager market data it",
+   "last_seen": "2026-12-09T07:42:01+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "efinancialcareers:vRlSU9N0PbJd28uf": {
+   "first_seen": "2026-12-09T07:42:01+00:00",
+   "title": "VP/ED, Fixed Income Derivative Solutions, Global Capital Markets, Hong Kong",
+   "company": "Morgan Stanley",
+   "url": "https://www.efinancialcareers.hk/jobs-Hong_Kong-Hong_Kong-VPED_Fixed_Income_Derivative_Solutions_Global_Capital_Markets_Hong_Kong.id24768469",
+   "source": "efinancialcareers",
+   "xkey": "morgan stanley|vp ed fixed income derivative solutions global capital markets hong kong",
+   "last_seen": "2026-12-09T07:42:01+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "efinancialcareers:Fpup4c1AzUD0jKQp": {
+   "first_seen": "2026-12-09T07:42:01+00:00",
+   "title": "Ultra-low latency Trading Solution Developer, Vice President, Institutional Securities Technology",
+   "company": "Morgan Stanley",
+   "url": "https://www.efinancialcareers.hk/jobs-Hong_Kong-Hong_Kong-Ultra-low_latency_Trading_Solution_Developer_Vice_President_Institutional_Securities_Technology.id24768532",
+   "source": "efinancialcareers",
+   "xkey": "morgan stanley|ultra low latency trading solution developer vice president institutional securities technology",
+   "last_seen": "2026-12-09T07:42:01+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4496887902": {
+   "first_seen": "2026-12-09T07:42:34+00:00",
+   "title": "AI Development Engineer",
+   "company": "EClinCloud",
+   "url": "https://www.linkedin.com/jobs/view/4496887902",
+   "source": "linkedin",
+   "xkey": "eclincloud|ai development engineer",
+   "last_seen": "2026-12-09T07:42:34+00:00",
+   "status": "emailed",
+   "score": 65,
+   "role_family": "AI / ML Engineering",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4500213286": {
+   "first_seen": "2026-12-09T07:42:34+00:00",
+   "title": "ML Research Engineering",
+   "company": "Finelite金融阶",
+   "url": "https://www.linkedin.com/jobs/view/4500213286",
+   "source": "linkedin",
+   "xkey": "finelite|ml research engineering",
+   "last_seen": "2026-12-09T07:42:34+00:00",
+   "status": "low_score",
+   "score": 30,
+   "role_family": "AI / ML Engineering",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4499822606": {
+   "first_seen": "2026-12-09T07:42:34+00:00",
+   "title": "Data & AI Solutions Consultant",
+   "company": "Astrelis",
+   "url": "https://www.linkedin.com/jobs/view/4499822606",
+   "source": "linkedin",
+   "xkey": "astrelis|data ai solutions consultant",
+   "last_seen": "2026-12-09T07:42:34+00:00",
+   "status": "low_score",
+   "score": 53,
+   "role_family": "Solution Engineering",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4499313789": {
+   "first_seen": "2026-12-09T07:42:34+00:00",
+   "title": "Data Analyst (Dashboard & Visualization)",
+   "company": "Neo Derm",
+   "url": "https://www.linkedin.com/jobs/view/4499313789",
+   "source": "linkedin",
+   "xkey": "neo derm|data analyst dashboard visualization",
+   "last_seen": "2026-12-09T07:42:34+00:00",
+   "status": "emailed",
+   "score": 62,
+   "role_family": "Data Analytics / BI",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4499089311": {
+   "first_seen": "2026-12-09T07:42:34+00:00",
+   "title": "Data Analyst (PowerBI)",
+   "company": "Gravitas Recruitment Group (Global) Ltd",
+   "url": "https://www.linkedin.com/jobs/view/4499089311",
+   "source": "linkedin",
+   "xkey": "gravitas recruitment group global ltd|data analyst powerbi",
+   "last_seen": "2026-12-09T07:42:34+00:00",
+   "status": "low_score",
+   "score": 30,
+   "role_family": "Data Analytics / BI",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4485272988": {
+   "first_seen": "2026-12-09T07:42:34+00:00",
+   "title": "Software Engineer, Framework Engineering",
+   "company": "Nex",
+   "url": "https://www.linkedin.com/jobs/view/4485272988",
+   "source": "linkedin",
+   "xkey": "nex|software engineer framework engineering",
+   "last_seen": "2026-12-09T07:42:34+00:00",
+   "status": "low_score",
+   "score": 22,
+   "role_family": "Other",
+   "location": "Sham Shui Po District, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4499858187": {
+   "first_seen": "2026-12-09T07:42:34+00:00",
+   "title": "Fixed Income and Currencies Software Engineer",
+   "company": "Societe Generale",
+   "url": "https://www.linkedin.com/jobs/view/4499858187",
+   "source": "linkedin",
+   "xkey": "societe generale|fixed income and currencies software engineer",
+   "last_seen": "2026-12-09T07:42:34+00:00",
+   "status": "low_score",
+   "score": 28,
+   "role_family": "Other",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "efinancialcareers:65Bo6VD8nxKqxbU9": {
+   "first_seen": "2026-12-09T07:42:34+00:00",
+   "title": "Quantitative Developer (Python)",
+   "company": "Gravitas Recruitment Group",
+   "url": "https://www.efinancialcareers.hk/jobs-Hong_Kong-Hong_Kong-Quantitative_Developer_Python.id24783337",
+   "source": "efinancialcareers",
+   "xkey": "gravitas recruitment group|quantitative developer python",
+   "last_seen": "2026-12-09T07:42:34+00:00",
+   "status": "low_score",
+   "score": 40,
+   "role_family": "Other",
+   "location": "Hong Kong",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4499823105": {
+   "first_seen": "2026-12-09T07:42:34+00:00",
+   "title": "Quantitative Developer (C++ & Python)",
+   "company": "YUNLUE 云略",
+   "url": "https://www.linkedin.com/jobs/view/4499823105",
+   "source": "linkedin",
+   "xkey": "yunlue|quantitative developer c python",
+   "last_seen": "2026-12-09T07:42:34+00:00",
+   "status": "low_score",
+   "score": 30,
+   "role_family": "Other",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
@@ -15623,6 +15818,42 @@
     "linkedin": {
      "ok": true,
      "count": 364
+    },
+    "oracle": {
+     "ok": true,
+     "count": 63
+    },
+    "efinancialcareers": {
+     "ok": true,
+     "count": 185
+    },
+    "workable": {
+     "ok": true,
+     "count": 84
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 47
+    }
+   }
+  },
+  {
+   "at": "2026-12-09T07:42:34+00:00",
+   "scanned": 1023,
+   "new": 610,
+   "candidates": 9,
+   "evaluated": 9,
+   "matched": 2,
+   "emailed": 2,
+   "elapsed": 287,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 334
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 348
     },
     "oracle": {
      "ok": true,
