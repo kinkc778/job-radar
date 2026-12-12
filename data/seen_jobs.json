@@ -15600,6 +15600,96 @@
    "location": "Hong Kong, Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4476715355": {
+   "first_seen": "2026-12-12T08:48:12+00:00",
+   "title": "Senior Manager/Associate Director, Data & Insight",
+   "company": "Sunlife",
+   "url": "https://www.linkedin.com/jobs/view/4476715355",
+   "source": "linkedin",
+   "xkey": "sunlife|senior manager associate director data insight",
+   "last_seen": "2026-12-12T08:48:12+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Kowloon, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4439058579": {
+   "first_seen": "2026-12-12T08:48:12+00:00",
+   "title": "Senior Data Consultant – Architecture, Modelling & Products",
+   "company": "Capco",
+   "url": "https://www.linkedin.com/jobs/view/4439058579",
+   "source": "linkedin",
+   "xkey": "capco|senior data consultant architecture modelling products",
+   "last_seen": "2026-12-12T08:48:12+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4498044530": {
+   "first_seen": "2026-12-12T08:48:12+00:00",
+   "title": "Senior Java Engineer，Liquidity platform, Cash OTC",
+   "company": "OKX",
+   "url": "https://www.linkedin.com/jobs/view/4498044530",
+   "source": "linkedin",
+   "xkey": "okx|senior java engineer liquidity platform cash otc",
+   "last_seen": "2026-12-12T08:48:12+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4498401965": {
+   "first_seen": "2026-12-12T08:48:12+00:00",
+   "title": "Data and AI Automation Manager",
+   "company": "Links International",
+   "url": "https://www.linkedin.com/jobs/view/4498401965",
+   "source": "linkedin",
+   "xkey": "links international|data and ai automation manager",
+   "last_seen": "2026-12-12T08:48:12+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Kowloon, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4483881240": {
+   "first_seen": "2026-12-12T08:48:27+00:00",
+   "title": "AI Engineer",
+   "company": "Richemont",
+   "url": "https://www.linkedin.com/jobs/view/4483881240",
+   "source": "linkedin",
+   "xkey": "richemont|ai engineer",
+   "last_seen": "2026-12-12T08:48:27+00:00",
+   "status": "emailed",
+   "score": 68,
+   "role_family": "AI / ML Engineering",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4500533958": {
+   "first_seen": "2026-12-12T08:48:27+00:00",
+   "title": "Ralph Lauren Business Analytics Analyst",
+   "company": "BoF Careers",
+   "url": "https://www.linkedin.com/jobs/view/4500533958",
+   "source": "linkedin",
+   "xkey": "bof careers|ralph lauren business analytics analyst",
+   "last_seen": "2026-12-12T08:48:27+00:00",
+   "status": "emailed",
+   "score": 60,
+   "role_family": "Data Analytics / BI",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
@@ -16908,6 +16998,42 @@
     "standardchartered": {
      "ok": true,
      "count": 54
+    }
+   }
+  },
+  {
+   "at": "2026-12-12T08:48:27+00:00",
+   "scanned": 842,
+   "new": 551,
+   "candidates": 2,
+   "evaluated": 2,
+   "matched": 2,
+   "emailed": 2,
+   "elapsed": 396,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 342
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 326
+    },
+    "oracle": {
+     "ok": true,
+     "count": 63
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 88
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 57
     }
    }
   }

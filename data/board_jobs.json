@@ -3465,6 +3465,48 @@
    "jd": "京東-數據分析師 工作內容 構建指標與數據分析體系，建立完整、科學的數據化運營體系； 深入理解業務需求，通過數據分析為業務決策、產品方向、運營策略提供數據分析支持；完成對業務關鍵指標的監控及異常波動等分析工作，並不斷主動思考、反饋數據發現的各類業務問題，推進解決優化； 定期歸納總結、覆盤，將有效的分析框架快速沉澱為數據模型、數據產品，提升相關團隊作業效率； 積極和業務方充分溝通，主動發掘和探索業務的機會點，基於數據輸出相關分析和建議，並積極推動落地； AI應用探索：主動運用AI工具輔助數據探索、自動可視化及分析模型構建，提升分析效率與洞察深度。 任職資格 2026年10月1日至2027年9月30日期間畢業，統招本科及以上學歷； 統計學、應用數學、經濟、商業分析、運籌學、信息管理等相關專業； 掌握數據獲取、處理、建模分析、可視化等相關能力，掌握SQL，Python，R，SPSS、Power BI、Tableau等一個或多個工具； 具有良好的邏輯能力，能夠獨立的拆解、分析問題，並根據數據等信息對業務的實際發展提供支持； 熟練使用AI工具（如通用對話式AI、Copilot等）輔助SQL/Python代碼生成與數據分析；有利用AI工具優化數據分析流程的實踐經歷； 對AI新技術保持好奇心，樂於主動學習並快速掌握新的AI知識和功能，積極擁抱新技術； 符合京東價值觀：客戶為先、創新、拼搏、擔當、感恩、誠信。",
    "first_seen": "2026-12-11T12:06:18+00:00",
    "last_seen": "2026-12-11T12:06:18+00:00"
+  },
+  "linkedin:4483881240": {
+   "source": "linkedin",
+   "external_id": "4483881240",
+   "title": "AI Engineer",
+   "company": "Richemont",
+   "url": "https://www.linkedin.com/jobs/view/4483881240",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "posted": "2026-12-11",
+   "posted_at": "2026-12-11",
+   "employment_type": "Full-time",
+   "score": 68,
+   "verdict": "Good stretch",
+   "role_family": "AI / ML Engineering",
+   "summary": "The AI Engineer at Richemont builds and runs Generative AI and predictive AI solutions end to end — rapid experimentation, solution design, production deployment, evaluation (quality, safety, latency, cost) and continuous improvement — while also owning IT processes like change, release and incident management, gathering business requirements and managing small projects and budgets. It is a hybrid AI-engineering-plus-IT-service-management/business-analysis role inside a luxury retail group, so day-to-day work skews toward governance, stakeholder translation and operational reliability as much ",
+   "priority": "medium",
+   "key": "linkedin:4483881240",
+   "jd": "YOUR MISSION As AI Engineer , you will design, build, deploy and continuously improve Generative AI and Predictive AI solutions, turning experimentation into reliable, scalable applications that create real business value. You will combine hands-on AI engineering with the management, monitoring, and improvement of existing and new AI solutions and IT processes, such as change management, release management, and incident management. We are looking for someone genuinely excited by the rapid evolution of AI, curious about new models and technologies, and eager to experiment, learn and build what comes next. HOW WILL YOU MAKE AN IMPACT? Lead the management, monitoring, and enhancement of AI solutions and IT processes, including change management, release management, and incident management. Ensure production AI applications remain reliable, scalable, secure and effective over time. Oversee and deliver comprehensive digital programs and initiatives, utilizing agile and design-thinking methodologies to ensure sustainable implementation. Contribute hands-on across the AI engineering lifecycle, from rapid experimentation and solution design to production deployment, while bringing AI-native ways of working—such as fast iteration, reusable building blocks, automation and continuous evaluation—to the wider team. Document current (\"as is\") and future (\"to be\") processes, detailing the necessary changes to transition to the \"to be\" state, ensuring accurate recording of required ...",
+   "first_seen": "2026-12-12T08:48:24+00:00",
+   "last_seen": "2026-12-12T08:48:24+00:00"
+  },
+  "linkedin:4500533958": {
+   "source": "linkedin",
+   "external_id": "4500533958",
+   "title": "Ralph Lauren Business Analytics Analyst",
+   "company": "BoF Careers",
+   "url": "https://www.linkedin.com/jobs/view/4500533958",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "posted": "2026-12-12",
+   "posted_at": "2026-12-12",
+   "employment_type": "Full-time",
+   "score": 60,
+   "verdict": "Plausible stretch",
+   "role_family": "Data Analytics / BI",
+   "summary": "The role sits in Ralph Lauren's BI Technology team in Lai Chi Kok, supporting BI and data analytics initiatives across APAC. Day to day it is business analysis rather than building: clarifying requirements with business stakeholders, writing user stories, source-to-target mappings and test scenarios, coordinating SIT/UAT, managing defects and documentation in Jira/Confluence, and supporting reporting/KPI solutions after launch. It is a hybrid BA-plus-BI role with a strong process, governance and stakeholder-management emphasis.",
+   "priority": "medium",
+   "key": "linkedin:4500533958",
+   "jd": "Company Description Ralph Lauren Corporation (NYSE:RL) is a global leader in the design, marketing and distribution of premium lifestyle products in five categories: apparel, accessories, home, fragrances, and hospitality. For more than 50 years, Ralph Lauren's reputation and distinctive image have been consistently developed across an expanding number of products, brands and international markets. The Company's brand names, which include Ralph Lauren, Ralph Lauren Collection, Ralph Lauren Purple Label, Polo Ralph Lauren, Double RL, Lauren Ralph Lauren, Polo Ralph Lauren Children, Chaps, among others, constitute one of the world's most widely recognized families of consumer brands. At Ralph Lauren, we unite and inspire the communities within our company as well as those in which we serve by amplifying voices and perspectives to create a culture of belonging, ensuring inclusion, and fairness for all. We foster a culture of inclusion through: Talent, Education & Communication, Employee Groups and Celebration. Position Overview The Business Analytics Analyst will support the Business Intelligence Technology Team under Information Technology Department, reporting to Business Analytics Manager, this position will be based in Hong Kong Lai Chi Kok Office. The Business Analytics Analyst will be responsible for providing business analysis and delivery support for Business Intelligence (BI) and data analytics in Asia Pacific. Connect business stakeholders with technology teams ...",
+   "first_seen": "2026-12-12T08:48:24+00:00",
+   "last_seen": "2026-12-12T08:48:24+00:00"
   }
  }
 }
