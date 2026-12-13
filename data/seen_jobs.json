@@ -15720,6 +15720,36 @@
    "location": "Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4483447556": {
+   "first_seen": "2026-12-13T19:57:50+00:00",
+   "title": "Head of AI Engineering",
+   "company": "Chubb",
+   "url": "https://www.linkedin.com/jobs/view/4483447556",
+   "source": "linkedin",
+   "xkey": "chubb|head of ai engineering",
+   "last_seen": "2026-12-13T19:57:50+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4500913919": {
+   "first_seen": "2026-12-13T19:58:01+00:00",
+   "title": "Data Analyst",
+   "company": "PerksBar",
+   "url": "https://www.linkedin.com/jobs/view/4500913919",
+   "source": "linkedin",
+   "xkey": "perksbar|data analyst",
+   "last_seen": "2026-12-13T19:58:01+00:00",
+   "status": "emailed",
+   "score": 80,
+   "role_family": "Data Analytics / BI",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
@@ -17084,6 +17114,42 @@
     "linkedin": {
      "ok": true,
      "count": 329
+    },
+    "oracle": {
+     "ok": true,
+     "count": 64
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 88
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 55
+    }
+   }
+  },
+  {
+   "at": "2026-12-13T19:58:01+00:00",
+   "scanned": 837,
+   "new": 538,
+   "candidates": 1,
+   "evaluated": 1,
+   "matched": 1,
+   "emailed": 1,
+   "elapsed": 407,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 341
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 321
     },
     "oracle": {
      "ok": true,

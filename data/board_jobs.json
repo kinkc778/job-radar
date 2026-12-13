@@ -3507,6 +3507,27 @@
    "jd": "Company Description Ralph Lauren Corporation (NYSE:RL) is a global leader in the design, marketing and distribution of premium lifestyle products in five categories: apparel, accessories, home, fragrances, and hospitality. For more than 50 years, Ralph Lauren's reputation and distinctive image have been consistently developed across an expanding number of products, brands and international markets. The Company's brand names, which include Ralph Lauren, Ralph Lauren Collection, Ralph Lauren Purple Label, Polo Ralph Lauren, Double RL, Lauren Ralph Lauren, Polo Ralph Lauren Children, Chaps, among others, constitute one of the world's most widely recognized families of consumer brands. At Ralph Lauren, we unite and inspire the communities within our company as well as those in which we serve by amplifying voices and perspectives to create a culture of belonging, ensuring inclusion, and fairness for all. We foster a culture of inclusion through: Talent, Education & Communication, Employee Groups and Celebration. Position Overview The Business Analytics Analyst will support the Business Intelligence Technology Team under Information Technology Department, reporting to Business Analytics Manager, this position will be based in Hong Kong Lai Chi Kok Office. The Business Analytics Analyst will be responsible for providing business analysis and delivery support for Business Intelligence (BI) and data analytics in Asia Pacific. Connect business stakeholders with technology teams ...",
    "first_seen": "2026-12-12T08:48:24+00:00",
    "last_seen": "2026-12-12T08:48:24+00:00"
+  },
+  "linkedin:4500913919": {
+   "source": "linkedin",
+   "external_id": "4500913919",
+   "title": "Data Analyst",
+   "company": "PerksBar",
+   "url": "https://www.linkedin.com/jobs/view/4500913919",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "posted": "2026-12-13",
+   "posted_at": "2026-12-13",
+   "employment_type": "Full-time",
+   "score": 80,
+   "verdict": "Strong fit",
+   "role_family": "Data Analytics / BI",
+   "summary": "This is a hands-on data operations analyst role: pulling recurring extracts from internal systems and spreadsheets, cleaning and deduplicating records, running validation and reconciliation checks, and maintaining runbooks, data dictionaries and incident logs. It is a foundational data-quality/housekeeping position rather than an analytics or modelling one, and the JD is thin on tooling and years of experience. Day to day it is largely SQL/spreadsheet-driven data stewardship with privacy-aware access handling.",
+   "priority": "high",
+   "key": "linkedin:4500913919",
+   "jd": "Key Responsibilities Ingestion & Collection: Pull, import, and organize recurring data extracts across internal systems and spreadsheets on a set schedule. Cleaning & Deduplication: Standardize formats (dates, naming conventions, codes, IDs), resolve duplicates, and handle missing or malformed fields. Data Quality & Reconciliation: Run validation and reconciliation checks between source systems and reporting tables; flag anomalies, schema drift, or missing records early. Housekeeping & Documentation: Maintain runbooks, data dictionaries, validation rules, and incident logs so data-cleaning steps stay repeatable and auditable. Access & Privacy Support: Follow role-based access rules and data-handling standards when working with sensitive records.",
+   "first_seen": "2026-12-13T19:58:00+00:00",
+   "last_seen": "2026-12-13T19:58:00+00:00"
   }
  }
 }
