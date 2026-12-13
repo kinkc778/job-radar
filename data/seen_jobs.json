@@ -15690,6 +15690,36 @@
    "location": "Hong Kong, Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4501713774": {
+   "first_seen": "2026-12-13T02:50:03+00:00",
+   "title": "Technical Lead - Agentic AI",
+   "company": "Hays",
+   "url": "https://www.linkedin.com/jobs/view/4501713774",
+   "source": "linkedin",
+   "xkey": "hays|technical lead agentic ai",
+   "last_seen": "2026-12-13T02:50:03+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4474893983": {
+   "first_seen": "2026-12-13T02:50:13+00:00",
+   "title": "AI Engineer, Trading Ops & Management",
+   "company": "Crypto.com",
+   "url": "https://www.linkedin.com/jobs/view/4474893983",
+   "source": "linkedin",
+   "xkey": "crypto com|ai engineer trading ops management",
+   "last_seen": "2026-12-13T02:50:13+00:00",
+   "status": "low_score",
+   "score": 28,
+   "role_family": "Other",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
@@ -17034,6 +17064,42 @@
     "standardchartered": {
      "ok": true,
      "count": 57
+    }
+   }
+  },
+  {
+   "at": "2026-12-13T02:50:13+00:00",
+   "scanned": 845,
+   "new": 544,
+   "candidates": 1,
+   "evaluated": 1,
+   "matched": 0,
+   "emailed": 0,
+   "elapsed": 385,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 342
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 329
+    },
+    "oracle": {
+     "ok": true,
+     "count": 64
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 88
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 55
     }
    }
   }
