@@ -15750,6 +15750,186 @@
    "location": "Hong Kong, Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "greenhouse:binance:5077743101": {
+   "first_seen": "2026-12-14T10:45:15+00:00",
+   "title": "AI Evaluation Product Manager - Data",
+   "company": "Binance",
+   "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5077743101",
+   "source": "greenhouse",
+   "xkey": "binance|ai evaluation product manager data",
+   "last_seen": "2026-12-14T10:45:15+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "lever:lalamove:2eb47ef4-fde8-4f0d-8f70-e3abcf282294": {
+   "first_seen": "2026-12-14T10:45:15+00:00",
+   "title": "Corporate Solutions Associate / Senior Associate - Market Success",
+   "company": "Lalamove",
+   "url": "https://jobs.lever.co/lalamove/2eb47ef4-fde8-4f0d-8f70-e3abcf282294",
+   "source": "lever",
+   "xkey": "lalamove|corporate solutions associate senior associate market success",
+   "last_seen": "2026-12-14T10:45:15+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4501931093": {
+   "first_seen": "2026-12-14T10:45:15+00:00",
+   "title": "Assistant Manager, Data Platform Operation & Service Management",
+   "company": "FWD Insurance",
+   "url": "https://www.linkedin.com/jobs/view/4501931093",
+   "source": "linkedin",
+   "xkey": "fwd insurance|assistant manager data platform operation service management",
+   "last_seen": "2026-12-14T10:45:15+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4500964339": {
+   "first_seen": "2026-12-14T10:45:15+00:00",
+   "title": "Senior Business Intelligence Analyst / Data Scientist",
+   "company": "Chaos Theory",
+   "url": "https://www.linkedin.com/jobs/view/4500964339",
+   "source": "linkedin",
+   "xkey": "chaos theory|senior business intelligence analyst data scientist",
+   "last_seen": "2026-12-14T10:45:15+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4501928874": {
+   "first_seen": "2026-12-14T10:45:15+00:00",
+   "title": "AI Solutions Manager",
+   "company": "KOS International Holdings Limited",
+   "url": "https://www.linkedin.com/jobs/view/4501928874",
+   "source": "linkedin",
+   "xkey": "kos international holdings limited|ai solutions manager",
+   "last_seen": "2026-12-14T10:45:15+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4500968000": {
+   "first_seen": "2026-12-14T10:45:43+00:00",
+   "title": "Python Data Engineer/ Analytics Engineer/ Data Migration/Risk Analyst(Python/ SAS) Cantonese speaking required",
+   "company": "JustOneGalaxy Recruitment",
+   "url": "https://www.linkedin.com/jobs/view/4500968000",
+   "source": "linkedin",
+   "xkey": "justonegalaxy recruitment|python data engineer analytics engineer data migration risk analyst python sas cantonese speaking required",
+   "last_seen": "2026-12-14T10:45:43+00:00",
+   "status": "low_score",
+   "score": 42,
+   "role_family": "Data Engineering",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4500951908": {
+   "first_seen": "2026-12-14T10:45:43+00:00",
+   "title": "Data Scientist",
+   "company": "Balyasny Asset Management L.P.",
+   "url": "https://www.linkedin.com/jobs/view/4500951908",
+   "source": "linkedin",
+   "xkey": "balyasny asset management l p|data scientist",
+   "last_seen": "2026-12-14T10:45:43+00:00",
+   "status": "low_score",
+   "score": 32,
+   "role_family": "Data Science",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4501938262": {
+   "first_seen": "2026-12-14T10:45:43+00:00",
+   "title": "System Analyst - AI Applications",
+   "company": "LPS",
+   "url": "https://www.linkedin.com/jobs/view/4501938262",
+   "source": "linkedin",
+   "xkey": "lps|system analyst ai applications",
+   "last_seen": "2026-12-14T10:45:43+00:00",
+   "status": "emailed",
+   "score": 58,
+   "role_family": "AI / ML Engineering",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4486139217": {
+   "first_seen": "2026-12-14T10:45:43+00:00",
+   "title": "Software Engineer (Backend)",
+   "company": "EasyView",
+   "url": "https://www.linkedin.com/jobs/view/4486139217",
+   "source": "linkedin",
+   "xkey": "easyview|software engineer backend",
+   "last_seen": "2026-12-14T10:45:43+00:00",
+   "status": "low_score",
+   "score": 38,
+   "role_family": "Other",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4501906848": {
+   "first_seen": "2026-12-14T10:45:43+00:00",
+   "title": "Azure Platform Engineer (Insurance, 12-month)",
+   "company": "Michael Page",
+   "url": "https://www.linkedin.com/jobs/view/4501906848",
+   "source": "linkedin",
+   "xkey": "michael page|azure platform engineer insurance 12 month",
+   "last_seen": "2026-12-14T10:45:43+00:00",
+   "status": "low_score",
+   "score": 24,
+   "role_family": "Other",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Contract"
+  },
+  "linkedin:4501917826": {
+   "first_seen": "2026-12-14T10:45:43+00:00",
+   "title": "Linux Implementation Engineer [Consulting | Retail]",
+   "company": "Mavence Group",
+   "url": "https://www.linkedin.com/jobs/view/4501917826",
+   "source": "linkedin",
+   "xkey": "mavence group|linux implementation engineer consulting retail",
+   "last_seen": "2026-12-14T10:45:43+00:00",
+   "status": "low_score",
+   "score": 16,
+   "role_family": "Other",
+   "location": "New Territories, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "lever:lalamove:fa1c1d90-6728-4485-ba4e-4079c1efbd77": {
+   "first_seen": "2026-12-14T10:45:43+00:00",
+   "title": "Associate API Solutions Consultant/ API Solutions Consultant",
+   "company": "Lalamove",
+   "url": "https://jobs.lever.co/lalamove/fa1c1d90-6728-4485-ba4e-4079c1efbd77",
+   "source": "lever",
+   "xkey": "lalamove|associate api solutions consultant api solutions consultant",
+   "last_seen": "2026-12-14T10:45:43+00:00",
+   "status": "emailed",
+   "score": 55,
+   "role_family": "Solution Engineering",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
@@ -17166,6 +17346,42 @@
     "standardchartered": {
      "ok": true,
      "count": 55
+    }
+   }
+  },
+  {
+   "at": "2026-12-14T10:45:43+00:00",
+   "scanned": 859,
+   "new": 563,
+   "candidates": 8,
+   "evaluated": 7,
+   "matched": 2,
+   "emailed": 2,
+   "elapsed": 409,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 351
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 335
+    },
+    "oracle": {
+     "ok": true,
+     "count": 63
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 88
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 58
     }
    }
   }

@@ -3528,6 +3528,48 @@
    "jd": "Key Responsibilities Ingestion & Collection: Pull, import, and organize recurring data extracts across internal systems and spreadsheets on a set schedule. Cleaning & Deduplication: Standardize formats (dates, naming conventions, codes, IDs), resolve duplicates, and handle missing or malformed fields. Data Quality & Reconciliation: Run validation and reconciliation checks between source systems and reporting tables; flag anomalies, schema drift, or missing records early. Housekeeping & Documentation: Maintain runbooks, data dictionaries, validation rules, and incident logs so data-cleaning steps stay repeatable and auditable. Access & Privacy Support: Follow role-based access rules and data-handling standards when working with sensitive records.",
    "first_seen": "2026-12-13T19:58:00+00:00",
    "last_seen": "2026-12-13T19:58:00+00:00"
+  },
+  "linkedin:4501938262": {
+   "source": "linkedin",
+   "external_id": "4501938262",
+   "title": "System Analyst - AI Applications",
+   "company": "LPS",
+   "url": "https://www.linkedin.com/jobs/view/4501938262",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "posted": "2026-12-14",
+   "posted_at": "2026-12-14",
+   "employment_type": "Full-time",
+   "score": 58,
+   "verdict": "Plausible stretch — mid-level SA title",
+   "role_family": "AI / ML Engineering",
+   "summary": "A hands-on System Analyst role at a Hong Kong solutions/IT firm, turning business requirements into working AI-enabled enterprise applications: agent workflows, prompt orchestration, knowledge retrieval, dashboards and integrations, plus rapid demos, deployment and production support. It blends business analysis, full-stack engineering and applied LLM work rather than pure data engineering. The ad is reasonably detailed but does not state a years-of-experience figure; the 'System Analyst' title and the demand for practical system analysis and production delivery imply a mid-level hire.",
+   "priority": "medium",
+   "key": "linkedin:4501938262",
+   "jd": "About the role: We are looking for a hands-on System Analyst to turn business ideas into working applications and reliable systems. You will work across requirements analysis, solution design, development, integration, and deployment. Projects include AI agents, workflow automation, dashboards, analytics, and enterprise applications. You should be comfortable building quick demos, solving problems across the stack, and following projects through to production. Key responsibilities: Translate business requirements into practical system designs, technical specifications, and implementation plans. Build full-stack applications with intuitive interfaces, reliable APIs, and integrations with enterprise and third-party systems. Develop AI-enabled features, including agent workflows, prompt orchestration, knowledge retrieval, dashboards, and analytics. Build prototypes and demos quickly to validate ideas, demonstrate key workflows, and gather stakeholder feedback. Take ownership of assigned projects through coding, integration, testing, deployment, and iteration, balancing delivery speed with reliability and maintainability. Support user onboarding and production operations, resolve technical issues, and turn feedback into product improvements. Collaborate with business users, developers, and vendors, contributing to code reviews, technical documentation, and engineering practices. Essential requirements: A degree in Computer Science, Computer Engineering, or a related discipline ...",
+   "first_seen": "2026-12-14T10:45:42+00:00",
+   "last_seen": "2026-12-14T10:45:42+00:00"
+  },
+  "lever:lalamove:fa1c1d90-6728-4485-ba4e-4079c1efbd77": {
+   "source": "lever",
+   "external_id": "lalamove:fa1c1d90-6728-4485-ba4e-4079c1efbd77",
+   "title": "Associate API Solutions Consultant/ API Solutions Consultant",
+   "company": "Lalamove",
+   "url": "https://jobs.lever.co/lalamove/fa1c1d90-6728-4485-ba4e-4079c1efbd77",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "posted": "2026-12-14",
+   "posted_at": "2026-12-14",
+   "employment_type": "Full-time",
+   "score": 55,
+   "verdict": "Adjacent support-heavy stretch",
+   "role_family": "Solution Engineering",
+   "summary": "The role is a customer-facing API onboarding and technical support position at Lalamove: guiding enterprise partners through requirement gathering, sandbox setup, UAT and go-live, triaging API tickets within SLA, inspecting logs and webhook payloads, and maintaining integration guides and code samples. It is closer to technical support/solutions consulting than to data or AI engineering, with some pre-sales POC support for regional sales teams.",
+   "priority": "low",
+   "key": "lever:lalamove:fa1c1d90-6728-4485-ba4e-4079c1efbd77",
+   "jd": "We are searching for a motivated technical person keen to develop a skill set that bridges the gap between tech and commercial teams to lead our API customer onboarding process and technical support for API customers. You will need excellent communication and customer service skills to support customers and guide them through our API integration best practice. This position will be based in Hong Kong. What you’ll do: - You will be responsible for providing technical support to API customers across different global markets throughout their onboarding journey - working with customers’ technical teams through requirement gathering, evaluation, Sandbox setup, UAT testing and Production go-live with Lalamove’s API. - Manage incoming API support inquiries and tickets within SLA targets; investigate integration errors, inspect API logs, and validate webhook payloads to resolve issues quickly. - Contribute ideas and implement processes that improve the onboarding experience for customers with the objective of maximizing the successful conversion of an API customers. - Maintain clear, up-to-date integration guides, FAQs, and best-practice code samples; review partner integration flows and gather feedback to share with Product and Engineering for continuous improvements. - Support the API Solutions Consultant Lead and regional sales teams during technical discovery calls and POC setups for prospective corporate accounts. What you’ll need: Required: - Solid hands-on experience with ...",
+   "first_seen": "2026-12-14T10:45:42+00:00",
+   "last_seen": "2026-12-14T10:45:42+00:00"
   }
  }
 }
