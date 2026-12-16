@@ -3696,6 +3696,27 @@
    "jd": "Data Engineer / Power BI Developer Position Overview We are seeking an experienced Data Engineer / Power BI Developer to join a regional team, supporting the development, enhancement, and maintenance of data platforms and business intelligence solutions. The successful candidate will have strong hands-on experience with Databricks, data engineering, and Power BI development , with the ability to work across both data engineering and reporting environments. This role requires someone who is technically strong, comfortable engaging with business stakeholders, and capable of working independently within a regional environment. Key Responsibilities Design, develop, and maintain scalable data pipelines and data engineering solutions using Databricks. Develop, enhance, and optimise Power BI dashboards and reports to support business reporting and decision-making. Build and maintain efficient data models, including developing complex DAX calculations and measures. Troubleshoot and resolve data pipeline issues, ensuring data accuracy, reliability, and performance. Collaborate with business stakeholders to gather, understand, and translate reporting requirements into technical solutions. Support data integration, transformation, and reporting activities across the data platform. Identify opportunities to improve existing data processes, reporting capabilities, and overall platform performance. Work independently while collaborating with regional business and technical teams. Key ...",
    "first_seen": "2026-12-16T05:07:13+00:00",
    "last_seen": "2026-12-16T05:07:13+00:00"
+  },
+  "linkedin:4503059389": {
+   "source": "linkedin",
+   "external_id": "4503059389",
+   "title": "Data Engineer",
+   "company": "Hays",
+   "url": "https://www.linkedin.com/jobs/view/4503059389",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "posted": "2026-12-16",
+   "posted_at": "2026-12-16",
+   "employment_type": "Full-time",
+   "score": 72,
+   "verdict": "Good stretch",
+   "role_family": "Data Engineering",
+   "summary": "A hands-on Azure data engineering role building and monitoring ETL/ELT pipelines with Azure Data Factory and Databricks to ingest SAP and enterprise data into a lakehouse/warehouse, plus data validation and reconciliation, requirements gathering and dimensional modelling, Power BI dataset/report development, and data governance/UAT support. It is a delivery-focused position working with vendors and ITS application teams rather than a graduate programme.",
+   "priority": "high",
+   "key": "linkedin:4503059389",
+   "jd": "Data Engineer Develop, maintain and monitor data pipelines and ETL processes using Azure Data Factory and Azure Databricks to ingest data from enterprise systems (e.g. SAP) and other sources into the data lake and data warehouse. Perform data validation and reconciliation between source systems and the data platform; investigate and resolve data discrepancies and load failures. Gather and analyse business requirements, and translate them into data logic, data models and technical specifications. Design and develop Power BI datasets, reports and dashboards, including refresh schedules, access control and subscriptions. Support data quality, metadata and data governance practices in line with group standards. Manage platform performance and cost. Support technical solution delivery through design, change implementation, UAT coordination, and operational handover. Vendors management and cooperate with ITS application teams on project deliverables, UAT and production deployment. Requirement: Bachelor's degree in Data Science, Computer Science, Information Technology, Data Engineering, or a related field. Minimum of 2+ years of hands-on experience as a Data / BI Consultant or Engineer, with proven expertise in data modelling, pipeline maintenance, and report development. Hands-on experience building and maintaining scalable ETL/ELT pipelines, data processing frameworks, and end-to-end data integration solutions. Strong SQL skills and solid knowledge of data modelling (e.g ...",
+   "first_seen": "2026-12-16T16:02:15+00:00",
+   "last_seen": "2026-12-16T16:02:15+00:00"
   }
  }
 }

@@ -16560,6 +16560,141 @@
    "location": "Central & Western District, Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "greenhouse:bybit:5003060101": {
+   "first_seen": "2026-12-16T16:01:46+00:00",
+   "title": "Data Analyst Director",
+   "company": "Bybit",
+   "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5003060101",
+   "source": "greenhouse",
+   "xkey": "bybit|data analyst director",
+   "last_seen": "2026-12-16T16:01:46+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Abu Dhabi, UAE; Hong Kong SAR; Kuala Lumpur, Malaysia",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "lever:lalamove:d535cb64-c869-4b88-9864-03416cb9ec23": {
+   "first_seen": "2026-12-16T16:01:46+00:00",
+   "title": "Senior Software Engineer, Communication Platform",
+   "company": "Lalamove",
+   "url": "https://jobs.lever.co/lalamove/d535cb64-c869-4b88-9864-03416cb9ec23",
+   "source": "lever",
+   "xkey": "lalamove|senior software engineer communication platform",
+   "last_seen": "2026-12-16T16:01:46+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4502120152": {
+   "first_seen": "2026-12-16T16:01:46+00:00",
+   "title": "Data & Analytics Manager, APAC",
+   "company": "The Estée Lauder Companies Inc.",
+   "url": "https://www.linkedin.com/jobs/view/4502120152",
+   "source": "linkedin",
+   "xkey": "the est e lauder companies inc|data analytics manager apac",
+   "last_seen": "2026-12-16T16:01:46+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Tsim Sha Tsui, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "oracle:210817773": {
+   "first_seen": "2026-12-16T16:01:46+00:00",
+   "title": "Lead eSoftware engineer, Electronic Trading & Liquidity Integration, Equities Technologies Team, DevOps",
+   "company": "JPMorgan Chase",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817773",
+   "source": "oracle",
+   "xkey": "jpmorgan chase|lead esoftware engineer electronic trading liquidity integration equities technologies team devops",
+   "last_seen": "2026-12-16T16:01:46+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4503059389": {
+   "first_seen": "2026-12-16T16:02:17+00:00",
+   "title": "Data Engineer",
+   "company": "Hays",
+   "url": "https://www.linkedin.com/jobs/view/4503059389",
+   "source": "linkedin",
+   "xkey": "hays|data engineer",
+   "last_seen": "2026-12-16T16:02:17+00:00",
+   "status": "emailed",
+   "score": 72,
+   "role_family": "Data Engineering",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4502652048": {
+   "first_seen": "2026-12-16T16:02:17+00:00",
+   "title": "Data Scientist - Commercial Analytics",
+   "company": "Cathay Pacific",
+   "url": "https://www.linkedin.com/jobs/view/4502652048",
+   "source": "linkedin",
+   "xkey": "cathay pacific|data scientist commercial analytics",
+   "last_seen": "2026-12-16T16:02:17+00:00",
+   "status": "low_score",
+   "score": 38,
+   "role_family": "Data Science",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "workable:b0d4daa7-c89f-4f04-9e5c-aa02e5bc86f2": {
+   "first_seen": "2026-12-16T16:02:17+00:00",
+   "title": "Commercial Data Analyst",
+   "company": "moomoo",
+   "url": "https://jobs.workable.com/view/nQtYDTonLb3H6UFGQzbNMG/commercial-data-analyst-in-hong-kong-at-moomoo",
+   "source": "workable",
+   "xkey": "moomoo|commercial data analyst",
+   "last_seen": "2026-12-16T16:02:17+00:00",
+   "status": "low_score",
+   "score": 38,
+   "role_family": "Data Analytics / BI",
+   "location": "Hong Kong, Hong Kong, Hong Kong",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4501164295": {
+   "first_seen": "2026-12-16T16:02:17+00:00",
+   "title": "Commercial Data Analyst",
+   "company": "Futu Holdings Limited",
+   "url": "https://www.linkedin.com/jobs/view/4501164295",
+   "source": "linkedin",
+   "xkey": "futu holdings limited|commercial data analyst",
+   "last_seen": "2026-12-16T16:02:17+00:00",
+   "status": "low_score",
+   "score": 42,
+   "role_family": "Data Analytics / BI",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4501422977": {
+   "first_seen": "2026-12-16T16:02:17+00:00",
+   "title": "Assitant Software Engineer",
+   "company": "Schneider Electric",
+   "url": "https://www.linkedin.com/jobs/view/4501422977",
+   "source": "linkedin",
+   "xkey": "schneider electric|assitant software engineer",
+   "last_seen": "2026-12-16T16:02:17+00:00",
+   "status": "low_score",
+   "score": 12,
+   "role_family": "Other",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
@@ -18072,6 +18207,42 @@
     "oracle": {
      "ok": true,
      "count": 66
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 89
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 60
+    }
+   }
+  },
+  {
+   "at": "2026-12-16T16:02:17+00:00",
+   "scanned": 838,
+   "new": 548,
+   "candidates": 6,
+   "evaluated": 5,
+   "matched": 1,
+   "emailed": 1,
+   "elapsed": 452,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 346
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 305
+    },
+    "oracle": {
+     "ok": true,
+     "count": 68
     },
     "efinancialcareers": {
      "ok": false,
