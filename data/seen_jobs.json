@@ -16695,6 +16695,96 @@
    "location": "Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4501600646": {
+   "first_seen": "2026-12-16T23:32:33+00:00",
+   "title": "Senior Data Scientist",
+   "company": "Finstock, Inc.",
+   "url": "https://www.linkedin.com/jobs/view/4501600646",
+   "source": "linkedin",
+   "xkey": "finstock inc|senior data scientist",
+   "last_seen": "2026-12-16T23:32:33+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4502150573": {
+   "first_seen": "2026-12-16T23:32:33+00:00",
+   "title": "Senior Staff Engineer(AI)",
+   "company": "Nagarro",
+   "url": "https://www.linkedin.com/jobs/view/4502150573",
+   "source": "linkedin",
+   "xkey": "nagarro|senior staff engineer ai",
+   "last_seen": "2026-12-16T23:32:33+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "workable:bec025d2-a6d2-49a9-839a-576d2b8f4bc2": {
+   "first_seen": "2026-12-16T23:32:33+00:00",
+   "title": "Chinese Language | Legal Subject Matter Expert (SME) - AI Evaluator",
+   "company": "Volga Partners",
+   "url": "https://jobs.workable.com/view/pyaZxQtMLwpEP6tYCaPWjN/remote-chinese-language-%7C-legal-subject-matter-expert-(sme)---ai-evaluator-in-hong-kong-at-volga-partners",
+   "source": "workable",
+   "xkey": "volga partners|chinese language legal subject matter expert sme ai evaluator",
+   "last_seen": "2026-12-16T23:32:33+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong, Hong Kong",
+   "salary": "",
+   "employment_type": "Temporary"
+  },
+  "workable:62644daa-f787-49c9-a131-44ef5bd158c3": {
+   "first_seen": "2026-12-16T23:32:45+00:00",
+   "title": "Chinese Language | Tax, Accounting & Auditing Specialist (SME) - AI Evaluator",
+   "company": "Volga Partners",
+   "url": "https://jobs.workable.com/view/d9G4BNiUwb7iZQoiZzeomK/remote-chinese-language-%7C-tax%2C-accounting-%26-auditing-specialist-(sme)---ai-evaluator-in-hong-kong-at-volga-partners",
+   "source": "workable",
+   "xkey": "volga partners|chinese language tax accounting auditing specialist sme ai evaluator",
+   "last_seen": "2026-12-16T23:32:45+00:00",
+   "status": "low_score",
+   "score": 12,
+   "role_family": "Other",
+   "location": "Hong Kong, Hong Kong, Hong Kong",
+   "salary": "",
+   "employment_type": "Temporary"
+  },
+  "linkedin:4503229251": {
+   "first_seen": "2026-12-16T23:32:45+00:00",
+   "title": "Artificial Intelligence Engineer",
+   "company": "HSO",
+   "url": "https://www.linkedin.com/jobs/view/4503229251",
+   "source": "linkedin",
+   "xkey": "hso|artificial intelligence engineer",
+   "last_seen": "2026-12-16T23:32:45+00:00",
+   "status": "low_score",
+   "score": 45,
+   "role_family": "AI / ML Engineering",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4503073632": {
+   "first_seen": "2026-12-16T23:32:45+00:00",
+   "title": "AVP, Implementation Specialist, Cash and Trade, GTS",
+   "company": "DBS Bank",
+   "url": "https://www.linkedin.com/jobs/view/4503073632",
+   "source": "linkedin",
+   "xkey": "dbs bank|avp implementation specialist cash and trade gts",
+   "last_seen": "2026-12-16T23:32:45+00:00",
+   "status": "low_score",
+   "score": 14,
+   "role_family": "Other",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
@@ -18255,6 +18345,42 @@
     "standardchartered": {
      "ok": true,
      "count": 60
+    }
+   }
+  },
+  {
+   "at": "2026-12-16T23:32:45+00:00",
+   "scanned": 766,
+   "new": 479,
+   "candidates": 3,
+   "evaluated": 3,
+   "matched": 0,
+   "emailed": 0,
+   "elapsed": 482,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 346
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 300
+    },
+    "oracle": {
+     "ok": false,
+     "count": 0
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 89
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 59
     }
    }
   }
