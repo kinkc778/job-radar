@@ -3654,6 +3654,48 @@
    "jd": "A LEADING GLOBAL INDEPENDENT BROKER Howden is a leading global insurance intermediary group, built on employee ownership. Founded in 1994, it delivers insurance, reinsurance and underwriting services for clients ranging from private individuals to the world's largest multinationals. The Group operates in 57 countries across Europe, the USA and Latin America, the Middle East, Asia Pacific and Africa, with 25,000 people managing over $54 billion in premiums for clients. Further information is available at www.howdengroup.com and www.howdengroupholdings.com . Job Overview The Digital Transformation Analyst will support the identification, development and implementation of practical AI and automation solutions across Howden Hong Kong, with an initial focus on improving operational processes and efficiency. Working closely with Operations and other business functions, the role will help identify opportunities to streamline workflows, develop AI-enabled solutions and agents, and support the adoption of Microsoft digital tools. The role will also collaborate with relevant regional and Group Transformation teams where specialist expertise or wider alignment is required. Your Role And Responsibilities Identify manual, repetitive or inefficient business processes and recommend opportunities for simplification, automation and AI enablement. Work with Operations and other business teams to understand requirements and translate them into practical digital, automation and AI solutions ...",
    "first_seen": "2026-12-15T08:38:56+00:00",
    "last_seen": "2026-12-15T08:38:56+00:00"
+  },
+  "linkedin:4502718794": {
+   "source": "linkedin",
+   "external_id": "4502718794",
+   "title": "Data Platform & Product Analytics Engineer",
+   "company": "Animoca Brands",
+   "url": "https://www.linkedin.com/jobs/view/4502718794",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "posted": "2026-12-15",
+   "posted_at": "2026-12-15",
+   "employment_type": "Full-time",
+   "score": 50,
+   "verdict": "Lead-scope role, too senior",
+   "role_family": "Data Engineering",
+   "summary": "The role owns the HelloMinds/Minds data platform end to end: building pipelines, data lake/warehouse and analytics APIs, running product analytics tooling like PostHog, and defining acquisition, retention and monetisation metrics with cohort and attribution modelling. It also explicitly asks the hire to set the data strategy and roadmap and agree priorities with Product, Marketing, Engineering and C-level executives. The technical stack (SQL, dbt, Python, data modelling) is a good match, but the ownership and stakeholder scope reads as a senior/lead position.",
+   "priority": "low",
+   "key": "linkedin:4502718794",
+   "jd": "About Animoca Brands Animoca Brands Corporation Limited (ACN: 122 921 813) is a global digital assets leader building and investing in impactful technologies and ecosystems to reimagine future economies through AI and the agentic web. It has received broad industry and market recognition including Fortune Crypto 40, Top 50 Blockchain Game Companies 2025, Financial Times’ High Growth Companies Asia-Pacific, and Deloitte Tech Fast. Animoca Brands is recognized for building platforms such as Moca Network, Minds by Animoca Brands, Open Campus, Anichess, and The Sandbox, as well as institutional-grade platforms; providing services to help Web3 companies launch and grow; and investing in frontier technology, with a portfolio of over 600 companies and digital assets. For more information visit www.animocabrands.com or follow on X, YouTube, Instagram, LinkedIn, Facebook, and TikTok. About The Role You will lead the definition and implementation of HelloMinds data strategy and roadmap, working with business units to define what product success looks like and how it should be measured. Responsibilities Lead: Set the data strategy and roadmap, and agree priorities with Product, Marketing, Engineering and C-level executives. Engineering Evolve Minds data platform, including pipelines, data lake and data warehousing and APIs to analytics clients Work with Engineering to give product features accurate, up-to-date data. Ensure data safety and security, and privacy of the user data Keep ...",
+   "first_seen": "2026-12-16T05:07:13+00:00",
+   "last_seen": "2026-12-16T05:07:13+00:00"
+  },
+  "linkedin:4502298479": {
+   "source": "linkedin",
+   "external_id": "4502298479",
+   "title": "Data Engineer / Power BI Developer",
+   "company": "Clarrow",
+   "url": "https://www.linkedin.com/jobs/view/4502298479",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "posted": "2026-12-15",
+   "posted_at": "2026-12-15",
+   "employment_type": "Full-time",
+   "score": 61,
+   "verdict": "Plausible stretch",
+   "role_family": "Data Engineering",
+   "summary": "A dual-hat role in a regional team: building and maintaining Databricks data pipelines and data models on the engineering side, while developing and optimising Power BI dashboards with complex DAX measures for business reporting. The day-to-day also involves troubleshooting pipeline issues, translating stakeholder reporting requirements into technical solutions, and working fairly independently across regional business and technical teams.",
+   "priority": "medium",
+   "key": "linkedin:4502298479",
+   "jd": "Data Engineer / Power BI Developer Position Overview We are seeking an experienced Data Engineer / Power BI Developer to join a regional team, supporting the development, enhancement, and maintenance of data platforms and business intelligence solutions. The successful candidate will have strong hands-on experience with Databricks, data engineering, and Power BI development , with the ability to work across both data engineering and reporting environments. This role requires someone who is technically strong, comfortable engaging with business stakeholders, and capable of working independently within a regional environment. Key Responsibilities Design, develop, and maintain scalable data pipelines and data engineering solutions using Databricks. Develop, enhance, and optimise Power BI dashboards and reports to support business reporting and decision-making. Build and maintain efficient data models, including developing complex DAX calculations and measures. Troubleshoot and resolve data pipeline issues, ensuring data accuracy, reliability, and performance. Collaborate with business stakeholders to gather, understand, and translate reporting requirements into technical solutions. Support data integration, transformation, and reporting activities across the data platform. Identify opportunities to improve existing data processes, reporting capabilities, and overall platform performance. Work independently while collaborating with regional business and technical teams. Key ...",
+   "first_seen": "2026-12-16T05:07:13+00:00",
+   "last_seen": "2026-12-16T05:07:13+00:00"
   }
  }
 }
