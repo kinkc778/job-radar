@@ -16995,6 +16995,81 @@
    "location": "Tai Po District, Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4494786953": {
+   "first_seen": "2026-12-17T21:15:02+00:00",
+   "title": "Senior Software Engineer",
+   "company": "talisman",
+   "url": "https://www.linkedin.com/jobs/view/4494786953",
+   "source": "linkedin",
+   "xkey": "talisman|senior software engineer",
+   "last_seen": "2026-12-17T21:15:02+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4502450586": {
+   "first_seen": "2026-12-17T21:15:20+00:00",
+   "title": "Software Engineer (Java - Electronic Trading)",
+   "company": "EPAM Systems",
+   "url": "https://www.linkedin.com/jobs/view/4502450586",
+   "source": "linkedin",
+   "xkey": "epam systems|software engineer java electronic trading",
+   "last_seen": "2026-12-17T21:15:20+00:00",
+   "status": "low_score",
+   "score": 22,
+   "role_family": "Other",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4503425640": {
+   "first_seen": "2026-12-17T21:15:20+00:00",
+   "title": "Digital Underwriting Analyst (12 Month Contract)",
+   "company": "Reinsurance Group of America, Incorporated",
+   "url": "https://www.linkedin.com/jobs/view/4503425640",
+   "source": "linkedin",
+   "xkey": "reinsurance group of america incorporated|digital underwriting analyst 12 month contract",
+   "last_seen": "2026-12-17T21:15:20+00:00",
+   "status": "low_score",
+   "score": 40,
+   "role_family": "Other",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Contract"
+  },
+  "linkedin:4500102457": {
+   "first_seen": "2026-12-17T21:15:20+00:00",
+   "title": "Software Developer",
+   "company": "Innocorn AI",
+   "url": "https://www.linkedin.com/jobs/view/4500102457",
+   "source": "linkedin",
+   "xkey": "innocorn ai|software developer",
+   "last_seen": "2026-12-17T21:15:20+00:00",
+   "status": "low_score",
+   "score": 45,
+   "role_family": "Other",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4502324912": {
+   "first_seen": "2026-12-17T21:15:20+00:00",
+   "title": "Software Developer",
+   "company": "FCC ANALYTICS",
+   "url": "https://www.linkedin.com/jobs/view/4502324912",
+   "source": "linkedin",
+   "xkey": "fcc analytics|software developer",
+   "last_seen": "2026-12-17T21:15:20+00:00",
+   "status": "low_score",
+   "score": 42,
+   "role_family": "Other",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
@@ -18611,6 +18686,42 @@
     "linkedin": {
      "ok": true,
      "count": 314
+    },
+    "oracle": {
+     "ok": false,
+     "count": 0
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 58
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 63
+    }
+   }
+  },
+  {
+   "at": "2026-12-17T21:15:20+00:00",
+   "scanned": 736,
+   "new": 453,
+   "candidates": 4,
+   "evaluated": 4,
+   "matched": 0,
+   "emailed": 0,
+   "elapsed": 511,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 350
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 294
     },
     "oracle": {
      "ok": false,
