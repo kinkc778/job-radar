@@ -16785,6 +16785,216 @@
    "location": "Hong Kong, Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "greenhouse:bybit:5082694101": {
+   "first_seen": "2026-12-17T11:43:18+00:00",
+   "title": "Data Analyst Lead - Trading Products (Futures / Options / CFD / Loan)",
+   "company": "Bybit",
+   "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5082694101",
+   "source": "greenhouse",
+   "xkey": "bybit|data analyst lead trading products futures options cfd loan",
+   "last_seen": "2026-12-17T11:43:18+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Abu Dhabi, UAE; Hong Kong SAR; Kuala Lumpur, Malaysia",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "greenhouse:mongodb:8484352": {
+   "first_seen": "2026-12-17T11:43:18+00:00",
+   "title": "Senior Solutions Architect, Modernization Specialist",
+   "company": "MongoDB",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8484352",
+   "source": "greenhouse",
+   "xkey": "mongodb|senior solutions architect modernization specialist",
+   "last_seen": "2026-12-17T11:43:18+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong; Singapore; Sydney",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4502345755": {
+   "first_seen": "2026-12-17T11:43:18+00:00",
+   "title": "Accenture Song - Senior Data Scientist",
+   "company": "Jobs via eFinancialCareers",
+   "url": "https://www.linkedin.com/jobs/view/4502345755",
+   "source": "linkedin",
+   "xkey": "jobs via efinancialcareers|accenture song senior data scientist",
+   "last_seen": "2026-12-17T11:43:18+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4502342640": {
+   "first_seen": "2026-12-17T11:43:18+00:00",
+   "title": "Sr. Manager, Data Insights & Decision Analytics",
+   "company": "Deckers Brands",
+   "url": "https://www.linkedin.com/jobs/view/4502342640",
+   "source": "linkedin",
+   "xkey": "deckers brands|sr manager data insights decision analytics",
+   "last_seen": "2026-12-17T11:43:18+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4503457121": {
+   "first_seen": "2026-12-17T11:44:19+00:00",
+   "title": "Data Platform & Product Analytics Engineer",
+   "company": "Switch 2 Remote - Find Remote (Work from home) Full-time, Part-time, and Contract Jobs",
+   "url": "https://www.linkedin.com/jobs/view/4503457121",
+   "source": "linkedin",
+   "xkey": "switch 2 remote find remote work from home full time part time and contract jobs|data platform product analytics engineer",
+   "last_seen": "2026-12-17T11:44:19+00:00",
+   "status": "low_score",
+   "score": 47,
+   "role_family": "Data Engineering",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4502325187": {
+   "first_seen": "2026-12-17T11:44:19+00:00",
+   "title": "Management Trainee, AI Wealth Management",
+   "company": "Olive Asset Management",
+   "url": "https://www.linkedin.com/jobs/view/4502325187",
+   "source": "linkedin",
+   "xkey": "olive asset management|management trainee ai wealth management",
+   "last_seen": "2026-12-17T11:44:19+00:00",
+   "status": "emailed",
+   "score": 60,
+   "role_family": "Other",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Graduate programme"
+  },
+  "linkedin:4502324238": {
+   "first_seen": "2026-12-17T11:44:19+00:00",
+   "title": "Business Data Analyst",
+   "company": "OfferToday",
+   "url": "https://www.linkedin.com/jobs/view/4502324238",
+   "source": "linkedin",
+   "xkey": "offertoday|business data analyst",
+   "last_seen": "2026-12-17T11:44:19+00:00",
+   "status": "low_score",
+   "score": 32,
+   "role_family": "Data Analytics / BI",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4502317486": {
+   "first_seen": "2026-12-17T11:44:19+00:00",
+   "title": "Business Analyst / Associate Product Specialist (Digital & AI-Driven Projects)",
+   "company": "Manpower",
+   "url": "https://www.linkedin.com/jobs/view/4502317486",
+   "source": "linkedin",
+   "xkey": "manpower|business analyst associate product specialist digital ai driven projects",
+   "last_seen": "2026-12-17T11:44:19+00:00",
+   "status": "emailed",
+   "score": 56,
+   "role_family": "Other",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4492103832": {
+   "first_seen": "2026-12-17T11:44:19+00:00",
+   "title": "Business Intelligence Engineer (Power BI)",
+   "company": "Topo Solutions - Next Level Supply Chain Platform",
+   "url": "https://www.linkedin.com/jobs/view/4492103832",
+   "source": "linkedin",
+   "xkey": "topo solutions next level supply chain platform|business intelligence engineer power bi",
+   "last_seen": "2026-12-17T11:44:19+00:00",
+   "status": "emailed",
+   "score": 56,
+   "role_family": "Data Analytics / BI",
+   "location": "Kwun Tong District, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4479290208": {
+   "first_seen": "2026-12-17T11:44:19+00:00",
+   "title": "Java Software Engineer with Kafka",
+   "company": "Luxoft",
+   "url": "https://www.linkedin.com/jobs/view/4479290208",
+   "source": "linkedin",
+   "xkey": "luxoft|java software engineer with kafka",
+   "last_seen": "2026-12-17T11:44:19+00:00",
+   "status": "low_score",
+   "score": 10,
+   "role_family": "Other",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4448727223": {
+   "first_seen": "2026-12-17T11:44:19+00:00",
+   "title": "Global Banking & Markets, Equities Portfolio Analytics SPG Strats, Analyst/ Associate, Hong Kong",
+   "company": "Goldman Sachs",
+   "url": "https://www.linkedin.com/jobs/view/4448727223",
+   "source": "linkedin",
+   "xkey": "goldman sachs|global banking markets equities portfolio analytics spg strats analyst associate hong kong",
+   "last_seen": "2026-12-17T11:44:19+00:00",
+   "status": "emailed",
+   "score": 55,
+   "role_family": "Other",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4502349340": {
+   "first_seen": "2026-12-17T11:44:19+00:00",
+   "title": "Analyst, Finance Business Performance & Analytics (1 year contract to extend)",
+   "company": "TSS Hong Kong",
+   "url": "https://www.linkedin.com/jobs/view/4502349340",
+   "source": "linkedin",
+   "xkey": "tss hong kong|analyst finance business performance analytics 1 year contract to extend",
+   "last_seen": "2026-12-17T11:44:19+00:00",
+   "status": "low_score",
+   "score": 38,
+   "role_family": "Data Analytics / BI",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Contract"
+  },
+  "linkedin:4492119358": {
+   "first_seen": "2026-12-17T11:44:19+00:00",
+   "title": "Backend Software Developer (.NET)",
+   "company": "Topo Solutions - Next Level Supply Chain Platform",
+   "url": "https://www.linkedin.com/jobs/view/4492119358",
+   "source": "linkedin",
+   "xkey": "topo solutions next level supply chain platform|backend software developer net",
+   "last_seen": "2026-12-17T11:44:19+00:00",
+   "status": "low_score",
+   "score": 30,
+   "role_family": "Other",
+   "location": "Kwun Tong District, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4502312680": {
+   "first_seen": "2026-12-17T11:44:19+00:00",
+   "title": "Technical Analyst, Cloud Architecture & Technology",
+   "company": "OOCL",
+   "url": "https://www.linkedin.com/jobs/view/4502312680",
+   "source": "linkedin",
+   "xkey": "oocl|technical analyst cloud architecture technology",
+   "last_seen": "2026-12-17T11:44:19+00:00",
+   "status": "low_score",
+   "score": 30,
+   "role_family": "Other",
+   "location": "Tai Po District, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
@@ -18381,6 +18591,42 @@
     "standardchartered": {
      "ok": true,
      "count": 59
+    }
+   }
+  },
+  {
+   "at": "2026-12-17T11:44:19+00:00",
+   "scanned": 752,
+   "new": 480,
+   "candidates": 12,
+   "evaluated": 10,
+   "matched": 4,
+   "emailed": 4,
+   "elapsed": 574,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 350
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 314
+    },
+    "oracle": {
+     "ok": false,
+     "count": 0
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 58
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 63
     }
    }
   }
