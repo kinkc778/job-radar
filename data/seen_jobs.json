@@ -17070,6 +17070,21 @@
    "location": "Hong Kong, Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4502422350": {
+   "first_seen": "2026-12-18T02:12:31+00:00",
+   "title": "Project Coordinator – Hybrid Cloud & AI Strategy & Operations - Global Future Leaders Program (2027)",
+   "company": "Lenovo",
+   "url": "https://www.linkedin.com/jobs/view/4502422350",
+   "source": "linkedin",
+   "xkey": "lenovo|project coordinator hybrid cloud ai strategy operations global future leaders program 2027",
+   "last_seen": "2026-12-18T02:12:31+00:00",
+   "status": "low_score",
+   "score": 46,
+   "role_family": "Other",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
@@ -18738,6 +18753,42 @@
     "standardchartered": {
      "ok": true,
      "count": 63
+    }
+   }
+  },
+  {
+   "at": "2026-12-18T02:12:31+00:00",
+   "scanned": 757,
+   "new": 466,
+   "candidates": 1,
+   "evaluated": 1,
+   "matched": 0,
+   "emailed": 0,
+   "elapsed": 499,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 350
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 314
+    },
+    "oracle": {
+     "ok": false,
+     "count": 0
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 58
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 66
     }
    }
   }
