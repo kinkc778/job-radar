@@ -17100,6 +17100,171 @@
    "location": "Hong Kong, Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4502079592": {
+   "first_seen": "2026-12-18T21:11:22+00:00",
+   "title": "Sr. Backend Software Engineer",
+   "company": "Firework",
+   "url": "https://www.linkedin.com/jobs/view/4502079592",
+   "source": "linkedin",
+   "xkey": "firework|sr backend software engineer",
+   "last_seen": "2026-12-18T21:11:22+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4502091107": {
+   "first_seen": "2026-12-18T21:11:22+00:00",
+   "title": "Staff Backend Software Engineer",
+   "company": "Firework",
+   "url": "https://www.linkedin.com/jobs/view/4502091107",
+   "source": "linkedin",
+   "xkey": "firework|staff backend software engineer",
+   "last_seen": "2026-12-18T21:11:22+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4502956350": {
+   "first_seen": "2026-12-18T21:11:22+00:00",
+   "title": "Senior Systems Analyst (Data Section)",
+   "company": "Chong Hing Bank Limited",
+   "url": "https://www.linkedin.com/jobs/view/4502956350",
+   "source": "linkedin",
+   "xkey": "chong hing bank limited|senior systems analyst data section",
+   "last_seen": "2026-12-18T21:11:22+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4501401880": {
+   "first_seen": "2026-12-18T21:11:22+00:00",
+   "title": "Sr. Business Analyst, Research Data/AI, IT",
+   "company": "CITIC Securities International",
+   "url": "https://www.linkedin.com/jobs/view/4501401880",
+   "source": "linkedin",
+   "xkey": "citic securities international|sr business analyst research data ai it",
+   "last_seen": "2026-12-18T21:11:22+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4503983152": {
+   "first_seen": "2026-12-18T21:11:22+00:00",
+   "title": "Chubb Life Global Office - Head of AI Engineering",
+   "company": "Chubb Life",
+   "url": "https://www.linkedin.com/jobs/view/4503983152",
+   "source": "linkedin",
+   "xkey": "chubb life|chubb life global office head of ai engineering",
+   "last_seen": "2026-12-18T21:11:22+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4503063137": {
+   "first_seen": "2026-12-18T21:11:22+00:00",
+   "title": "Senior Consultant - Data & AI Delivery Lead",
+   "company": "Sia",
+   "url": "https://www.linkedin.com/jobs/view/4503063137",
+   "source": "linkedin",
+   "xkey": "sia|senior consultant data ai delivery lead",
+   "last_seen": "2026-12-18T21:11:22+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4503936123": {
+   "first_seen": "2026-12-18T21:11:30+00:00",
+   "title": "Data Analyst",
+   "company": "eTeam",
+   "url": "https://www.linkedin.com/jobs/view/4503936123",
+   "source": "linkedin",
+   "xkey": "eteam|data analyst",
+   "last_seen": "2026-12-18T21:11:30+00:00",
+   "status": "low_score",
+   "score": 42,
+   "role_family": "Data Science",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4503934135": {
+   "first_seen": "2026-12-18T21:11:30+00:00",
+   "title": "Business Analyst (BI & Operation) - Perm",
+   "company": "Robert Half",
+   "url": "https://www.linkedin.com/jobs/view/4503934135",
+   "source": "linkedin",
+   "xkey": "robert half|business analyst bi operation perm",
+   "last_seen": "2026-12-18T21:11:30+00:00",
+   "status": "emailed",
+   "score": 63,
+   "role_family": "Data Science",
+   "location": "Central & Western District, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4502075904": {
+   "first_seen": "2026-12-18T21:11:30+00:00",
+   "title": "CCB (Asia) Management Trainee Program 2027 | Digital Stream",
+   "company": "China Construction Bank (Asia)",
+   "url": "https://www.linkedin.com/jobs/view/4502075904",
+   "source": "linkedin",
+   "xkey": "china construction bank asia|ccb asia management trainee program 2027 digital stream",
+   "last_seen": "2026-12-18T21:11:30+00:00",
+   "status": "low_score",
+   "score": 51,
+   "role_family": "AI / ML Engineering",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Graduate programme"
+  },
+  "linkedin:4503950737": {
+   "first_seen": "2026-12-18T21:11:30+00:00",
+   "title": "Software Engineer - SRE (Leading Investment Bank)",
+   "company": "PFCC Talent Solutions",
+   "url": "https://www.linkedin.com/jobs/view/4503950737",
+   "source": "linkedin",
+   "xkey": "pfcc talent solutions|software engineer sre leading investment bank",
+   "last_seen": "2026-12-18T21:11:30+00:00",
+   "status": "low_score",
+   "score": 32,
+   "role_family": "AI / ML Engineering",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4503961853": {
+   "first_seen": "2026-12-18T21:11:30+00:00",
+   "title": "Data Business Analyst",
+   "company": "Inspire Technology Co., Ltd.",
+   "url": "https://www.linkedin.com/jobs/view/4503961853",
+   "source": "linkedin",
+   "xkey": "inspire technology co ltd|data business analyst",
+   "last_seen": "2026-12-18T21:11:30+00:00",
+   "status": "low_score",
+   "score": 29,
+   "role_family": "Data Engineering",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
@@ -18840,6 +19005,42 @@
     "standardchartered": {
      "ok": true,
      "count": 65
+    }
+   }
+  },
+  {
+   "at": "2026-12-18T21:11:30+00:00",
+   "scanned": 778,
+   "new": 488,
+   "candidates": 5,
+   "evaluated": 5,
+   "matched": 1,
+   "emailed": 1,
+   "elapsed": 456,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 350
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 331
+    },
+    "oracle": {
+     "ok": false,
+     "count": 0
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 63
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 66
     }
    }
   }
