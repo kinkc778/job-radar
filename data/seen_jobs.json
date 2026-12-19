@@ -17340,33 +17340,69 @@
    "location": "Hong Kong, Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4504360603": {
+   "first_seen": "2026-12-19T20:18:09+00:00",
+   "title": "Lead eSoftware engineer, Smart Order Routing C++, Equities Technologies Team",
+   "company": "JPMorganChase",
+   "url": "https://www.linkedin.com/jobs/view/4504360603",
+   "source": "linkedin",
+   "xkey": "jpmorganchase|lead esoftware engineer smart order routing c equities technologies team",
+   "last_seen": "2026-12-19T20:18:09+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4504372088": {
+   "first_seen": "2026-12-19T20:18:09+00:00",
+   "title": "Lead eSoftware engineer, Electronic Trading & Liquidity Integration, Equities Technologies Team, DevOps",
+   "company": "JPMorganChase",
+   "url": "https://www.linkedin.com/jobs/view/4504372088",
+   "source": "linkedin",
+   "xkey": "jpmorganchase|lead esoftware engineer electronic trading liquidity integration equities technologies team devops",
+   "last_seen": "2026-12-19T20:18:09+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4503373787": {
+   "first_seen": "2026-12-19T20:18:15+00:00",
+   "title": "AI Engineer",
+   "company": "Goonoo",
+   "url": "https://www.linkedin.com/jobs/view/4503373787",
+   "source": "linkedin",
+   "xkey": "goonoo|ai engineer",
+   "last_seen": "2026-12-19T20:18:15+00:00",
+   "status": "emailed",
+   "score": 67,
+   "role_family": "Data Engineering",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4503448978": {
+   "first_seen": "2026-12-19T20:18:15+00:00",
+   "title": "Business Analyst - Business Risk Data - Hong Kong (107644)",
+   "company": "Deloitte",
+   "url": "https://www.linkedin.com/jobs/view/4503448978",
+   "source": "linkedin",
+   "xkey": "deloitte|business analyst business risk data hong kong 107644",
+   "last_seen": "2026-12-19T20:18:15+00:00",
+   "status": "low_score",
+   "score": 43,
+   "role_family": "AI / ML Engineering",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
-  {
-   "at": "2026-11-26T14:20:52+00:00",
-   "scanned": 852,
-   "new": 852,
-   "candidates": 202,
-   "evaluated": 32,
-   "matched": 13,
-   "emailed": 13,
-   "elapsed": 244,
-   "sources": {
-    "jobsdb": {
-     "ok": true,
-     "count": 248
-    },
-    "ctgoodjobs": {
-     "ok": true,
-     "count": 334
-    },
-    "ats": {
-     "ok": true,
-     "count": 332
-    }
-   }
-  },
   {
    "at": "2026-11-26T15:12:15+00:00",
    "scanned": 324,
@@ -19208,6 +19244,42 @@
     "linkedin": {
      "ok": true,
      "count": 323
+    },
+    "oracle": {
+     "ok": true,
+     "count": 71
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 59
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 65
+    }
+   }
+  },
+  {
+   "at": "2026-12-19T20:18:15+00:00",
+   "scanned": 827,
+   "new": 530,
+   "candidates": 2,
+   "evaluated": 2,
+   "matched": 1,
+   "emailed": 1,
+   "elapsed": 374,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 350
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 315
     },
     "oracle": {
      "ok": true,

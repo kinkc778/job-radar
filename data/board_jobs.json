@@ -3864,6 +3864,27 @@
    "jd": "Position: AI Engineer Location: Hong Kong Compensation: HKD 30,000 - 50,000 Why You Should Care Predictive intelligence in AI is a frontier problem across product, engineering, and research. The challenges compound as we scale from hundreds of users to hundreds of thousands… and beyond. If you like thinking from first principles to invent something without precedent, you'd have fun with this problem space. Ping AI is focused on turning everyday life into something more by creating intelligent, user-centered products and experiences. As one of the first full-time AI engineers, you'll help define Ping's AI and agent foundations. You'll also shape product direction and co-author original work in personal intelligence and real-world agent systems alongside people obsessed with both. We're backed by several well-known VCs and a strong angel network including early backers in Notion, Anduril, and more. What You'll Do Design, build, and ship production AI systems, including agent workflows, model orchestration, context management, and memory architectures. Build evaluation frameworks, benchmarks, and feedback loops to systematically measure and improve model quality, latency, and reliability. Integrate, fine-tune, and optimize large language models and ML models across core product features. Develop scalable retrieval and data pipelines that process user activity, feedback, and real-time context. Work closely with product, design, and full-stack engineers to turn frontier AI ...",
    "first_seen": "2026-12-19T02:06:36+00:00",
    "last_seen": "2026-12-19T02:06:36+00:00"
+  },
+  "linkedin:4503373787": {
+   "source": "linkedin",
+   "external_id": "4503373787",
+   "title": "AI Engineer",
+   "company": "Goonoo",
+   "url": "https://www.linkedin.com/jobs/view/4503373787",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "posted": "2026-12-19",
+   "posted_at": "2026-12-19",
+   "employment_type": "Full-time",
+   "score": 67,
+   "verdict": "Heuristic fit",
+   "role_family": "Data Engineering",
+   "summary": "Company Description Goonoo connects people, businesses, and markets across East Asia by simplifying cross-border commerce. The company offers C2C, B2C, and B2B services that support everything from personal shopping to global sourcing.",
+   "priority": "medium",
+   "key": "linkedin:4503373787",
+   "jd": "Company Description Goonoo connects people, businesses, and markets across East Asia by simplifying cross-border commerce. The company offers C2C, B2C, and B2B services that support everything from personal shopping to global sourcing. Goonoo focuses on making international transactions more accessible, efficient, and user-friendly for diverse customers and partners. Team members collaborate across borders to build technology and services that bring markets closer together. Joining Goonoo means contributing to a platform that enables seamless global trade and digital connection. Role Description The AI Engineer will design, build, and deploy AI solutions that enhance Goonoo’s cross-border commerce platforms. Day-to-day responsibilities include developing and training machine learning models, implementing pattern recognition and NLP features, and optimizing neural network architectures for performance and scalability. The role involves collaborating with software engineers, product managers, and data professionals to translate business needs into technical requirements, integrating AI services into production systems, and monitoring model behavior and quality. The AI Engineer will also document solutions, participate in code reviews, and stay current with advances in AI to continuously improve platform capabilities. This is a full-time remote role. Qualifications Strong foundation in Computer Science and Software Development, including data structures, algorithms, and version ...",
+   "first_seen": "2026-12-19T20:18:14+00:00",
+   "last_seen": "2026-12-19T20:18:14+00:00"
   }
  }
 }
