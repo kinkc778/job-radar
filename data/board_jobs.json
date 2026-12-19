@@ -3843,6 +3843,27 @@
    "jd": "Program Introduction The CCB (Asia) Management Trainee Program (the “Program”) is a 3-year program which provides passionate graduates with unmatched opportunities to build solid careers. The learning journey includes banking foundation training, professional qualification support, cross-functional rotations and mentorship by senior management. You will get broad exposure to exciting projects and access to the advance development of the industry. Together, we make you a professional General Banker taking leadership roles with fast-track career development. Digital Stream Designed for candidates who are passionate about technology, data and the digital future of banking. You will gain exposure to digital transformation initiatives through a wide spectrum of business and technology-focused rotations. Working across business and technology teams, you will help create better customer experience and drive future banking solutions. Skills & Requirements Bachelor’s degree holder or above with international or local (HKSAR) learning exposure and with at least second upper honours or GPA 3.3 or above (4-point scale) and Fresh graduates who graduate (or will graduate) before July 31, 2027 with less than 1-year full-time job experience Strong desire for a long term career in banking industry Excellent communication, interpersonal and presentation skills Strong command of spoken and written English and Chinese Preferred Background: welcome candidates majoring in Computer Science, Data ...",
    "first_seen": "2026-12-18T21:11:29+00:00",
    "last_seen": "2026-12-18T21:11:29+00:00"
+  },
+  "linkedin:4502323406": {
+   "source": "linkedin",
+   "external_id": "4502323406",
+   "title": "AI Engineer",
+   "company": "Ping AI",
+   "url": "https://www.linkedin.com/jobs/view/4502323406",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "posted": "2026-12-17",
+   "posted_at": "2026-12-17",
+   "employment_type": "Full-time",
+   "score": 70,
+   "verdict": "Heuristic fit",
+   "role_family": "Data Engineering",
+   "summary": "Position: AI Engineer Location: Hong Kong Compensation: HKD 30,000 - 50,000 Why You Should Care Predictive intelligence in AI is a frontier problem across product, engineering, and research. The challenges compound as we scale from hundreds of users to ...",
+   "priority": "medium",
+   "key": "linkedin:4502323406",
+   "jd": "Position: AI Engineer Location: Hong Kong Compensation: HKD 30,000 - 50,000 Why You Should Care Predictive intelligence in AI is a frontier problem across product, engineering, and research. The challenges compound as we scale from hundreds of users to hundreds of thousands… and beyond. If you like thinking from first principles to invent something without precedent, you'd have fun with this problem space. Ping AI is focused on turning everyday life into something more by creating intelligent, user-centered products and experiences. As one of the first full-time AI engineers, you'll help define Ping's AI and agent foundations. You'll also shape product direction and co-author original work in personal intelligence and real-world agent systems alongside people obsessed with both. We're backed by several well-known VCs and a strong angel network including early backers in Notion, Anduril, and more. What You'll Do Design, build, and ship production AI systems, including agent workflows, model orchestration, context management, and memory architectures. Build evaluation frameworks, benchmarks, and feedback loops to systematically measure and improve model quality, latency, and reliability. Integrate, fine-tune, and optimize large language models and ML models across core product features. Develop scalable retrieval and data pipelines that process user activity, feedback, and real-time context. Work closely with product, design, and full-stack engineers to turn frontier AI ...",
+   "first_seen": "2026-12-19T02:06:36+00:00",
+   "last_seen": "2026-12-19T02:06:36+00:00"
   }
  }
 }

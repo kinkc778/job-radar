@@ -17265,6 +17265,21 @@
    "location": "Hong Kong, Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4502323406": {
+   "first_seen": "2026-12-19T02:06:37+00:00",
+   "title": "AI Engineer",
+   "company": "Ping AI",
+   "url": "https://www.linkedin.com/jobs/view/4502323406",
+   "source": "linkedin",
+   "xkey": "ping ai|ai engineer",
+   "last_seen": "2026-12-19T02:06:37+00:00",
+   "status": "emailed",
+   "score": 70,
+   "role_family": "Data Engineering",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
@@ -19041,6 +19056,42 @@
     "standardchartered": {
      "ok": true,
      "count": 66
+    }
+   }
+  },
+  {
+   "at": "2026-12-19T02:06:37+00:00",
+   "scanned": 776,
+   "new": 479,
+   "candidates": 1,
+   "evaluated": 1,
+   "matched": 1,
+   "emailed": 1,
+   "elapsed": 440,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 350
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 331
+    },
+    "oracle": {
+     "ok": false,
+     "count": 0
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 58
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 68
     }
    }
   }
