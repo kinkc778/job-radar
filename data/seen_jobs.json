@@ -17325,6 +17325,21 @@
    "location": "Hong Kong",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4503378196": {
+   "first_seen": "2026-12-19T15:54:27+00:00",
+   "title": "Python Developer",
+   "company": "BAH Partners",
+   "url": "https://www.linkedin.com/jobs/view/4503378196",
+   "source": "linkedin",
+   "xkey": "bah partners|python developer",
+   "last_seen": "2026-12-19T15:54:27+00:00",
+   "status": "low_score",
+   "score": 48,
+   "role_family": "AI / ML Engineering",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
@@ -19157,6 +19172,42 @@
     "linkedin": {
      "ok": true,
      "count": 326
+    },
+    "oracle": {
+     "ok": true,
+     "count": 71
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 59
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 65
+    }
+   }
+  },
+  {
+   "at": "2026-12-19T15:54:27+00:00",
+   "scanned": 835,
+   "new": 532,
+   "candidates": 1,
+   "evaluated": 1,
+   "matched": 0,
+   "emailed": 0,
+   "elapsed": 359,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 350
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 323
     },
     "oracle": {
      "ok": true,
