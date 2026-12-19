@@ -17280,6 +17280,51 @@
    "location": "Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "oracle:210761659": {
+   "first_seen": "2026-12-19T10:44:17+00:00",
+   "title": "Lead eSoftware engineer, Smart Order Routing C++, Equities Technologies Team",
+   "company": "JPMorgan Chase",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210761659",
+   "source": "oracle",
+   "xkey": "jpmorgan chase|lead esoftware engineer smart order routing c equities technologies team",
+   "last_seen": "2026-12-19T10:44:17+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "oracle:210818209": {
+   "first_seen": "2026-12-19T10:44:17+00:00",
+   "title": "Lead Software Engineer, Java, Order Management System for Equities Trading",
+   "company": "JPMorgan Chase",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818209",
+   "source": "oracle",
+   "xkey": "jpmorgan chase|lead software engineer java order management system for equities trading",
+   "last_seen": "2026-12-19T10:44:17+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "oracle:210771848": {
+   "first_seen": "2026-12-19T10:44:17+00:00",
+   "title": "Lead eSoftware engineer, Java, Algo Trading, Equities Technologies Team",
+   "company": "JPMorgan Chase",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210771848",
+   "source": "oracle",
+   "xkey": "jpmorgan chase|lead esoftware engineer java algo trading equities technologies team",
+   "last_seen": "2026-12-19T10:44:17+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
@@ -19092,6 +19137,42 @@
     "standardchartered": {
      "ok": true,
      "count": 68
+    }
+   }
+  },
+  {
+   "at": "2026-12-19T10:44:17+00:00",
+   "scanned": 837,
+   "new": 528,
+   "candidates": 0,
+   "evaluated": 0,
+   "matched": 0,
+   "emailed": 0,
+   "elapsed": 387,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 350
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 326
+    },
+    "oracle": {
+     "ok": true,
+     "count": 71
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 59
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 65
     }
    }
   }
