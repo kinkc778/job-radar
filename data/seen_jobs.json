@@ -17415,25 +17415,24 @@
    "location": "Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4504511362": {
+   "first_seen": "2026-12-20T16:10:11+00:00",
+   "title": "Data Scientist - Gen AI (APAC)",
+   "company": "The Upside Group | Career Search Blueprint",
+   "url": "https://www.linkedin.com/jobs/view/4504511362",
+   "source": "linkedin",
+   "xkey": "the upside group career search blueprint|data scientist gen ai apac",
+   "last_seen": "2026-12-20T16:10:11+00:00",
+   "status": "low_score",
+   "score": 39,
+   "role_family": "Data Engineering",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
-  {
-   "at": "2026-11-26T15:57:53+00:00",
-   "scanned": 281,
-   "new": 221,
-   "candidates": 95,
-   "evaluated": 10,
-   "matched": 5,
-   "emailed": 0,
-   "elapsed": 40,
-   "sources": {
-    "ctgoodjobs": {
-     "ok": true,
-     "count": 334
-    }
-   }
-  },
   {
    "at": "2026-11-26T15:59:30+00:00",
    "scanned": 281,
@@ -19335,6 +19334,42 @@
     "standardchartered": {
      "ok": true,
      "count": 62
+    }
+   }
+  },
+  {
+   "at": "2026-12-20T16:10:11+00:00",
+   "scanned": 836,
+   "new": 527,
+   "candidates": 1,
+   "evaluated": 1,
+   "matched": 0,
+   "emailed": 0,
+   "elapsed": 380,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 349
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 327
+    },
+    "oracle": {
+     "ok": true,
+     "count": 71
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 59
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 63
     }
    }
   }
