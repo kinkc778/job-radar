@@ -17400,33 +17400,24 @@
    "location": "Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4504357760": {
+   "first_seen": "2026-12-20T01:53:50+00:00",
+   "title": "Lead eSoftware engineer, Java, Algo Trading, Equities Technologies Team",
+   "company": "JPMorganChase",
+   "url": "https://www.linkedin.com/jobs/view/4504357760",
+   "source": "linkedin",
+   "xkey": "jpmorganchase|lead esoftware engineer java algo trading equities technologies team",
+   "last_seen": "2026-12-20T01:53:50+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
-  {
-   "at": "2026-11-26T15:12:15+00:00",
-   "scanned": 324,
-   "new": 266,
-   "candidates": 11,
-   "evaluated": 11,
-   "matched": 2,
-   "emailed": 2,
-   "elapsed": 197,
-   "sources": {
-    "jobsdb": {
-     "ok": false,
-     "count": 0
-    },
-    "ctgoodjobs": {
-     "ok": false,
-     "count": 0
-    },
-    "ats": {
-     "ok": true,
-     "count": 332
-    }
-   }
-  },
   {
    "at": "2026-11-26T15:56:26+00:00",
    "scanned": 851,
@@ -19296,6 +19287,42 @@
     "standardchartered": {
      "ok": true,
      "count": 65
+    }
+   }
+  },
+  {
+   "at": "2026-12-20T01:53:50+00:00",
+   "scanned": 835,
+   "new": 529,
+   "candidates": 0,
+   "evaluated": 0,
+   "matched": 0,
+   "emailed": 0,
+   "elapsed": 366,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 350
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 326
+    },
+    "oracle": {
+     "ok": true,
+     "count": 71
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 59
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 64
     }
    }
   }
