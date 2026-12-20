@@ -17419,30 +17419,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-26T15:56:26+00:00",
-   "scanned": 851,
-   "new": 667,
-   "candidates": 159,
-   "evaluated": 44,
-   "matched": 23,
-   "emailed": 20,
-   "elapsed": 1185,
-   "sources": {
-    "jobsdb": {
-     "ok": true,
-     "count": 247
-    },
-    "ctgoodjobs": {
-     "ok": true,
-     "count": 334
-    },
-    "ats": {
-     "ok": true,
-     "count": 332
-    }
-   }
-  },
-  {
    "at": "2026-11-26T15:57:53+00:00",
    "scanned": 281,
    "new": 221,
@@ -19323,6 +19299,42 @@
     "standardchartered": {
      "ok": true,
      "count": 64
+    }
+   }
+  },
+  {
+   "at": "2026-12-20T10:49:50+00:00",
+   "scanned": 828,
+   "new": 521,
+   "candidates": 0,
+   "evaluated": 0,
+   "matched": 0,
+   "emailed": 0,
+   "elapsed": 361,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 349
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 321
+    },
+    "oracle": {
+     "ok": true,
+     "count": 71
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 59
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 62
     }
    }
   }
