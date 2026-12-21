@@ -17565,25 +17565,69 @@
    "location": "Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4497410659": {
+   "first_seen": "2026-12-21T23:37:07+00:00",
+   "title": "Senior Data Engineer",
+   "company": "Nexus Corporation",
+   "url": "https://www.linkedin.com/jobs/view/4497410659",
+   "source": "linkedin",
+   "xkey": "nexus corporation|senior data engineer",
+   "last_seen": "2026-12-21T23:37:07+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Central & Western District, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4504595010": {
+   "first_seen": "2026-12-21T23:37:14+00:00",
+   "title": "Data Engineer (Azure Databricks / PySpark), Leading Insurance",
+   "company": "Michael Page",
+   "url": "https://www.linkedin.com/jobs/view/4504595010",
+   "source": "linkedin",
+   "xkey": "michael page|data engineer azure databricks pyspark leading insurance",
+   "last_seen": "2026-12-21T23:37:14+00:00",
+   "status": "emailed",
+   "score": 60,
+   "role_family": "Data Engineering",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4502659925": {
+   "first_seen": "2026-12-21T23:37:14+00:00",
+   "title": "Data & Testing Analyst (Retail) 12M Contract - 27-31K / Month",
+   "company": "Argyll Scott",
+   "url": "https://www.linkedin.com/jobs/view/4502659925",
+   "source": "linkedin",
+   "xkey": "argyll scott|data testing analyst retail 12m contract 27 31k month",
+   "last_seen": "2026-12-21T23:37:14+00:00",
+   "status": "low_score",
+   "score": 43,
+   "role_family": "AI / ML Engineering",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Contract"
+  },
+  "linkedin:4504068196": {
+   "first_seen": "2026-12-21T23:37:14+00:00",
+   "title": "Front Office Developer (C# / Java / C++ / Python) | Global Investment Bank",
+   "company": "Helenis Expert",
+   "url": "https://www.linkedin.com/jobs/view/4504068196",
+   "source": "linkedin",
+   "xkey": "helenis expert|front office developer c java c python global investment bank",
+   "last_seen": "2026-12-21T23:37:14+00:00",
+   "status": "low_score",
+   "score": 51,
+   "role_family": "Other",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
-  {
-   "at": "2026-11-26T17:23:24+00:00",
-   "scanned": 58,
-   "new": 58,
-   "candidates": 2,
-   "evaluated": 2,
-   "matched": 0,
-   "emailed": 0,
-   "elapsed": 24,
-   "sources": {
-    "oracle": {
-     "ok": true,
-     "count": 60
-    }
-   }
-  },
   {
    "at": "2026-11-26T17:27:10+00:00",
    "scanned": 163,
@@ -19565,6 +19609,42 @@
     "standardchartered": {
      "ok": true,
      "count": 61
+    }
+   }
+  },
+  {
+   "at": "2026-12-21T23:37:14+00:00",
+   "scanned": 818,
+   "new": 520,
+   "candidates": 3,
+   "evaluated": 3,
+   "matched": 1,
+   "emailed": 1,
+   "elapsed": 377,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 353
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 307
+    },
+    "oracle": {
+     "ok": true,
+     "count": 70
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 57
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 62
     }
    }
   }

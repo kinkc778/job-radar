@@ -3927,6 +3927,48 @@
    "jd": "AI · Algorithms · Early Career · High Ownership About Us We're one of the world's top 5 crypto exchanges, serving tens of millions of users globally across spot, derivatives and wealth products. Behind every trade, risk check and product recommendation sits an engineering and research team that treats algorithms as core to the business, not an add-on. We're now building a small group of exceptional early-career engineers to work directly on our hardest AI and algorithm problems. Why This Role This programme is for people who have already shown they can solve hard problems, through competitions, research or real engineering work. You'll join a team working on AI and algorithms behind a live global platform, with real ownership from your first month. Over the next 12–24 months, you'll move from owning well-scoped problems to leading your own projects, with a clear path to grow inside the team long term. What You'll Do • Build and ship AI agents and LLM-based tools that automate real workflows across the business • Design algorithms and models that turn market and on-chain data into signals the business acts on • Take a problem from research idea to working prototype to production, alongside senior engineers • Measure your models rigorously: build evaluation sets, run experiments and explain results clearly • Pick up new tools and domains quickly as priorities change, and share what you learn with the team What You'll Need • An outstanding academic record: a degree from a top ...",
    "first_seen": "2026-12-21T12:58:42+00:00",
    "last_seen": "2026-12-21T12:58:42+00:00"
+  },
+  "linkedin:4504595010": {
+   "source": "linkedin",
+   "external_id": "4504595010",
+   "title": "Data Engineer (Azure Databricks / PySpark), Leading Insurance",
+   "company": "Michael Page",
+   "url": "https://www.linkedin.com/jobs/view/4504595010",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21",
+   "employment_type": "Full-time",
+   "score": 60,
+   "verdict": "Heuristic fit",
+   "role_family": "Data Engineering",
+   "summary": "Hands-on experience with Azure Databricks, PySpark and SQL. Opportunity to work on large-scale cloud data projects and automation About Our Client The organisation operates in the Insurance industry in Hong Kong.",
+   "priority": "low",
+   "key": "linkedin:4504595010",
+   "jd": "Hands-on experience with Azure Databricks, PySpark and SQL. Opportunity to work on large-scale cloud data projects and automation About Our Client The organisation operates in the Insurance industry in Hong Kong. Job Description Design, develop and maintain data pipelines using Azure Databricks, PySpark and SQL. Build and manage data tables using Delta Lake and Unity Catalog. Integrate data from different sources into the data platform. Monitor data quality, troubleshoot issues and ensure data accuracy. Support data transformation and automation for business reporting. Maintain and improve existing data pipelines and workflows. Manage code deployment using Git, Azure DevOps and CI/CD pipelines. Work closely with Data, IT and Power BI teams to support reporting requirements. Prepare technical documentation and support production deployments. Ensure data security and compliance with company policies. The Successful Applicant Bachelor's degree in Computer Science, Information Technology or a related discipline. 3-5 years of experience in Data Engineering. At least 2 years of hands-on experience with Azure Databricks or Spark-based platforms. Strong programming skills in Python, PySpark and SQL. Experience with Delta Lake, Unity Catalog and data modelling. Familiarity with Azure Data Lake Storage (ADLS Gen2). Experience with Git, Azure DevOps and CI/CD processes. Good understanding of data quality, troubleshooting and pipeline optimisation. Experience with Power BI, insurance or ...",
+   "first_seen": "2026-12-21T23:37:13+00:00",
+   "last_seen": "2026-12-21T23:37:13+00:00"
+  },
+  "linkedin:4504068196": {
+   "source": "linkedin",
+   "external_id": "4504068196",
+   "title": "Front Office Developer (C# / Java / C++ / Python) | Global Investment Bank",
+   "company": "Helenis Expert",
+   "url": "https://www.linkedin.com/jobs/view/4504068196",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21",
+   "employment_type": "Full-time",
+   "score": 51,
+   "verdict": "Heuristic fit",
+   "role_family": "Other",
+   "summary": "🏦 ABOUT US Helenis Expert works with recruitment and consulting firms specialised in IT for investment banks. On behalf of several of our partner firms , we are recruiting developers and application support engineers for the front-office technology teams of ...",
+   "priority": "low",
+   "key": "linkedin:4504068196",
+   "jd": "🏦 ABOUT US Helenis Expert works with recruitment and consulting firms specialised in IT for investment banks. On behalf of several of our partner firms , we are recruiting developers and application support engineers for the front-office technology teams of global investment banks in Hong Kong . 🌐 THE ENVIRONMENT Front-office technology teams build and run the systems that trading and sales desks rely on every day: pricing engines, electronic trading platforms, trade capture, market connectivity, risk and trader tools. Teams are lean and sit close to the business , so your work reaches the desk quickly and you see its impact. You will collaborate with colleagues across Asia, Europe and the US. 💼 OPEN ROLES C# / .NET Developer: equities, fixed income and FX electronic trading platforms, single dealer platforms, real-time trader front ends Java Developer: low-latency FX pricing, hedging and price distribution, market connectivity (FIX) C++ Developer: pricing and risk analytics for vanilla and exotic FX derivatives, integration with quant libraries Python / VBA Developer (RAD): tools built and delivered rapidly with and for the trading desk Application Analyst / SRE: support, monitoring and reliability of e-trading, sales and post-trade platforms Senior Developer / Team Lead: hands-on technical leadership of a front-office delivery team 🛠️ KEY RESPONSIBILITIES Design, develop and maintain applications used by trading and sales desks Gather requirements directly from traders ...",
+   "first_seen": "2026-12-21T23:37:13+00:00",
+   "last_seen": "2026-12-21T23:37:13+00:00"
   }
  }
 }
