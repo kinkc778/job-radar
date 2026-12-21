@@ -3885,6 +3885,48 @@
    "jd": "Company Description Goonoo connects people, businesses, and markets across East Asia by simplifying cross-border commerce. The company offers C2C, B2C, and B2B services that support everything from personal shopping to global sourcing. Goonoo focuses on making international transactions more accessible, efficient, and user-friendly for diverse customers and partners. Team members collaborate across borders to build technology and services that bring markets closer together. Joining Goonoo means contributing to a platform that enables seamless global trade and digital connection. Role Description The AI Engineer will design, build, and deploy AI solutions that enhance Goonoo’s cross-border commerce platforms. Day-to-day responsibilities include developing and training machine learning models, implementing pattern recognition and NLP features, and optimizing neural network architectures for performance and scalability. The role involves collaborating with software engineers, product managers, and data professionals to translate business needs into technical requirements, integrating AI services into production systems, and monitoring model behavior and quality. The AI Engineer will also document solutions, participate in code reviews, and stay current with advances in AI to continuously improve platform capabilities. This is a full-time remote role. Qualifications Strong foundation in Computer Science and Software Development, including data structures, algorithms, and version ...",
    "first_seen": "2026-12-19T20:18:14+00:00",
    "last_seen": "2026-12-19T20:18:14+00:00"
+  },
+  "linkedin:4504561003": {
+   "source": "linkedin",
+   "external_id": "4504561003",
+   "title": "Data Engineer",
+   "company": "Kody",
+   "url": "https://www.linkedin.com/jobs/view/4504561003",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21",
+   "employment_type": "Full-time",
+   "score": 60,
+   "verdict": "Heuristic fit",
+   "role_family": "Data Engineering",
+   "summary": "About Kody Kody is a payments and POS platform for hospitality and retail merchants in the UK and Hong Kong. Beyond card acceptance, we offer Multi Currency Conversion, Cash Advance and other financial services.",
+   "priority": "low",
+   "key": "linkedin:4504561003",
+   "jd": "About Kody Kody is a payments and POS platform for hospitality and retail merchants in the UK and Hong Kong. Beyond card acceptance, we offer Multi Currency Conversion, Cash Advance and other financial services. About The Role You will work alongside the Data Lead to drive data projects to success and on time. You connect Kody's systems, business teams and data, so that each project moves from a business question to a result people use. This is not a pure analyst or reporting role. The value of this role is in getting things done and keeping them running. What you will do Systems and data governance Understand Kody's systems (payments, POS, merchant admin, CRM, data warehouse) and how data flows between them Connect data sources and request access from engineering and IT Clean data and check its quality: reconcile reports against source data, flag and fix gaps Set up data governance and controls: shared definitions, a data dictionary, access rules Business-side project management Find the link between each business question and the data behind it Drive business teams (finance, product, customer success, operations) to take part and deliver their inputs Track progress so that projects succeed and land on time. 1 / 2 Stable models and AI outputs Keep models and AI-generated outputs stable in daily use: scheduled runs, monitoring, tuning Reduce hallucination: check AI outputs against source data and add validation rules and tests before results reach the business Requirements ...",
+   "first_seen": "2026-12-21T12:58:42+00:00",
+   "last_seen": "2026-12-21T12:58:42+00:00"
+  },
+  "linkedin:4504587063": {
+   "source": "linkedin",
+   "external_id": "4504587063",
+   "title": "AI & Algorithms Engineer, Early Career Talent Programme",
+   "company": "Confidential",
+   "url": "https://www.linkedin.com/jobs/view/4504587063",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21",
+   "employment_type": "Full-time",
+   "score": 52,
+   "verdict": "Heuristic fit",
+   "role_family": "AI / ML Engineering",
+   "summary": "AI · Algorithms · Early Career · High Ownership About Us We're one of the world's top 5 crypto exchanges, serving tens of millions of users globally across spot, derivatives and wealth products. Behind every trade, risk check and product recommendation sits ...",
+   "priority": "low",
+   "key": "linkedin:4504587063",
+   "jd": "AI · Algorithms · Early Career · High Ownership About Us We're one of the world's top 5 crypto exchanges, serving tens of millions of users globally across spot, derivatives and wealth products. Behind every trade, risk check and product recommendation sits an engineering and research team that treats algorithms as core to the business, not an add-on. We're now building a small group of exceptional early-career engineers to work directly on our hardest AI and algorithm problems. Why This Role This programme is for people who have already shown they can solve hard problems, through competitions, research or real engineering work. You'll join a team working on AI and algorithms behind a live global platform, with real ownership from your first month. Over the next 12–24 months, you'll move from owning well-scoped problems to leading your own projects, with a clear path to grow inside the team long term. What You'll Do • Build and ship AI agents and LLM-based tools that automate real workflows across the business • Design algorithms and models that turn market and on-chain data into signals the business acts on • Take a problem from research idea to working prototype to production, alongside senior engineers • Measure your models rigorously: build evaluation sets, run experiments and explain results clearly • Pick up new tools and domains quickly as priorities change, and share what you learn with the team What You'll Need • An outstanding academic record: a degree from a top ...",
+   "first_seen": "2026-12-21T12:58:42+00:00",
+   "last_seen": "2026-12-21T12:58:42+00:00"
   }
  }
 }

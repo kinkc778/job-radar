@@ -17430,25 +17430,144 @@
    "location": "Hong Kong, Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4503663410": {
+   "first_seen": "2026-12-21T12:58:35+00:00",
+   "title": "Agentic AI Data Platform Lead - Global AI Service Provider - HKD1.2m per annual",
+   "company": "DJRecruit Asia",
+   "url": "https://www.linkedin.com/jobs/view/4503663410",
+   "source": "linkedin",
+   "xkey": "djrecruit asia|agentic ai data platform lead global ai service provider hkd1 2m per annual",
+   "last_seen": "2026-12-21T12:58:35+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4502851058": {
+   "first_seen": "2026-12-21T12:58:35+00:00",
+   "title": "AI Solutions & Adoption (Assistant Manager)",
+   "company": "Robert Walters",
+   "url": "https://www.linkedin.com/jobs/view/4502851058",
+   "source": "linkedin",
+   "xkey": "robert walters|ai solutions adoption assistant manager",
+   "last_seen": "2026-12-21T12:58:35+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Central & Western District, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4486928922": {
+   "first_seen": "2026-12-21T12:58:35+00:00",
+   "title": "(Senior) Consultant/ Manager/ Senior Manager - Oracle/ SAP - Enterprise Technology & Performance - Hong Kong(106690)",
+   "company": "Deloitte",
+   "url": "https://www.linkedin.com/jobs/view/4486928922",
+   "source": "linkedin",
+   "xkey": "deloitte|senior consultant manager senior manager oracle sap enterprise technology performance hong kong 106690",
+   "last_seen": "2026-12-21T12:58:35+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4493765675": {
+   "first_seen": "2026-12-21T12:58:35+00:00",
+   "title": "Senior Solution Architect",
+   "company": "Manulife",
+   "url": "https://www.linkedin.com/jobs/view/4493765675",
+   "source": "linkedin",
+   "xkey": "manulife|senior solution architect",
+   "last_seen": "2026-12-21T12:58:35+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4504553706": {
+   "first_seen": "2026-12-21T12:58:35+00:00",
+   "title": "IT Lead, Business Technology",
+   "company": "Johnson & Johnson MedTech",
+   "url": "https://www.linkedin.com/jobs/view/4504553706",
+   "source": "linkedin",
+   "xkey": "johnson johnson medtech|it lead business technology",
+   "last_seen": "2026-12-21T12:58:35+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Kowloon, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4504561003": {
+   "first_seen": "2026-12-21T12:58:43+00:00",
+   "title": "Data Engineer",
+   "company": "Kody",
+   "url": "https://www.linkedin.com/jobs/view/4504561003",
+   "source": "linkedin",
+   "xkey": "kody|data engineer",
+   "last_seen": "2026-12-21T12:58:43+00:00",
+   "status": "emailed",
+   "score": 60,
+   "role_family": "Data Engineering",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4504587063": {
+   "first_seen": "2026-12-21T12:58:43+00:00",
+   "title": "AI & Algorithms Engineer, Early Career Talent Programme",
+   "company": "Confidential",
+   "url": "https://www.linkedin.com/jobs/view/4504587063",
+   "source": "linkedin",
+   "xkey": "confidential|ai algorithms engineer early career talent programme",
+   "last_seen": "2026-12-21T12:58:43+00:00",
+   "status": "low_score",
+   "score": 52,
+   "role_family": "AI / ML Engineering",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4502066954": {
+   "first_seen": "2026-12-21T12:58:43+00:00",
+   "title": "Analyst- Client Solutions (Japenese Speaker)(On-Site) (Hong Kong)",
+   "company": "Lynk",
+   "url": "https://www.linkedin.com/jobs/view/4502066954",
+   "source": "linkedin",
+   "xkey": "lynk|analyst client solutions japenese speaker on site hong kong",
+   "last_seen": "2026-12-21T12:58:43+00:00",
+   "status": "low_score",
+   "score": 27,
+   "role_family": "Solution Engineering",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4503660122": {
+   "first_seen": "2026-12-21T12:58:43+00:00",
+   "title": "Junior Solutions Consultant, Enterprise",
+   "company": "Oursky",
+   "url": "https://www.linkedin.com/jobs/view/4503660122",
+   "source": "linkedin",
+   "xkey": "oursky|junior solutions consultant enterprise",
+   "last_seen": "2026-12-21T12:58:43+00:00",
+   "status": "low_score",
+   "score": 27,
+   "role_family": "AI / ML Engineering",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
-  {
-   "at": "2026-11-26T17:22:18+00:00",
-   "scanned": 163,
-   "new": 152,
-   "candidates": 44,
-   "evaluated": 7,
-   "matched": 3,
-   "emailed": 0,
-   "elapsed": 70,
-   "sources": {
-    "linkedin": {
-     "ok": true,
-     "count": 165
-    }
-   }
-  },
   {
    "at": "2026-11-26T17:23:24+00:00",
    "scanned": 58,
@@ -19410,6 +19529,42 @@
     "standardchartered": {
      "ok": true,
      "count": 62
+    }
+   }
+  },
+  {
+   "at": "2026-12-21T12:58:43+00:00",
+   "scanned": 812,
+   "new": 521,
+   "candidates": 4,
+   "evaluated": 4,
+   "matched": 1,
+   "emailed": 1,
+   "elapsed": 394,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 353
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 305
+    },
+    "oracle": {
+     "ok": true,
+     "count": 70
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 57
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 61
     }
    }
   }
