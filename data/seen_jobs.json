@@ -17805,25 +17805,99 @@
    "location": "Hong Kong, Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4503416501": {
+   "first_seen": "2026-12-22T21:59:10+00:00",
+   "title": "VP - AML / CFT Systems and Data Analytics (Hong Kong)",
+   "company": "Selby Jennings",
+   "url": "https://www.linkedin.com/jobs/view/4503416501",
+   "source": "linkedin",
+   "xkey": "selby jennings|vp aml cft systems and data analytics hong kong",
+   "last_seen": "2026-12-22T21:59:10+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4504468674": {
+   "first_seen": "2026-12-22T21:59:10+00:00",
+   "title": "Principal Engineer(Agent architect)",
+   "company": "Nagarro",
+   "url": "https://www.linkedin.com/jobs/view/4504468674",
+   "source": "linkedin",
+   "xkey": "nagarro|principal engineer agent architect",
+   "last_seen": "2026-12-22T21:59:10+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4503505846": {
+   "first_seen": "2026-12-22T21:59:17+00:00",
+   "title": "Windows Platform Engineer - Global Hedge Fund - Hong Kong",
+   "company": "Saragossa",
+   "url": "https://www.linkedin.com/jobs/view/4503505846",
+   "source": "linkedin",
+   "xkey": "saragossa|windows platform engineer global hedge fund hong kong",
+   "last_seen": "2026-12-22T21:59:17+00:00",
+   "status": "low_score",
+   "score": 42,
+   "role_family": "Other",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4504455834": {
+   "first_seen": "2026-12-22T21:59:17+00:00",
+   "title": "Field Application & Solutions Engineer (Smart Home / IoT)",
+   "company": "Sensereo",
+   "url": "https://www.linkedin.com/jobs/view/4504455834",
+   "source": "linkedin",
+   "xkey": "sensereo|field application solutions engineer smart home iot",
+   "last_seen": "2026-12-22T21:59:17+00:00",
+   "status": "low_score",
+   "score": 33,
+   "role_family": "Solution Engineering",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4281721532": {
+   "first_seen": "2026-12-22T21:59:17+00:00",
+   "title": "C++ Software Engineer",
+   "company": "Citadel Securities",
+   "url": "https://www.linkedin.com/jobs/view/4281721532",
+   "source": "linkedin",
+   "xkey": "citadel securities|c software engineer",
+   "last_seen": "2026-12-22T21:59:17+00:00",
+   "status": "low_score",
+   "score": 42,
+   "role_family": "Other",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4503416878": {
+   "first_seen": "2026-12-22T21:59:17+00:00",
+   "title": "Digital Business Analyst/ Project Assistant - Fresh Grad",
+   "company": "Michael Page",
+   "url": "https://www.linkedin.com/jobs/view/4503416878",
+   "source": "linkedin",
+   "xkey": "michael page|digital business analyst project assistant fresh grad",
+   "last_seen": "2026-12-22T21:59:17+00:00",
+   "status": "low_score",
+   "score": 41,
+   "role_family": "Other",
+   "location": "Wong Chuk Hang, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
-  {
-   "at": "2026-11-26T17:31:56+00:00",
-   "scanned": 95,
-   "new": 87,
-   "candidates": 16,
-   "evaluated": 16,
-   "matched": 8,
-   "emailed": 0,
-   "elapsed": 76,
-   "sources": {
-    "efinancialcareers": {
-     "ok": true,
-     "count": 95
-    }
-   }
-  },
   {
    "at": "2026-11-26T17:41:49+00:00",
    "scanned": 249,
@@ -19829,6 +19903,42 @@
     "linkedin": {
      "ok": true,
      "count": 297
+    },
+    "oracle": {
+     "ok": true,
+     "count": 70
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 57
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 62
+    }
+   }
+  },
+  {
+   "at": "2026-12-22T21:59:17+00:00",
+   "scanned": 803,
+   "new": 519,
+   "candidates": 4,
+   "evaluated": 4,
+   "matched": 0,
+   "emailed": 0,
+   "elapsed": 402,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 355
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 292
     },
     "oracle": {
      "ok": true,
