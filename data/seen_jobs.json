@@ -17625,25 +17625,189 @@
    "location": "Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4505174780": {
+   "first_seen": "2026-12-22T12:39:49+00:00",
+   "title": "Senior Data Engineer, Proprietary Research",
+   "company": "Point72",
+   "url": "https://www.linkedin.com/jobs/view/4505174780",
+   "source": "linkedin",
+   "xkey": "point72|senior data engineer proprietary research",
+   "last_seen": "2026-12-22T12:39:49+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4503185278": {
+   "first_seen": "2026-12-22T12:39:49+00:00",
+   "title": "Technical Lead — Data Services",
+   "company": "A5 Labs",
+   "url": "https://www.linkedin.com/jobs/view/4503185278",
+   "source": "linkedin",
+   "xkey": "a5 labs|technical lead data services",
+   "last_seen": "2026-12-22T12:39:49+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4504423794": {
+   "first_seen": "2026-12-22T12:39:49+00:00",
+   "title": "Manager, Research Data, IT",
+   "company": "CITIC Securities International",
+   "url": "https://www.linkedin.com/jobs/view/4504423794",
+   "source": "linkedin",
+   "xkey": "citic securities international|manager research data it",
+   "last_seen": "2026-12-22T12:39:49+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4493993972": {
+   "first_seen": "2026-12-22T12:39:49+00:00",
+   "title": "Senior Data Engineer",
+   "company": "TEKsystems",
+   "url": "https://www.linkedin.com/jobs/view/4493993972",
+   "source": "linkedin",
+   "xkey": "teksystems|senior data engineer",
+   "last_seen": "2026-12-22T12:39:49+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Central, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4505145086": {
+   "first_seen": "2026-12-22T12:39:49+00:00",
+   "title": "Assistant Manager — AI Technical Solutions",
+   "company": "Hong Kong Maxim's Group",
+   "url": "https://www.linkedin.com/jobs/view/4505145086",
+   "source": "linkedin",
+   "xkey": "hong kong maxim s group|assistant manager ai technical solutions",
+   "last_seen": "2026-12-22T12:39:49+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Kowloon, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4504430067": {
+   "first_seen": "2026-12-22T12:39:49+00:00",
+   "title": "Director, Asia AI Model Validation and Governance",
+   "company": "Manulife",
+   "url": "https://www.linkedin.com/jobs/view/4504430067",
+   "source": "linkedin",
+   "xkey": "manulife|director asia ai model validation and governance",
+   "last_seen": "2026-12-22T12:39:49+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "workable:90a23699-5beb-41b2-be6a-04b95722ce02": {
+   "first_seen": "2026-12-22T12:39:49+00:00",
+   "title": "Product Manager - Lending Platform",
+   "company": "GoTymeX",
+   "url": "https://jobs.workable.com/view/iRSYfNygw6q2FHDH4aKfeQ/hybrid-product-manager---lending-platform-in-hong-kong-at-gotymex",
+   "source": "workable",
+   "xkey": "gotymex|product manager lending platform",
+   "last_seen": "2026-12-22T12:39:49+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong, Hong Kong",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4504429760": {
+   "first_seen": "2026-12-22T12:40:08+00:00",
+   "title": "Applied AI Research Engineer (Local Models & Financial Agents)",
+   "company": "Verified",
+   "url": "https://www.linkedin.com/jobs/view/4504429760",
+   "source": "linkedin",
+   "xkey": "verified|applied ai research engineer local models financial agents",
+   "last_seen": "2026-12-22T12:40:08+00:00",
+   "status": "emailed",
+   "score": 56,
+   "role_family": "Data Engineering",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4505163901": {
+   "first_seen": "2026-12-22T12:40:08+00:00",
+   "title": "AI Forward Deployed Engineer",
+   "company": "Synpulse",
+   "url": "https://www.linkedin.com/jobs/view/4505163901",
+   "source": "linkedin",
+   "xkey": "synpulse|ai forward deployed engineer",
+   "last_seen": "2026-12-22T12:40:08+00:00",
+   "status": "emailed",
+   "score": 64,
+   "role_family": "Data Engineering",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "greenhouse:binance:5086691101": {
+   "first_seen": "2026-12-22T12:40:08+00:00",
+   "title": "AI Innovation Associate-Remote",
+   "company": "Binance",
+   "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5086691101",
+   "source": "greenhouse",
+   "xkey": "binance|ai innovation associate remote",
+   "last_seen": "2026-12-22T12:40:08+00:00",
+   "status": "low_score",
+   "score": 43,
+   "role_family": "AI / ML Engineering",
+   "location": "Australia; Hong Kong; Japan; Macau; Malaysia; New Zealand; Singapore; Taiwan; Thailand; United Arab Emirates",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4504446550": {
+   "first_seen": "2026-12-22T12:40:08+00:00",
+   "title": "AI quant",
+   "company": "FinTech Community",
+   "url": "https://www.linkedin.com/jobs/view/4504446550",
+   "source": "linkedin",
+   "xkey": "fintech community|ai quant",
+   "last_seen": "2026-12-22T12:40:08+00:00",
+   "status": "emailed",
+   "score": 61,
+   "role_family": "AI / ML Engineering",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4503157693": {
+   "first_seen": "2026-12-22T12:40:08+00:00",
+   "title": "Implementation Specialist",
+   "company": "FactSet",
+   "url": "https://www.linkedin.com/jobs/view/4503157693",
+   "source": "linkedin",
+   "xkey": "factset|implementation specialist",
+   "last_seen": "2026-12-22T12:40:08+00:00",
+   "status": "low_score",
+   "score": 37,
+   "role_family": "Other",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
-  {
-   "at": "2026-11-26T17:27:10+00:00",
-   "scanned": 163,
-   "new": 103,
-   "candidates": 37,
-   "evaluated": 35,
-   "matched": 16,
-   "emailed": 0,
-   "elapsed": 180,
-   "sources": {
-    "linkedin": {
-     "ok": true,
-     "count": 165
-    }
-   }
-  },
   {
    "at": "2026-11-26T17:31:56+00:00",
    "scanned": 95,
@@ -19629,6 +19793,42 @@
     "linkedin": {
      "ok": true,
      "count": 307
+    },
+    "oracle": {
+     "ok": true,
+     "count": 70
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 57
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 62
+    }
+   }
+  },
+  {
+   "at": "2026-12-22T12:40:08+00:00",
+   "scanned": 813,
+   "new": 528,
+   "candidates": 5,
+   "evaluated": 5,
+   "matched": 3,
+   "emailed": 3,
+   "elapsed": 383,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 358
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 297
     },
     "oracle": {
      "ok": true,
