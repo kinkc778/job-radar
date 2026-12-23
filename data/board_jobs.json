@@ -4032,6 +4032,48 @@
    "jd": "🔥 Hiring: Experienced Quantitative Researcher – AI / ML 📍 Location: Hong Kong / New York / Beijing / Shanghai 💰 Total Compensation: USD 1000k-3000k + Bonus Working with a leading quantitative investment firm, we are looking for experienced Quant Researchers with strong AI/ML expertise. Key Requirements: Experience at leading quantitative trading firms or hedge funds. Strong expertise in Machine Learning, Deep Learning, or AI-driven Alpha Research. Mid- or high-frequency quantitative research experience. Strong independent research and modeling capabilities. Candidates from HRT (HAIL), XTX Markets, G-Research, and Quadrature are particularly welcome. Open to candidates globally.",
    "first_seen": "2026-12-22T12:39:54+00:00",
    "last_seen": "2026-12-22T12:39:54+00:00"
+  },
+  "linkedin:4504651095": {
+   "source": "linkedin",
+   "external_id": "4504651095",
+   "title": "AI Engineer (Agentic Systems & LLM Architecture) - J12531",
+   "company": "Pinpoint Asia",
+   "url": "https://www.linkedin.com/jobs/view/4504651095",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23",
+   "employment_type": "Full-time",
+   "score": 51,
+   "verdict": "Heuristic fit",
+   "role_family": "Data Engineering",
+   "summary": "Our client is seeking a forward-thinking LLM Engineer with high potential to join their Global Agentic AI Program. This is a high-impact role at the vanguard of the next AI frontier: Autonomous Agentic Workflows.",
+   "priority": "low",
+   "key": "linkedin:4504651095",
+   "jd": "Our client is seeking a forward-thinking LLM Engineer with high potential to join their Global Agentic AI Program. This is a high-impact role at the vanguard of the next AI frontier: Autonomous Agentic Workflows. In this capacity, you will move beyond standard chatbots to architect and deploy reliable, production-grade multi-agent systems designed to solve complex retail challenges on a global scale. As a key member of a multinational and dynamic environment, you will join a high-caliber transformation team that bridges innovation across diverse international markets. Leveraging an advanced tooling stack and LLMOps framework (including LangGraph, Langfuse, and RAG), you will build the observable, enterprise-level AI infrastructure that will define the future of \"O+O\" (Offline plus Online) retail. Key Responsibilities: Design and orchestrate sophisticated multi-agent workflows. Build systems capable of multi-step coordination, complex tool/function calling, and robust error handling to ensure reliable autonomous execution. Develop end-to-end Retrieval-Augmented Generation (RAG) pipelines. This includes optimizing data ingestion, chunking strategies, vector indexing, and reranking to ensure high-fidelity grounding and precise citation/attribution. Continuously improve system output through advanced prompt orchestration, dataset curation, and lightweight model adaptation or selective fine-tuning to balance quality, latency, and cost. Implement rigorous monitoring and evaluation ...",
+   "first_seen": "2026-12-23T12:14:59+00:00",
+   "last_seen": "2026-12-23T12:14:59+00:00"
+  },
+  "linkedin:4494100676": {
+   "source": "linkedin",
+   "external_id": "4494100676",
+   "title": "(Associate) Data Science Analyst- Fresh Graduates are welcome",
+   "company": "AXA Hong Kong and Macau",
+   "url": "https://www.linkedin.com/jobs/view/4494100676",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23",
+   "employment_type": "Full-time",
+   "score": 51,
+   "verdict": "Heuristic fit",
+   "role_family": "Data Engineering",
+   "summary": "Responsibilities: Design, develop, test, and deploy AI-powered applications leveraging Generative AI, Large Language Models (LLMs), and intelligent agent technologies. Build and maintain enterprise AI solutions such as knowledge assistants, document ...",
+   "priority": "low",
+   "key": "linkedin:4494100676",
+   "jd": "Responsibilities: Design, develop, test, and deploy AI-powered applications leveraging Generative AI, Large Language Models (LLMs), and intelligent agent technologies. Build and maintain enterprise AI solutions such as knowledge assistants, document intelligence platforms, conversational AI systems, and workflow automation tools. Develop Retrieval-Augmented Generation (RAG) solutions using enterprise knowledge repositories, vector databases, and modern AI frameworks. Design, evaluate, and optimize prompts, agent workflows, and orchestration logic to improve AI performance, reliability, and user experience. Integrate AI services, APIs, and enterprise platforms to enable seamless adoption of AI capabilities across business functions. Collaborate with business stakeholders, technology teams, and data teams to understand requirements and translate them into scalable AI solutions. Support the end-to-end AI solution lifecycle, including evaluation, testing, monitoring, performance optimization, and governance. Apply modern software engineering practices, including source control, testing, CI/CD, and DevOps principles, to develop production-ready AI applications. Maintain and enhance existing data pipelines, data assets, and analytics solutions to support business operations, reporting requirements, advanced analytics, and AI applications, ensuring reliability, scalability, and data quality. Work closely with stakeholders to support AI and data-related BAU activities while driving ...",
+   "first_seen": "2026-12-23T12:14:59+00:00",
+   "last_seen": "2026-12-23T12:14:59+00:00"
   }
  }
 }

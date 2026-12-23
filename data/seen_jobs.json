@@ -17925,25 +17925,99 @@
    "location": "Hong Kong, Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4496715186": {
+   "first_seen": "2026-12-23T12:14:53+00:00",
+   "title": "Senior Consultant/Manager (AI Transformation & Delivery) - Hong Kong (107527)",
+   "company": "Deloitte",
+   "url": "https://www.linkedin.com/jobs/view/4496715186",
+   "source": "linkedin",
+   "xkey": "deloitte|senior consultant manager ai transformation delivery hong kong 107527",
+   "last_seen": "2026-12-23T12:14:53+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4504651095": {
+   "first_seen": "2026-12-23T12:14:59+00:00",
+   "title": "AI Engineer (Agentic Systems & LLM Architecture) - J12531",
+   "company": "Pinpoint Asia",
+   "url": "https://www.linkedin.com/jobs/view/4504651095",
+   "source": "linkedin",
+   "xkey": "pinpoint asia|ai engineer agentic systems llm architecture j12531",
+   "last_seen": "2026-12-23T12:14:59+00:00",
+   "status": "low_score",
+   "score": 51,
+   "role_family": "Data Engineering",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4505694661": {
+   "first_seen": "2026-12-23T12:14:59+00:00",
+   "title": "Forward Deployed Engineer",
+   "company": "Fano AI",
+   "url": "https://www.linkedin.com/jobs/view/4505694661",
+   "source": "linkedin",
+   "xkey": "fano ai|forward deployed engineer",
+   "last_seen": "2026-12-23T12:14:59+00:00",
+   "status": "low_score",
+   "score": 47,
+   "role_family": "AI / ML Engineering",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4494100676": {
+   "first_seen": "2026-12-23T12:14:59+00:00",
+   "title": "(Associate) Data Science Analyst- Fresh Graduates are welcome",
+   "company": "AXA Hong Kong and Macau",
+   "url": "https://www.linkedin.com/jobs/view/4494100676",
+   "source": "linkedin",
+   "xkey": "axa hong kong and macau|associate data science analyst fresh graduates are welcome",
+   "last_seen": "2026-12-23T12:14:59+00:00",
+   "status": "low_score",
+   "score": 51,
+   "role_family": "Data Engineering",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4502348492": {
+   "first_seen": "2026-12-23T12:14:59+00:00",
+   "title": "3D Design & Implementation Specialist, CLO",
+   "company": "CLO Virtual Fashion",
+   "url": "https://www.linkedin.com/jobs/view/4502348492",
+   "source": "linkedin",
+   "xkey": "clo virtual fashion|3d design implementation specialist clo",
+   "last_seen": "2026-12-23T12:14:59+00:00",
+   "status": "low_score",
+   "score": 17,
+   "role_family": "Other",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4505629450": {
+   "first_seen": "2026-12-23T12:14:59+00:00",
+   "title": "Associate, Implementation and Client Service, Transaction Banking Office for Asia",
+   "company": "MUFG",
+   "url": "https://www.linkedin.com/jobs/view/4505629450",
+   "source": "linkedin",
+   "xkey": "mufg|associate implementation and client service transaction banking office for asia",
+   "last_seen": "2026-12-23T12:14:59+00:00",
+   "status": "low_score",
+   "score": 37,
+   "role_family": "Other",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
-  {
-   "at": "2026-11-26T17:43:56+00:00",
-   "scanned": 220,
-   "new": 124,
-   "candidates": 10,
-   "evaluated": 10,
-   "matched": 1,
-   "emailed": 0,
-   "elapsed": 112,
-   "sources": {
-    "linkedin": {
-     "ok": true,
-     "count": 222
-    }
-   }
-  },
   {
    "at": "2026-11-26T17:47:48+00:00",
    "scanned": 318,
@@ -19989,6 +20063,42 @@
     "linkedin": {
      "ok": true,
      "count": 302
+    },
+    "oracle": {
+     "ok": true,
+     "count": 70
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 56
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 62
+    }
+   }
+  },
+  {
+   "at": "2026-12-23T12:14:59+00:00",
+   "scanned": 817,
+   "new": 534,
+   "candidates": 5,
+   "evaluated": 5,
+   "matched": 0,
+   "emailed": 0,
+   "elapsed": 372,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 356
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 305
     },
     "oracle": {
      "ok": true,
