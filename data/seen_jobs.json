@@ -18015,25 +18015,24 @@
    "location": "Hong Kong, Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4487859737": {
+   "first_seen": "2026-12-23T21:59:55+00:00",
+   "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
+   "company": "Canonical",
+   "url": "https://www.linkedin.com/jobs/view/4487859737",
+   "source": "linkedin",
+   "xkey": "canonical|linux software engineer ubuntu for next gen silicon multiple roles and seniority levels",
+   "last_seen": "2026-12-23T21:59:55+00:00",
+   "status": "low_score",
+   "score": 48,
+   "role_family": "AI / ML Engineering",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
-  {
-   "at": "2026-11-26T17:47:48+00:00",
-   "scanned": 318,
-   "new": 198,
-   "candidates": 24,
-   "evaluated": 24,
-   "matched": 0,
-   "emailed": 0,
-   "elapsed": 208,
-   "sources": {
-    "linkedin": {
-     "ok": true,
-     "count": 320
-    }
-   }
-  },
   {
    "at": "2026-11-26T17:50:42+00:00",
    "scanned": 78,
@@ -20099,6 +20098,42 @@
     "linkedin": {
      "ok": true,
      "count": 305
+    },
+    "oracle": {
+     "ok": true,
+     "count": 70
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 56
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 62
+    }
+   }
+  },
+  {
+   "at": "2026-12-23T21:59:55+00:00",
+   "scanned": 809,
+   "new": 524,
+   "candidates": 1,
+   "evaluated": 1,
+   "matched": 0,
+   "emailed": 0,
+   "elapsed": 365,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 355
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 298
     },
     "oracle": {
      "ok": true,
