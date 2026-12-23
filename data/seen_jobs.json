@@ -17895,25 +17895,39 @@
    "location": "Wong Chuk Hang, Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4503068552": {
+   "first_seen": "2026-12-23T03:21:59+00:00",
+   "title": "Climate Change and Insights Manager",
+   "company": "Cathay Pacific",
+   "url": "https://www.linkedin.com/jobs/view/4503068552",
+   "source": "linkedin",
+   "xkey": "cathay pacific|climate change and insights manager",
+   "last_seen": "2026-12-23T03:21:59+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4504634432": {
+   "first_seen": "2026-12-23T03:21:59+00:00",
+   "title": "AI & Data Science Director - Insurance - J13275",
+   "company": "Pinpoint Asia",
+   "url": "https://www.linkedin.com/jobs/view/4504634432",
+   "source": "linkedin",
+   "xkey": "pinpoint asia|ai data science director insurance j13275",
+   "last_seen": "2026-12-23T03:21:59+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
-  {
-   "at": "2026-11-26T17:41:49+00:00",
-   "scanned": 249,
-   "new": 125,
-   "candidates": 0,
-   "evaluated": 0,
-   "matched": 0,
-   "emailed": 0,
-   "elapsed": 68,
-   "sources": {
-    "jobsdb": {
-     "ok": true,
-     "count": 250
-    }
-   }
-  },
   {
    "at": "2026-11-26T17:43:56+00:00",
    "scanned": 220,
@@ -19951,6 +19965,42 @@
     "workable": {
      "ok": true,
      "count": 57
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 62
+    }
+   }
+  },
+  {
+   "at": "2026-12-23T03:21:59+00:00",
+   "scanned": 813,
+   "new": 520,
+   "candidates": 0,
+   "evaluated": 0,
+   "matched": 0,
+   "emailed": 0,
+   "elapsed": 362,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 355
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 302
+    },
+    "oracle": {
+     "ok": true,
+     "count": 70
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 56
     },
     "standardchartered": {
      "ok": true,
