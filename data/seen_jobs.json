@@ -18030,25 +18030,69 @@
    "location": "Hong Kong, Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4504946668": {
+   "first_seen": "2026-12-24T03:15:07+00:00",
+   "title": "Assistant Consumer Insights Manager (12 months contract)",
+   "company": "Nestlé",
+   "url": "https://www.linkedin.com/jobs/view/4504946668",
+   "source": "linkedin",
+   "xkey": "nestl|assistant consumer insights manager 12 months contract",
+   "last_seen": "2026-12-24T03:15:07+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Kowloon, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Contract"
+  },
+  "linkedin:4506121554": {
+   "first_seen": "2026-12-24T03:15:07+00:00",
+   "title": "AI & Transformation Lead",
+   "company": "Ambition",
+   "url": "https://www.linkedin.com/jobs/view/4506121554",
+   "source": "linkedin",
+   "xkey": "ambition|ai transformation lead",
+   "last_seen": "2026-12-24T03:15:07+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4496326114": {
+   "first_seen": "2026-12-24T03:15:07+00:00",
+   "title": "Engineering Lead - Digital Assets Technology",
+   "company": "HSBC",
+   "url": "https://www.linkedin.com/jobs/view/4496326114",
+   "source": "linkedin",
+   "xkey": "hsbc|engineering lead digital assets technology",
+   "last_seen": "2026-12-24T03:15:07+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Central & Western District, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4504413817": {
+   "first_seen": "2026-12-24T03:15:07+00:00",
+   "title": "Manager, AI Model Validation",
+   "company": "Manulife",
+   "url": "https://www.linkedin.com/jobs/view/4504413817",
+   "source": "linkedin",
+   "xkey": "manulife|manager ai model validation",
+   "last_seen": "2026-12-24T03:15:07+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
-  {
-   "at": "2026-11-26T17:50:42+00:00",
-   "scanned": 78,
-   "new": 76,
-   "candidates": 24,
-   "evaluated": 24,
-   "matched": 7,
-   "emailed": 0,
-   "elapsed": 66,
-   "sources": {
-    "workable": {
-     "ok": true,
-     "count": 78
-    }
-   }
-  },
   {
    "at": "2026-11-26T17:55:04+00:00",
    "scanned": 56,
@@ -20150,6 +20194,42 @@
     "standardchartered": {
      "ok": true,
      "count": 62
+    }
+   }
+  },
+  {
+   "at": "2026-12-24T03:15:07+00:00",
+   "scanned": 749,
+   "new": 481,
+   "candidates": 0,
+   "evaluated": 0,
+   "matched": 0,
+   "emailed": 0,
+   "elapsed": 407,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 355
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 306
+    },
+    "oracle": {
+     "ok": false,
+     "count": 0
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 56
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 61
     }
    }
   }
