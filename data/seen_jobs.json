@@ -18090,25 +18090,159 @@
    "location": "Hong Kong, Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4503869778": {
+   "first_seen": "2026-12-24T12:26:00+00:00",
+   "title": "Agency Business Analytics, Principal",
+   "company": "AIA Hong Kong",
+   "url": "https://www.linkedin.com/jobs/view/4503869778",
+   "source": "linkedin",
+   "xkey": "aia hong kong|agency business analytics principal",
+   "last_seen": "2026-12-24T12:26:00+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4506145412": {
+   "first_seen": "2026-12-24T12:26:00+00:00",
+   "title": "AI & Digital Transformation lead",
+   "company": "Hays",
+   "url": "https://www.linkedin.com/jobs/view/4506145412",
+   "source": "linkedin",
+   "xkey": "hays|ai digital transformation lead",
+   "last_seen": "2026-12-24T12:26:00+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4504982268": {
+   "first_seen": "2026-12-24T12:26:31+00:00",
+   "title": "market data engineer",
+   "company": "FinTech Community",
+   "url": "https://www.linkedin.com/jobs/view/4504982268",
+   "source": "linkedin",
+   "xkey": "fintech community|market data engineer",
+   "last_seen": "2026-12-24T12:26:31+00:00",
+   "status": "emailed",
+   "score": 61,
+   "role_family": "Data Engineering",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4504970610": {
+   "first_seen": "2026-12-24T12:26:31+00:00",
+   "title": "Data Scientist",
+   "company": "OOCL",
+   "url": "https://www.linkedin.com/jobs/view/4504970610",
+   "source": "linkedin",
+   "xkey": "oocl|data scientist",
+   "last_seen": "2026-12-24T12:26:31+00:00",
+   "status": "low_score",
+   "score": 36,
+   "role_family": "AI / ML Engineering",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4504975593": {
+   "first_seen": "2026-12-24T12:26:31+00:00",
+   "title": "Data Analyst (Exchange & Growth Analytics)",
+   "company": "Binance",
+   "url": "https://www.linkedin.com/jobs/view/4504975593",
+   "source": "linkedin",
+   "xkey": "binance|data analyst exchange growth analytics",
+   "last_seen": "2026-12-24T12:26:31+00:00",
+   "status": "low_score",
+   "score": 54,
+   "role_family": "Data Engineering",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4504980308": {
+   "first_seen": "2026-12-24T12:26:31+00:00",
+   "title": "Technical Analyst, Data Science Engineering",
+   "company": "OOCL",
+   "url": "https://www.linkedin.com/jobs/view/4504980308",
+   "source": "linkedin",
+   "xkey": "oocl|technical analyst data science engineering",
+   "last_seen": "2026-12-24T12:26:31+00:00",
+   "status": "emailed",
+   "score": 63,
+   "role_family": "Data Engineering",
+   "location": "Tai Po District, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4501860864": {
+   "first_seen": "2026-12-24T12:26:31+00:00",
+   "title": "Solutions Engineer",
+   "company": "西部猎头",
+   "url": "https://www.linkedin.com/jobs/view/4501860864",
+   "source": "linkedin",
+   "xkey": "|solutions engineer",
+   "last_seen": "2026-12-24T12:26:31+00:00",
+   "status": "low_score",
+   "score": 17,
+   "role_family": "Solution Engineering",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4504963324": {
+   "first_seen": "2026-12-24T12:26:31+00:00",
+   "title": "Python Developer | Tier 1 Hedge Funds & Trading Firms | Hong Kong & Singapore",
+   "company": "BAH Partners",
+   "url": "https://www.linkedin.com/jobs/view/4504963324",
+   "source": "linkedin",
+   "xkey": "bah partners|python developer tier 1 hedge funds trading firms hong kong singapore",
+   "last_seen": "2026-12-24T12:26:31+00:00",
+   "status": "low_score",
+   "score": 40,
+   "role_family": "AI / ML Engineering",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4504967504": {
+   "first_seen": "2026-12-24T12:26:31+00:00",
+   "title": "Quant Developer (Python) - Quant Fund - Hong Kong",
+   "company": "BAH Partners",
+   "url": "https://www.linkedin.com/jobs/view/4504967504",
+   "source": "linkedin",
+   "xkey": "bah partners|quant developer python quant fund hong kong",
+   "last_seen": "2026-12-24T12:26:31+00:00",
+   "status": "low_score",
+   "score": 45,
+   "role_family": "Other",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4505203002": {
+   "first_seen": "2026-12-24T12:26:31+00:00",
+   "title": "Digital Performance Specialist",
+   "company": "dentsu",
+   "url": "https://www.linkedin.com/jobs/view/4505203002",
+   "source": "linkedin",
+   "xkey": "dentsu|digital performance specialist",
+   "last_seen": "2026-12-24T12:26:31+00:00",
+   "status": "low_score",
+   "score": 41,
+   "role_family": "Other",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
-  {
-   "at": "2026-11-26T17:55:04+00:00",
-   "scanned": 56,
-   "new": 56,
-   "candidates": 0,
-   "evaluated": 0,
-   "matched": 0,
-   "emailed": 0,
-   "elapsed": 46,
-   "sources": {
-    "standardchartered": {
-     "ok": true,
-     "count": 58
-    }
-   }
-  },
   {
    "at": "2026-11-26T18:03:51+00:00",
    "scanned": 977,
@@ -20226,6 +20360,42 @@
     "workable": {
      "ok": true,
      "count": 56
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 61
+    }
+   }
+  },
+  {
+   "at": "2026-12-24T12:26:31+00:00",
+   "scanned": 743,
+   "new": 483,
+   "candidates": 8,
+   "evaluated": 8,
+   "matched": 2,
+   "emailed": 2,
+   "elapsed": 470,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 354
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 299
+    },
+    "oracle": {
+     "ok": false,
+     "count": 0
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 57
     },
     "standardchartered": {
      "ok": true,
