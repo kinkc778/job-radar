@@ -18240,45 +18240,39 @@
    "location": "Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4504995809": {
+   "first_seen": "2026-12-24T22:03:26+00:00",
+   "title": "Insurance Data Science / Data Analytics / Data Engineering / Data Architect (Assistant Manager to Senior Level)",
+   "company": "One Arrow Consulting Group",
+   "url": "https://www.linkedin.com/jobs/view/4504995809",
+   "source": "linkedin",
+   "xkey": "one arrow consulting group|insurance data science data analytics data engineering data architect assistant manager to senior level",
+   "last_seen": "2026-12-24T22:03:26+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4497112793": {
+   "first_seen": "2026-12-24T22:03:36+00:00",
+   "title": "Global Investment Research, Equity Research, Greater China Technology, Analyst/Associate/, Hong Kong",
+   "company": "Goldman Sachs",
+   "url": "https://www.linkedin.com/jobs/view/4497112793",
+   "source": "linkedin",
+   "xkey": "goldman sachs|global investment research equity research greater china technology analyst associate hong kong",
+   "last_seen": "2026-12-24T22:03:36+00:00",
+   "status": "low_score",
+   "score": 46,
+   "role_family": "Data Science",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
-  {
-   "at": "2026-11-26T18:03:51+00:00",
-   "scanned": 977,
-   "new": 655,
-   "candidates": 29,
-   "evaluated": 29,
-   "matched": 3,
-   "emailed": 3,
-   "elapsed": 250,
-   "sources": {
-    "ats": {
-     "ok": true,
-     "count": 328
-    },
-    "linkedin": {
-     "ok": true,
-     "count": 320
-    },
-    "oracle": {
-     "ok": true,
-     "count": 60
-    },
-    "efinancialcareers": {
-     "ok": true,
-     "count": 165
-    },
-    "workable": {
-     "ok": true,
-     "count": 78
-    },
-    "standardchartered": {
-     "ok": true,
-     "count": 58
-    }
-   }
-  },
   {
    "at": "2026-11-27T01:04:21+00:00",
    "scanned": 973,
@@ -20384,6 +20378,42 @@
     "linkedin": {
      "ok": true,
      "count": 299
+    },
+    "oracle": {
+     "ok": false,
+     "count": 0
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 57
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 61
+    }
+   }
+  },
+  {
+   "at": "2026-12-24T22:03:36+00:00",
+   "scanned": 742,
+   "new": 481,
+   "candidates": 1,
+   "evaluated": 1,
+   "matched": 0,
+   "emailed": 0,
+   "elapsed": 431,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 354
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 303
     },
     "oracle": {
      "ok": false,
