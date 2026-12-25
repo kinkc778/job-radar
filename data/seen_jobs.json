@@ -18274,42 +18274,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-27T01:04:21+00:00",
-   "scanned": 973,
-   "new": 585,
-   "candidates": 2,
-   "evaluated": 2,
-   "matched": 0,
-   "emailed": 0,
-   "elapsed": 231,
-   "sources": {
-    "ats": {
-     "ok": true,
-     "count": 328
-    },
-    "linkedin": {
-     "ok": true,
-     "count": 313
-    },
-    "oracle": {
-     "ok": true,
-     "count": 60
-    },
-    "efinancialcareers": {
-     "ok": true,
-     "count": 166
-    },
-    "workable": {
-     "ok": true,
-     "count": 78
-    },
-    "standardchartered": {
-     "ok": true,
-     "count": 60
-    }
-   }
-  },
-  {
    "at": "2026-11-27T14:59:19+00:00",
    "scanned": 986,
    "new": 627,
@@ -20430,6 +20394,42 @@
     "standardchartered": {
      "ok": true,
      "count": 61
+    }
+   }
+  },
+  {
+   "at": "2026-12-25T03:06:24+00:00",
+   "scanned": 742,
+   "new": 480,
+   "candidates": 0,
+   "evaluated": 0,
+   "matched": 0,
+   "emailed": 0,
+   "elapsed": 445,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 354
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 301
+    },
+    "oracle": {
+     "ok": false,
+     "count": 0
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 57
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 62
     }
    }
   }
