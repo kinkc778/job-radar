@@ -18285,45 +18285,54 @@
    "location": "Hong Kong, Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4498294810": {
+   "first_seen": "2026-12-25T22:02:43+00:00",
+   "title": "Senior Manager, Audit Analytics & Transformation",
+   "company": "AIA Singapore",
+   "url": "https://www.linkedin.com/jobs/view/4498294810",
+   "source": "linkedin",
+   "xkey": "aia singapore|senior manager audit analytics transformation",
+   "last_seen": "2026-12-25T22:02:43+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4505212206": {
+   "first_seen": "2026-12-25T22:02:56+00:00",
+   "title": "Software Engineer",
+   "company": "Hong Kong Education City",
+   "url": "https://www.linkedin.com/jobs/view/4505212206",
+   "source": "linkedin",
+   "xkey": "hong kong education city|software engineer",
+   "last_seen": "2026-12-25T22:02:56+00:00",
+   "status": "low_score",
+   "score": 40,
+   "role_family": "AI / ML Engineering",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4506175398": {
+   "first_seen": "2026-12-25T22:02:56+00:00",
+   "title": "Contractor- Finance Project Implementation- 1 Year contract- Hong Kong",
+   "company": "Robert Walters",
+   "url": "https://www.linkedin.com/jobs/view/4506175398",
+   "source": "linkedin",
+   "xkey": "robert walters|contractor finance project implementation 1 year contract hong kong",
+   "last_seen": "2026-12-25T22:02:56+00:00",
+   "status": "low_score",
+   "score": 20,
+   "role_family": "Data Science",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Part-time"
   }
  },
  "runs": [
-  {
-   "at": "2026-11-28T00:32:56+00:00",
-   "scanned": 928,
-   "new": 554,
-   "candidates": 2,
-   "evaluated": 2,
-   "matched": 0,
-   "emailed": 0,
-   "elapsed": 293,
-   "sources": {
-    "ats": {
-     "ok": true,
-     "count": 331
-    },
-    "linkedin": {
-     "ok": true,
-     "count": 305
-    },
-    "oracle": {
-     "ok": true,
-     "count": 63
-    },
-    "efinancialcareers": {
-     "ok": true,
-     "count": 125
-    },
-    "workable": {
-     "ok": true,
-     "count": 78
-    },
-    "standardchartered": {
-     "ok": true,
-     "count": 59
-    }
-   }
-  },
   {
    "at": "2026-11-28T14:07:33+00:00",
    "scanned": 947,
@@ -20429,6 +20438,42 @@
     "linkedin": {
      "ok": true,
      "count": 300
+    },
+    "oracle": {
+     "ok": false,
+     "count": 0
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 57
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 62
+    }
+   }
+  },
+  {
+   "at": "2026-12-25T22:02:56+00:00",
+   "scanned": 740,
+   "new": 484,
+   "candidates": 2,
+   "evaluated": 2,
+   "matched": 0,
+   "emailed": 0,
+   "elapsed": 455,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 356
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 294
     },
     "oracle": {
      "ok": false,
