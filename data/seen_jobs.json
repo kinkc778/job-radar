@@ -18270,45 +18270,24 @@
    "location": "Hong Kong, Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4506336882": {
+   "first_seen": "2026-12-25T12:10:16+00:00",
+   "title": "AI & Digital Transformation lead",
+   "company": "ACCA Careers",
+   "url": "https://www.linkedin.com/jobs/view/4506336882",
+   "source": "linkedin",
+   "xkey": "acca careers|ai digital transformation lead",
+   "last_seen": "2026-12-25T12:10:16+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
-  {
-   "at": "2026-11-27T14:59:19+00:00",
-   "scanned": 986,
-   "new": 627,
-   "candidates": 16,
-   "evaluated": 16,
-   "matched": 4,
-   "emailed": 4,
-   "elapsed": 283,
-   "sources": {
-    "ats": {
-     "ok": true,
-     "count": 333
-    },
-    "linkedin": {
-     "ok": true,
-     "count": 313
-    },
-    "oracle": {
-     "ok": true,
-     "count": 63
-    },
-    "efinancialcareers": {
-     "ok": true,
-     "count": 170
-    },
-    "workable": {
-     "ok": true,
-     "count": 78
-    },
-    "standardchartered": {
-     "ok": true,
-     "count": 59
-    }
-   }
-  },
   {
    "at": "2026-11-28T00:32:56+00:00",
    "scanned": 928,
@@ -20414,6 +20393,42 @@
     "linkedin": {
      "ok": true,
      "count": 301
+    },
+    "oracle": {
+     "ok": false,
+     "count": 0
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 57
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 62
+    }
+   }
+  },
+  {
+   "at": "2026-12-25T12:10:16+00:00",
+   "scanned": 741,
+   "new": 486,
+   "candidates": 0,
+   "evaluated": 0,
+   "matched": 0,
+   "emailed": 0,
+   "elapsed": 457,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 355
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 300
     },
     "oracle": {
      "ok": false,
