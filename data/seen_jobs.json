@@ -18330,45 +18330,54 @@
    "location": "Hong Kong, Hong Kong SAR",
    "salary": "",
    "employment_type": "Part-time"
+  },
+  "linkedin:4446039313": {
+   "first_seen": "2026-12-26T20:53:17+00:00",
+   "title": "Business Intelligence Manager, North Asia",
+   "company": "CHANEL",
+   "url": "https://www.linkedin.com/jobs/view/4446039313",
+   "source": "linkedin",
+   "xkey": "chanel|business intelligence manager north asia",
+   "last_seen": "2026-12-26T20:53:17+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4480460390": {
+   "first_seen": "2026-12-26T20:53:29+00:00",
+   "title": "AI Analyst",
+   "company": "Millennium",
+   "url": "https://www.linkedin.com/jobs/view/4480460390",
+   "source": "linkedin",
+   "xkey": "millennium|ai analyst",
+   "last_seen": "2026-12-26T20:53:29+00:00",
+   "status": "low_score",
+   "score": 51,
+   "role_family": "Data Engineering",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4504686348": {
+   "first_seen": "2026-12-26T20:53:29+00:00",
+   "title": "C++ Software Engineer – High-Performance Trading Systems | Hong Kong or Singapore",
+   "company": "BAH Partners",
+   "url": "https://www.linkedin.com/jobs/view/4504686348",
+   "source": "linkedin",
+   "xkey": "bah partners|c software engineer high performance trading systems hong kong or singapore",
+   "last_seen": "2026-12-26T20:53:29+00:00",
+   "status": "low_score",
+   "score": 17,
+   "role_family": "Other",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
-  {
-   "at": "2026-11-29T03:44:25+00:00",
-   "scanned": 964,
-   "new": 578,
-   "candidates": 3,
-   "evaluated": 3,
-   "matched": 0,
-   "emailed": 0,
-   "elapsed": 290,
-   "sources": {
-    "ats": {
-     "ok": true,
-     "count": 331
-    },
-    "linkedin": {
-     "ok": true,
-     "count": 301
-    },
-    "oracle": {
-     "ok": true,
-     "count": 63
-    },
-    "efinancialcareers": {
-     "ok": true,
-     "count": 168
-    },
-    "workable": {
-     "ok": true,
-     "count": 78
-    },
-    "standardchartered": {
-     "ok": true,
-     "count": 58
-    }
-   }
-  },
   {
    "at": "2026-11-29T14:10:00+00:00",
    "scanned": 976,
@@ -20486,6 +20495,42 @@
     "workable": {
      "ok": true,
      "count": 62
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 60
+    }
+   }
+  },
+  {
+   "at": "2026-12-26T20:53:29+00:00",
+   "scanned": 736,
+   "new": 481,
+   "candidates": 2,
+   "evaluated": 2,
+   "matched": 0,
+   "emailed": 0,
+   "elapsed": 450,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 355
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 294
+    },
+    "oracle": {
+     "ok": false,
+     "count": 0
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 58
     },
     "standardchartered": {
      "ok": true,

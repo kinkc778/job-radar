@@ -4137,6 +4137,27 @@
    "jd": "Responsibilities: Collaborate with Data Scientists, Data Engineers, and Product Teams to operationalize AI models and deliver insights. Customize and maintain MLOps / LLMOps platforms Conduct product evaluations to support Generative AI tracing, evaluation, and testing. Automate model training, testing, and deployment using commercial or open-source tools. Research and implement best practices to enhance existing machine learning infrastructure. Optimize solutions for performance and scalability. Requirements Bachelor’s degree in computer science or a related field, or equivalent practical experience. Proficient in scripting and programming with at least one object-oriented language, e.g., Python, Java, Scala, GoLang. Familiarity with machine learning fundamentals and libraries, e.g., pandas, NumPy, SciPy, PyTorch, TensorFlow, LightGBM. Experience with SQL and RDBMS (e.g., MySQL, Oracle, PostgreSQL), Azure Databricks. Understanding of application container concepts, e.g., Docker, Kubernetes. Strong grasp of computer science fundamentals, including data structures, algorithms, complexity, and computer architecture. Familiarity with Linux systems and command-line interfaces, e.g., bash. Passion for solving software engineering challenges. Excellent collaboration and communication skills. Self-motivated learner with the ability to quickly adapt to new technologies and tools. Focus on achieving business outcomes. (OOCL is an Equal Opportunity Employer. OOCL will retain the ...",
    "first_seen": "2026-12-24T12:26:30+00:00",
    "last_seen": "2026-12-24T12:26:30+00:00"
+  },
+  "linkedin:4480460390": {
+   "source": "linkedin",
+   "external_id": "4480460390",
+   "title": "AI Analyst",
+   "company": "Millennium",
+   "url": "https://www.linkedin.com/jobs/view/4480460390",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "posted": "2026-12-24",
+   "posted_at": "2026-12-24",
+   "employment_type": "Full-time",
+   "score": 51,
+   "verdict": "Heuristic fit",
+   "role_family": "Data Engineering",
+   "summary": "Role: AI Analyst About The Job About Millennium Millennium is a global, diversified alternative investment firm, founded in 1989. Defined by evolution, innovation and focus, Millennium’s mission is to deliver results for our investors.",
+   "priority": "low",
+   "key": "linkedin:4480460390",
+   "jd": "Role: AI Analyst About The Job About Millennium Millennium is a global, diversified alternative investment firm, founded in 1989. Defined by evolution, innovation and focus, Millennium’s mission is to deliver results for our investors. Our people are empowered with both independence and support: the autonomy to pursue ideas with conviction and the backing of a global network committed to collaboration, disciplined risk management and continuous learning. With opportunities to deepen expertise and accelerate development, talent at Millennium is equipped to adapt, evolve and build lasting impact over time. Discover how transformative growth accelerates impact. About The Role The Equity Management Team is seeking an AI Analyst to work directly with portfolio managers, fundamental equity analysts, investment professionals and technology partners. This newly created role will focus on identifying, designing, implementing, and scaling high-value AI applications across the fundamental equity investment process. The successful candidate will combine deep buy-side fundamental equity-research experience with strong technical knowledge of modern AI systems. They will bring practical judgment about where AI can materially improve research quality, speed, breadth, and decision-making—and where investment judgment and conventional analytical approaches should remain central. Core Responsibilities Translate fundamental equity-research needs into clearly defined AI use cases, measurable ...",
+   "first_seen": "2026-12-26T20:53:29+00:00",
+   "last_seen": "2026-12-26T20:53:29+00:00"
   }
  }
 }
