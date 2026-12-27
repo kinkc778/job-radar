@@ -18390,45 +18390,24 @@
    "location": "Hong Kong, Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4506633613": {
+   "first_seen": "2026-12-27T11:48:28+00:00",
+   "title": "Solution Lead - New Technology Exploration (Agentic AI) (24-month contract)",
+   "company": "Cathay Pacific",
+   "url": "https://www.linkedin.com/jobs/view/4506633613",
+   "source": "linkedin",
+   "xkey": "cathay pacific|solution lead new technology exploration agentic ai 24 month contract",
+   "last_seen": "2026-12-27T11:48:28+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Contract"
   }
  },
  "runs": [
-  {
-   "at": "2026-11-29T23:09:34+00:00",
-   "scanned": 979,
-   "new": 588,
-   "candidates": 2,
-   "evaluated": 2,
-   "matched": 0,
-   "emailed": 0,
-   "elapsed": 304,
-   "sources": {
-    "ats": {
-     "ok": true,
-     "count": 331
-    },
-    "linkedin": {
-     "ok": true,
-     "count": 313
-    },
-    "oracle": {
-     "ok": true,
-     "count": 61
-    },
-    "efinancialcareers": {
-     "ok": true,
-     "count": 173
-    },
-    "workable": {
-     "ok": true,
-     "count": 78
-    },
-    "standardchartered": {
-     "ok": true,
-     "count": 58
-    }
-   }
-  },
   {
    "at": "2026-11-30T04:12:42+00:00",
    "scanned": 831,
@@ -20538,6 +20517,42 @@
     "oracle": {
      "ok": false,
      "count": 0
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 58
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 60
+    }
+   }
+  },
+  {
+   "at": "2026-12-27T11:48:28+00:00",
+   "scanned": 805,
+   "new": 535,
+   "candidates": 0,
+   "evaluated": 0,
+   "matched": 0,
+   "emailed": 0,
+   "elapsed": 363,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 355
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 293
+    },
+    "oracle": {
+     "ok": true,
+     "count": 72
     },
     "efinancialcareers": {
      "ok": false,
