@@ -18420,45 +18420,39 @@
    "location": "Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4504663169": {
+   "first_seen": "2026-12-28T02:53:03+00:00",
+   "title": "C++ software engineer",
+   "company": "Aquis Search",
+   "url": "https://www.linkedin.com/jobs/view/4504663169",
+   "source": "linkedin",
+   "xkey": "aquis search|c software engineer",
+   "last_seen": "2026-12-28T02:53:03+00:00",
+   "status": "low_score",
+   "score": 42,
+   "role_family": "Other",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4505532788": {
+   "first_seen": "2026-12-28T02:53:03+00:00",
+   "title": "Fraud Analytics & Anti-Fraud Analyst (Banking-Contract)",
+   "company": "Links International",
+   "url": "https://www.linkedin.com/jobs/view/4505532788",
+   "source": "linkedin",
+   "xkey": "links international|fraud analytics anti fraud analyst banking contract",
+   "last_seen": "2026-12-28T02:53:03+00:00",
+   "status": "low_score",
+   "score": 42,
+   "role_family": "Data Science",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Contract"
   }
  },
  "runs": [
-  {
-   "at": "2026-11-30T16:52:08+00:00",
-   "scanned": 840,
-   "new": 560,
-   "candidates": 12,
-   "evaluated": 12,
-   "matched": 5,
-   "emailed": 5,
-   "elapsed": 306,
-   "sources": {
-    "ats": {
-     "ok": true,
-     "count": 333
-    },
-    "linkedin": {
-     "ok": true,
-     "count": 301
-    },
-    "oracle": {
-     "ok": true,
-     "count": 61
-    },
-    "efinancialcareers": {
-     "ok": true,
-     "count": 41
-    },
-    "workable": {
-     "ok": true,
-     "count": 79
-    },
-    "standardchartered": {
-     "ok": true,
-     "count": 53
-    }
-   }
-  },
   {
    "at": "2026-12-01T07:44:10+00:00",
    "scanned": 973,
@@ -20576,6 +20570,42 @@
     "workable": {
      "ok": true,
      "count": 58
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 60
+    }
+   }
+  },
+  {
+   "at": "2026-12-28T02:53:03+00:00",
+   "scanned": 734,
+   "new": 484,
+   "candidates": 2,
+   "evaluated": 2,
+   "matched": 0,
+   "emailed": 0,
+   "elapsed": 428,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 356
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 291
+    },
+    "oracle": {
+     "ok": false,
+     "count": 0
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 57
     },
     "standardchartered": {
      "ok": true,
