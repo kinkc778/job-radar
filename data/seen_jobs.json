@@ -18450,45 +18450,189 @@
    "location": "Hong Kong, Hong Kong SAR",
    "salary": "",
    "employment_type": "Contract"
+  },
+  "greenhouse:binance:5088011101": {
+   "first_seen": "2026-12-28T14:11:07+00:00",
+   "title": "Senior Android Engineer (AI-Driven Development)— Regional Exchange Apps",
+   "company": "Binance",
+   "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5088011101",
+   "source": "greenhouse",
+   "xkey": "binance|senior android engineer ai driven development regional exchange apps",
+   "last_seen": "2026-12-28T14:11:07+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong; Singapore; Taiwan",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4506693833": {
+   "first_seen": "2026-12-28T14:11:07+00:00",
+   "title": "Tech lead– Azure & Data Lake",
+   "company": "Societe Generale",
+   "url": "https://www.linkedin.com/jobs/view/4506693833",
+   "source": "linkedin",
+   "xkey": "societe generale|tech lead azure data lake",
+   "last_seen": "2026-12-28T14:11:07+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4505536721": {
+   "first_seen": "2026-12-28T14:11:07+00:00",
+   "title": "AI Enablement & Development Lead",
+   "company": "Master Concept Group",
+   "url": "https://www.linkedin.com/jobs/view/4505536721",
+   "source": "linkedin",
+   "xkey": "master concept group|ai enablement development lead",
+   "last_seen": "2026-12-28T14:11:07+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Kwun Tong District, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4505556865": {
+   "first_seen": "2026-12-28T14:11:07+00:00",
+   "title": "Senior /Solution Engineer, APAC",
+   "company": "Geek+",
+   "url": "https://www.linkedin.com/jobs/view/4505556865",
+   "source": "linkedin",
+   "xkey": "geek|senior solution engineer apac",
+   "last_seen": "2026-12-28T14:11:07+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Kowloon, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4505556557": {
+   "first_seen": "2026-12-28T14:11:07+00:00",
+   "title": "AI Solution Architect｜MIA Team",
+   "company": "Amber Group",
+   "url": "https://www.linkedin.com/jobs/view/4505556557",
+   "source": "linkedin",
+   "xkey": "amber group|ai solution architect mia team",
+   "last_seen": "2026-12-28T14:11:07+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4506802063": {
+   "first_seen": "2026-12-28T14:11:07+00:00",
+   "title": "Solution Lead - Flight Operations and GSORM (24-month contract)",
+   "company": "Cathay Pacific",
+   "url": "https://www.linkedin.com/jobs/view/4506802063",
+   "source": "linkedin",
+   "xkey": "cathay pacific|solution lead flight operations and gsorm 24 month contract",
+   "last_seen": "2026-12-28T14:11:07+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Contract"
+  },
+  "linkedin:4505553776": {
+   "first_seen": "2026-12-28T14:11:38+00:00",
+   "title": "Financial Data Engineer – Systematic Trading firm – Hong Kong",
+   "company": "BAH Partners",
+   "url": "https://www.linkedin.com/jobs/view/4505553776",
+   "source": "linkedin",
+   "xkey": "bah partners|financial data engineer systematic trading firm hong kong",
+   "last_seen": "2026-12-28T14:11:38+00:00",
+   "status": "low_score",
+   "score": 49,
+   "role_family": "Data Engineering",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4475193912": {
+   "first_seen": "2026-12-28T14:11:38+00:00",
+   "title": "Data Engineer / Analyst",
+   "company": "MS Capital Singapore",
+   "url": "https://www.linkedin.com/jobs/view/4475193912",
+   "source": "linkedin",
+   "xkey": "ms capital singapore|data engineer analyst",
+   "last_seen": "2026-12-28T14:11:38+00:00",
+   "status": "emailed",
+   "score": 70,
+   "role_family": "Data Engineering",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4505559624": {
+   "first_seen": "2026-12-28T14:11:38+00:00",
+   "title": "Applied AI Engineer - Hong Kong",
+   "company": "CATL",
+   "url": "https://www.linkedin.com/jobs/view/4505559624",
+   "source": "linkedin",
+   "xkey": "catl|applied ai engineer hong kong",
+   "last_seen": "2026-12-28T14:11:38+00:00",
+   "status": "emailed",
+   "score": 64,
+   "role_family": "AI / ML Engineering",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4504782458": {
+   "first_seen": "2026-12-28T14:11:38+00:00",
+   "title": "Full Stack Developer (AI & Innovation)",
+   "company": "Taikang Asset Management (Hong Kong) Co. Ltd.",
+   "url": "https://www.linkedin.com/jobs/view/4504782458",
+   "source": "linkedin",
+   "xkey": "taikang asset management hong kong co ltd|full stack developer ai innovation",
+   "last_seen": "2026-12-28T14:11:38+00:00",
+   "status": "low_score",
+   "score": 52,
+   "role_family": "AI / ML Engineering",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4506804173": {
+   "first_seen": "2026-12-28T14:11:38+00:00",
+   "title": "Software Engineer – Azure & Data Lake",
+   "company": "Societe Generale",
+   "url": "https://www.linkedin.com/jobs/view/4506804173",
+   "source": "linkedin",
+   "xkey": "societe generale|software engineer azure data lake",
+   "last_seen": "2026-12-28T14:11:38+00:00",
+   "status": "low_score",
+   "score": 26,
+   "role_family": "Data Engineering",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4506806096": {
+   "first_seen": "2026-12-28T14:11:38+00:00",
+   "title": "Front Office Software Engineer – Securities and Financing Automated Trading",
+   "company": "Societe Generale",
+   "url": "https://www.linkedin.com/jobs/view/4506806096",
+   "source": "linkedin",
+   "xkey": "societe generale|front office software engineer securities and financing automated trading",
+   "last_seen": "2026-12-28T14:11:38+00:00",
+   "status": "low_score",
+   "score": 45,
+   "role_family": "Other",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
-  {
-   "at": "2026-12-01T07:44:10+00:00",
-   "scanned": 973,
-   "new": 610,
-   "candidates": 8,
-   "evaluated": 8,
-   "matched": 1,
-   "emailed": 1,
-   "elapsed": 304,
-   "sources": {
-    "ats": {
-     "ok": true,
-     "count": 332
-    },
-    "linkedin": {
-     "ok": true,
-     "count": 306
-    },
-    "oracle": {
-     "ok": true,
-     "count": 60
-    },
-    "efinancialcareers": {
-     "ok": true,
-     "count": 176
-    },
-    "workable": {
-     "ok": true,
-     "count": 81
-    },
-    "standardchartered": {
-     "ok": true,
-     "count": 51
-    }
-   }
-  },
   {
    "at": "2026-12-02T08:51:57+00:00",
    "scanned": 942,
@@ -20610,6 +20754,42 @@
     "standardchartered": {
      "ok": true,
      "count": 60
+    }
+   }
+  },
+  {
+   "at": "2026-12-28T14:11:38+00:00",
+   "scanned": 819,
+   "new": 558,
+   "candidates": 7,
+   "evaluated": 6,
+   "matched": 2,
+   "emailed": 2,
+   "elapsed": 418,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 359
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 307
+    },
+    "oracle": {
+     "ok": true,
+     "count": 71
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 58
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 59
     }
    }
   }
