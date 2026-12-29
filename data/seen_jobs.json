@@ -18645,45 +18645,144 @@
    "location": "Hong Kong, Hong Kong SAR",
    "salary": "",
    "employment_type": "Contract"
+  },
+  "linkedin:4505086202": {
+   "first_seen": "2026-12-29T13:32:46+00:00",
+   "title": "Insights & Data Manager, APAC",
+   "company": "Ralph Lauren",
+   "url": "https://www.linkedin.com/jobs/view/4505086202",
+   "source": "linkedin",
+   "xkey": "ralph lauren|insights data manager apac",
+   "last_seen": "2026-12-29T13:32:46+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Tsim Sha Tsui, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4505869637": {
+   "first_seen": "2026-12-29T13:32:46+00:00",
+   "title": "Senior Software Engineer (C++ - Low-Latency Trading Systems)",
+   "company": "EPAM Systems",
+   "url": "https://www.linkedin.com/jobs/view/4505869637",
+   "source": "linkedin",
+   "xkey": "epam systems|senior software engineer c low latency trading systems",
+   "last_seen": "2026-12-29T13:32:46+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4505825909": {
+   "first_seen": "2026-12-29T13:32:46+00:00",
+   "title": "Senior Implementations Manager (Greater China)",
+   "company": "Xendit",
+   "url": "https://www.linkedin.com/jobs/view/4505825909",
+   "source": "linkedin",
+   "xkey": "xendit|senior implementations manager greater china",
+   "last_seen": "2026-12-29T13:32:46+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "oracle:210753213": {
+   "first_seen": "2026-12-29T13:32:46+00:00",
+   "title": "Wealth Management Solutions - APAC Investment Strategy - Investment Strategist - Executive Director / Vice President",
+   "company": "JPMorgan Chase",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210753213",
+   "source": "oracle",
+   "xkey": "jpmorgan chase|wealth management solutions apac investment strategy investment strategist executive director vice president",
+   "last_seen": "2026-12-29T13:32:46+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4507026191": {
+   "first_seen": "2026-12-29T13:32:55+00:00",
+   "title": "Data Scientist - HK",
+   "company": "Kody",
+   "url": "https://www.linkedin.com/jobs/view/4507026191",
+   "source": "linkedin",
+   "xkey": "kody|data scientist hk",
+   "last_seen": "2026-12-29T13:32:55+00:00",
+   "status": "emailed",
+   "score": 57,
+   "role_family": "Data Engineering",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4507009586": {
+   "first_seen": "2026-12-29T13:32:55+00:00",
+   "title": "AI Multi-modal Algorithm Engineer",
+   "company": "TCL Corporate Research(HK) Co., Ltd",
+   "url": "https://www.linkedin.com/jobs/view/4507009586",
+   "source": "linkedin",
+   "xkey": "tcl corporate research hk co ltd|ai multi modal algorithm engineer",
+   "last_seen": "2026-12-29T13:32:55+00:00",
+   "status": "emailed",
+   "score": 61,
+   "role_family": "AI / ML Engineering",
+   "location": "New Territories, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4505540508": {
+   "first_seen": "2026-12-29T13:32:55+00:00",
+   "title": "Business Analyst (Digital & AI-Driven Projects)",
+   "company": "Manpower",
+   "url": "https://www.linkedin.com/jobs/view/4505540508",
+   "source": "linkedin",
+   "xkey": "manpower|business analyst digital ai driven projects",
+   "last_seen": "2026-12-29T13:32:55+00:00",
+   "status": "emailed",
+   "score": 56,
+   "role_family": "AI / ML Engineering",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4505873285": {
+   "first_seen": "2026-12-29T13:32:55+00:00",
+   "title": "Media Performance Specialist | Digital Marketing Agency",
+   "company": "FABCOM",
+   "url": "https://www.linkedin.com/jobs/view/4505873285",
+   "source": "linkedin",
+   "xkey": "fabcom|media performance specialist digital marketing agency",
+   "last_seen": "2026-12-29T13:32:55+00:00",
+   "status": "low_score",
+   "score": 46,
+   "role_family": "Other",
+   "location": "Kowloon, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4505824901": {
+   "first_seen": "2026-12-29T13:32:55+00:00",
+   "title": "R&D Assistant – Robotics Software & Computer Vision",
+   "company": "JSMART TECHNOLOGIES GROUP LIMITED",
+   "url": "https://www.linkedin.com/jobs/view/4505824901",
+   "source": "linkedin",
+   "xkey": "jsmart technologies group limited|r d assistant robotics software computer vision",
+   "last_seen": "2026-12-29T13:32:55+00:00",
+   "status": "low_score",
+   "score": 48,
+   "role_family": "Data Engineering",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
-  {
-   "at": "2026-12-03T13:22:44+00:00",
-   "scanned": 954,
-   "new": 637,
-   "candidates": 34,
-   "evaluated": 33,
-   "matched": 11,
-   "emailed": 11,
-   "elapsed": 391,
-   "sources": {
-    "ats": {
-     "ok": true,
-     "count": 327
-    },
-    "linkedin": {
-     "ok": true,
-     "count": 298
-    },
-    "oracle": {
-     "ok": true,
-     "count": 61
-    },
-    "efinancialcareers": {
-     "ok": true,
-     "count": 169
-    },
-    "workable": {
-     "ok": true,
-     "count": 84
-    },
-    "standardchartered": {
-     "ok": true,
-     "count": 52
-    }
-   }
-  },
   {
    "at": "2026-12-04T09:13:49+00:00",
    "scanned": 952,
@@ -20805,6 +20904,42 @@
     "standardchartered": {
      "ok": true,
      "count": 60
+    }
+   }
+  },
+  {
+   "at": "2026-12-29T13:32:55+00:00",
+   "scanned": 820,
+   "new": 553,
+   "candidates": 5,
+   "evaluated": 5,
+   "matched": 3,
+   "emailed": 3,
+   "elapsed": 379,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 364
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 316
+    },
+    "oracle": {
+     "ok": true,
+     "count": 73
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 55
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 53
     }
    }
   }
