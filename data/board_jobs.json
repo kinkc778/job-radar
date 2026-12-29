@@ -4221,6 +4221,27 @@
    "jd": "Job Responsibilities Design, develop and implement high-performance applications using Java Spring Boot and Vue.js. Lead the end-to-end software development lifecycle, including requirement analysis, system design, development, testing, deployment and maintenance. Practice and promote efficient AI-assisted development to accelerate delivery while maintaining code quality and system reliability. Drive and lead AI initiatives within the company by identifying opportunities to apply AI and integrating AI solutions into business workflows. Collaborate with cross-functional teams and headquarter on system integration, data flows, and technical solutions. Stay up-to-date with the latest technology advancements and propose practical improvements. Job Requirements 1-3 years of proven experience as a full stack developer in application development. Degree holder in Computer Science, Information Technology, Artificial Intelligence, or related disciplines. Fresh graduates with any of the above degrees are also welcome. Proficiency in Java and Spring Boot; familiarity with other backend frameworks is a plus. Familiarity with Vue.js or other modern frontend frameworks. Solid understanding of relational databases such as MySQL and SQL Server. Practical experience with AI-assisted coding / vibe coding workflows and tools. Strong problem-solving skills, ownership mindset, and the ability to lead technical initiatives. Experience with Git, Agile methodologies, and basic DevOps practices ...",
    "first_seen": "2026-12-28T14:11:36+00:00",
    "last_seen": "2026-12-28T14:11:36+00:00"
+  },
+  "linkedin:4504975342": {
+   "source": "linkedin",
+   "external_id": "4504975342",
+   "title": "Data Engineer | 1-Year Contract",
+   "company": "SSP Asia Pacific",
+   "url": "https://www.linkedin.com/jobs/view/4504975342",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "posted": "2026-12-24",
+   "posted_at": "2026-12-24",
+   "employment_type": "Contract",
+   "score": 70,
+   "verdict": "Heuristic fit",
+   "role_family": "Data Engineering",
+   "summary": "Data Engineer (Azure Databricks) | 1-Year Contract (New Headcount) We are looking for a hands-on, execution-driven Data Engineer to join our team on a contract basis. In this role, you will work directly alongside our Lead Data Engineer and Analytics ...",
+   "priority": "medium",
+   "key": "linkedin:4504975342",
+   "jd": "Data Engineer (Azure Databricks) | 1-Year Contract (New Headcount) We are looking for a hands-on, execution-driven Data Engineer to join our team on a contract basis. In this role, you will work directly alongside our Lead Data Engineer and Analytics Engineers to build and maintain scalable cloud data pipelines, establishing robust bronze and silver layers within our Medallion Architecture to support strategic BI initiatives (Power BI & Sigma). This position offers a balanced split between new pipeline engineering, quality assurance, operational troubleshooting, and ad-hoc data support. Key Responsibilities: Pipeline Engineering & Data Quality (60%) Design, develop, and deploy robust ETL/ELT pipelines using Azure Databricks. Build and optimize Bronze (Raw) and Silver (Cleaned & Conformed) layers within a Medallion architecture. Implement automated data quality checks and testing frameworks to ensure data accuracy, reliability, and consistency. Partner with Analytics Engineers to deliver trusted datasets for downstream consumption. Pipeline Support & Optimization (30%) Monitor, troubleshoot, and enhance existing Azure Databricks workflows and legacy data pipelines. Resolve pipeline failures, manage schema changes, and optimize PySpark and Spark SQL performance. Ensure data processing meets operational and business SLA requirements. Analytics Support & Stakeholder Collaboration (10%) Investigate and resolve data discrepancies through root-cause analysis. Support ad-hoc ...",
+   "first_seen": "2026-12-29T01:04:20+00:00",
+   "last_seen": "2026-12-29T01:04:20+00:00"
   }
  }
 }

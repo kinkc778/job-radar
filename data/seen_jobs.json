@@ -18630,45 +18630,24 @@
    "location": "Hong Kong, Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4504975342": {
+   "first_seen": "2026-12-29T01:04:22+00:00",
+   "title": "Data Engineer | 1-Year Contract",
+   "company": "SSP Asia Pacific",
+   "url": "https://www.linkedin.com/jobs/view/4504975342",
+   "source": "linkedin",
+   "xkey": "ssp asia pacific|data engineer 1 year contract",
+   "last_seen": "2026-12-29T01:04:22+00:00",
+   "status": "emailed",
+   "score": 70,
+   "role_family": "Data Engineering",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Contract"
   }
  },
  "runs": [
-  {
-   "at": "2026-12-02T08:51:57+00:00",
-   "scanned": 942,
-   "new": 603,
-   "candidates": 13,
-   "evaluated": 11,
-   "matched": 4,
-   "emailed": 4,
-   "elapsed": 331,
-   "sources": {
-    "ats": {
-     "ok": true,
-     "count": 323
-    },
-    "linkedin": {
-     "ok": true,
-     "count": 272
-    },
-    "oracle": {
-     "ok": true,
-     "count": 62
-    },
-    "efinancialcareers": {
-     "ok": true,
-     "count": 180
-    },
-    "workable": {
-     "ok": true,
-     "count": 83
-    },
-    "standardchartered": {
-     "ok": true,
-     "count": 51
-    }
-   }
-  },
   {
    "at": "2026-12-03T13:22:44+00:00",
    "scanned": 954,
@@ -20790,6 +20769,42 @@
     "standardchartered": {
      "ok": true,
      "count": 59
+    }
+   }
+  },
+  {
+   "at": "2026-12-29T01:04:22+00:00",
+   "scanned": 826,
+   "new": 550,
+   "candidates": 1,
+   "evaluated": 1,
+   "matched": 1,
+   "emailed": 1,
+   "elapsed": 403,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 360
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 312
+    },
+    "oracle": {
+     "ok": true,
+     "count": 71
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 58
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 60
     }
    }
   }
