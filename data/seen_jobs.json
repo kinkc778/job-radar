@@ -18795,45 +18795,99 @@
    "location": "Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4506515726": {
+   "first_seen": "2026-12-30T12:50:09+00:00",
+   "title": "Vice President - Lead Software Engineer",
+   "company": "Morgan Stanley",
+   "url": "https://www.linkedin.com/jobs/view/4506515726",
+   "source": "linkedin",
+   "xkey": "morgan stanley|vice president lead software engineer",
+   "last_seen": "2026-12-30T12:50:09+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4498670749": {
+   "first_seen": "2026-12-30T12:50:09+00:00",
+   "title": "AI Lab Solution Architect",
+   "company": "Cummins Asia Pacific",
+   "url": "https://www.linkedin.com/jobs/view/4498670749",
+   "source": "linkedin",
+   "xkey": "cummins asia pacific|ai lab solution architect",
+   "last_seen": "2026-12-30T12:50:09+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "workable:71e241a1-5fc7-4cc0-9686-abf01fd9f1d9": {
+   "first_seen": "2026-12-30T12:50:09+00:00",
+   "title": "Senior Product Manager Digital Assets",
+   "company": "IPID",
+   "url": "https://jobs.workable.com/view/f4Dsw1Vihm9VZ4Px3uYeoa/remote-senior-product-manager-digital-assets-in-hong-kong-at-ipid",
+   "source": "workable",
+   "xkey": "ipid|senior product manager digital assets",
+   "last_seen": "2026-12-30T12:50:09+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong, Hong Kong, Hong Kong",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4506511174": {
+   "first_seen": "2026-12-30T12:50:14+00:00",
+   "title": "Forward Deployed Engineer",
+   "company": "Urban Renewal Authority 市區重建局",
+   "url": "https://www.linkedin.com/jobs/view/4506511174",
+   "source": "linkedin",
+   "xkey": "urban renewal authority|forward deployed engineer",
+   "last_seen": "2026-12-30T12:50:14+00:00",
+   "status": "low_score",
+   "score": 45,
+   "role_family": "AI / ML Engineering",
+   "location": "Hong Kong, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4506519390": {
+   "first_seen": "2026-12-30T12:50:14+00:00",
+   "title": "Customer Engineer, Platform, Google Cloud",
+   "company": "Google",
+   "url": "https://www.linkedin.com/jobs/view/4506519390",
+   "source": "linkedin",
+   "xkey": "google|customer engineer platform google cloud",
+   "last_seen": "2026-12-30T12:50:14+00:00",
+   "status": "low_score",
+   "score": 17,
+   "role_family": "AI / ML Engineering",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
+  },
+  "linkedin:4506504880": {
+   "first_seen": "2026-12-30T12:50:14+00:00",
+   "title": "Business Analyst/ Digital Forwarding",
+   "company": "Yusen Logistics",
+   "url": "https://www.linkedin.com/jobs/view/4506504880",
+   "source": "linkedin",
+   "xkey": "yusen logistics|business analyst digital forwarding",
+   "last_seen": "2026-12-30T12:50:14+00:00",
+   "status": "low_score",
+   "score": 41,
+   "role_family": "Other",
+   "location": "Kwai Tsing District, Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
-  {
-   "at": "2026-12-05T04:18:28+00:00",
-   "scanned": 989,
-   "new": 619,
-   "candidates": 17,
-   "evaluated": 17,
-   "matched": 3,
-   "emailed": 3,
-   "elapsed": 309,
-   "sources": {
-    "ats": {
-     "ok": true,
-     "count": 322
-    },
-    "linkedin": {
-     "ok": true,
-     "count": 330
-    },
-    "oracle": {
-     "ok": true,
-     "count": 61
-    },
-    "efinancialcareers": {
-     "ok": true,
-     "count": 174
-    },
-    "workable": {
-     "ok": true,
-     "count": 84
-    },
-    "standardchartered": {
-     "ok": true,
-     "count": 51
-    }
-   }
-  },
   {
    "at": "2026-12-05T14:16:12+00:00",
    "scanned": 973,
@@ -20943,6 +20997,42 @@
     "oracle": {
      "ok": true,
      "count": 75
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 55
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 50
+    }
+   }
+  },
+  {
+   "at": "2026-12-30T12:50:14+00:00",
+   "scanned": 819,
+   "new": 560,
+   "candidates": 3,
+   "evaluated": 3,
+   "matched": 0,
+   "emailed": 0,
+   "elapsed": 417,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 362
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 315
+    },
+    "oracle": {
+     "ok": true,
+     "count": 74
     },
     "efinancialcareers": {
      "ok": false,
