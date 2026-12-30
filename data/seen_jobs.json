@@ -18780,45 +18780,24 @@
    "location": "Hong Kong, Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "linkedin:4505859158": {
+   "first_seen": "2026-12-30T03:34:14+00:00",
+   "title": "Generative AI Engineer (Azure)",
+   "company": "INNOX",
+   "url": "https://www.linkedin.com/jobs/view/4505859158",
+   "source": "linkedin",
+   "xkey": "innox|generative ai engineer azure",
+   "last_seen": "2026-12-30T03:34:14+00:00",
+   "status": "emailed",
+   "score": 57,
+   "role_family": "Data Engineering",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
-  {
-   "at": "2026-12-04T19:44:15+00:00",
-   "scanned": 678,
-   "new": 427,
-   "candidates": 1,
-   "evaluated": 1,
-   "matched": 1,
-   "emailed": 1,
-   "elapsed": 191,
-   "sources": {
-    "ats": {
-     "ok": true,
-     "count": 322
-    },
-    "linkedin": {
-     "ok": false,
-     "count": 0
-    },
-    "oracle": {
-     "ok": true,
-     "count": 61
-    },
-    "efinancialcareers": {
-     "ok": true,
-     "count": 170
-    },
-    "workable": {
-     "ok": true,
-     "count": 84
-    },
-    "standardchartered": {
-     "ok": true,
-     "count": 49
-    }
-   }
-  },
   {
    "at": "2026-12-05T04:18:28+00:00",
    "scanned": 989,
@@ -20940,6 +20919,42 @@
     "standardchartered": {
      "ok": true,
      "count": 53
+    }
+   }
+  },
+  {
+   "at": "2026-12-30T03:34:14+00:00",
+   "scanned": 800,
+   "new": 536,
+   "candidates": 1,
+   "evaluated": 1,
+   "matched": 1,
+   "emailed": 1,
+   "elapsed": 449,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 363
+    },
+    "linkedin": {
+     "ok": true,
+     "count": 294
+    },
+    "oracle": {
+     "ok": true,
+     "count": 75
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 55
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 50
     }
    }
   }

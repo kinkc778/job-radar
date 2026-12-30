@@ -4305,6 +4305,27 @@
    "jd": "Looking to kick-start or grow your career at the intersection of business operations, digital products, and technology? We’re hiring a Business Analyst / Associate Product Specialist to join a fast-paced digital transformation team in Hong Kong. You’ll partner closely with operations staff, business stakeholders, designers, and engineers to turn everyday challenges into practical digital workflows. Depending on your strengths, you’ll get exposure across requirement analysis, product shaping, and delivery support. How You’ll Contribute Dig into workflows & needs: Shadow or speak with frontline and operational teams, map how things currently run, and spot bottlenecks or friction points. Turn ideas into clear specs: Help document user journeys, process flows, user stories, and acceptance criteria, and weigh practical trade-offs around scope, usability, and effort. Build & test quickly: Put together rough wireframes or clickable prototypes—including using AI tools—and pitch options clearly to stakeholders. Support delivery & rollout: Assist with UAT, track down bugs or edge cases, coordinate updates with dev and design teams, and check in after launch to see what can be improved next. Work smart with AI: Use generative AI tools daily for research, drafting, prototyping, and testing—while double-checking outputs so you don’t rely on bad or unrealistic suggestions. What We’re Looking For Must be a Hong Kong Permanent Resident (HKPR) with full fluency in Cantonese , plus strong ...",
    "first_seen": "2026-12-29T13:32:54+00:00",
    "last_seen": "2026-12-29T13:32:54+00:00"
+  },
+  "linkedin:4505859158": {
+   "source": "linkedin",
+   "external_id": "4505859158",
+   "title": "Generative AI Engineer (Azure)",
+   "company": "INNOX",
+   "url": "https://www.linkedin.com/jobs/view/4505859158",
+   "location": "Hong Kong SAR",
+   "salary": "",
+   "posted": "2026-12-29",
+   "posted_at": "2026-12-29",
+   "employment_type": "Full-time",
+   "score": 57,
+   "verdict": "Heuristic fit",
+   "role_family": "Data Engineering",
+   "summary": "Generative AI Engineer (Azure) – Mid-Level Location: Hong Kong Level: Mid-level (about 3–5 years of experience) Reports to: Head of Engineering About the role INNOX is looking for a mid-level Generative AI Engineer (Azure) for a client in Hong Kong. You will ...",
+   "priority": "low",
+   "key": "linkedin:4505859158",
+   "jd": "Generative AI Engineer (Azure) – Mid-Level Location: Hong Kong Level: Mid-level (about 3–5 years of experience) Reports to: Head of Engineering About the role INNOX is looking for a mid-level Generative AI Engineer (Azure) for a client in Hong Kong. You will build and run production generative AI applications on Microsoft Azure, using frontier models through managed services such as Azure OpenAI in Azure AI Foundry. You will own features end to end, from design through deployment and monitoring, work with limited supervision, and help guide junior engineers. The role does not involve model training, fine-tuning or self-hosting. Responsibilities Design, build and deploy LLM applications such as enterprise assistants, document Q&A, copilots and workflow automation. Build RAG solutions with Azure AI Search (vector and hybrid search, semantic ranking), Azure OpenAI embeddings, and document ingestion through Azure AI Document Intelligence. Develop agentic workflows with tool and function calling, using Semantic Kernel, LangChain/LangGraph or the Azure AI Foundry Agent Service, and integrate with MCP where relevant. Select and compare models in the Foundry catalog by quality, latency, context window and cost, and manage deployments, quotas and provisioned versus pay-as-you-go capacity. Own prompt design, structured outputs and prompt versioning. Build evaluation pipelines, including golden datasets, LLM-as-judge and regression tests, and monitor quality, latency, token usage and ...",
+   "first_seen": "2026-12-30T03:34:12+00:00",
+   "last_seen": "2026-12-30T03:34:12+00:00"
   }
  }
 }
