@@ -18885,45 +18885,24 @@
    "location": "Kwai Tsing District, Hong Kong SAR",
    "salary": "",
    "employment_type": "Full-time"
+  },
+  "workable:0da1e17f-dd34-4fe3-b819-c9d83c048125": {
+   "first_seen": "2027-01-02T12:06:45+00:00",
+   "title": "Senior Growth Director - AI Solutions, APAC",
+   "company": "CoverGo",
+   "url": "https://jobs.workable.com/view/2FCTGRFV61q7CMnQbTpsKX/remote-senior-growth-director---ai-solutions%2C-apac-in-hong-kong-at-covergo",
+   "source": "workable",
+   "xkey": "covergo|senior growth director ai solutions apac",
+   "last_seen": "2027-01-02T12:06:45+00:00",
+   "status": "filtered_senior",
+   "score": 0,
+   "role_family": "",
+   "location": "Hong Kong",
+   "salary": "",
+   "employment_type": "Full-time"
   }
  },
  "runs": [
-  {
-   "at": "2026-12-09T07:42:34+00:00",
-   "scanned": 1023,
-   "new": 610,
-   "candidates": 9,
-   "evaluated": 9,
-   "matched": 2,
-   "emailed": 2,
-   "elapsed": 287,
-   "sources": {
-    "ats": {
-     "ok": true,
-     "count": 334
-    },
-    "linkedin": {
-     "ok": true,
-     "count": 348
-    },
-    "oracle": {
-     "ok": true,
-     "count": 63
-    },
-    "efinancialcareers": {
-     "ok": true,
-     "count": 185
-    },
-    "workable": {
-     "ok": true,
-     "count": 84
-    },
-    "standardchartered": {
-     "ok": true,
-     "count": 47
-    }
-   }
-  },
   {
    "at": "2026-12-10T01:30:43+00:00",
    "scanned": 1035,
@@ -21041,6 +21020,42 @@
     "workable": {
      "ok": true,
      "count": 55
+    },
+    "standardchartered": {
+     "ok": true,
+     "count": 46
+    }
+   }
+  },
+  {
+   "at": "2027-01-02T12:06:45+00:00",
+   "scanned": 526,
+   "new": 373,
+   "candidates": 0,
+   "evaluated": 0,
+   "matched": 0,
+   "emailed": 0,
+   "elapsed": 206,
+   "sources": {
+    "ats": {
+     "ok": true,
+     "count": 360
+    },
+    "linkedin": {
+     "ok": false,
+     "count": 0
+    },
+    "oracle": {
+     "ok": true,
+     "count": 73
+    },
+    "efinancialcareers": {
+     "ok": false,
+     "count": 0
+    },
+    "workable": {
+     "ok": true,
+     "count": 56
     },
     "standardchartered": {
      "ok": true,
